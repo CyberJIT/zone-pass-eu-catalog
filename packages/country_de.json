@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_de",
+  "version": "2026.12.1",
+  "group": "country",
+  "country_codes": [
+    "DE"
+  ],
+  "title": "Germany (Umweltzone)",
+  "description": "German Umweltzonen (Berlin, Munich)",
+  "updated_at": "2026-12-13",
+  "zones": [
+    {
+      "zone_id": "DE_BER_UMWELTZONE",
+      "country": "DE",
+      "city": "Berlin",
+      "zone_name": "Umweltzone Berlin (S-Bahn Ring)",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100 EUR",
+      "polygon": [
+        [
+          13.285,
+          52.532
+        ],
+        [
+          13.325,
+          52.551
+        ],
+        [
+          13.395,
+          52.554
+        ],
+        [
+          13.455,
+          52.542
+        ],
+        [
+          13.476,
+          52.515
+        ],
+        [
+          13.465,
+          52.485
+        ],
+        [
+          13.415,
+          52.47
+        ],
+        [
+          13.345,
+          52.472
+        ],
+        [
+          13.292,
+          52.492
+        ],
+        [
+          13.285,
+          52.532
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Alt-Tegel",
+          "type": "Park & Ride",
+          "lat": 52.5892,
+          "lng": 13.2836,
+          "note": "Outside S-Bahn ring; U6 direct to Friedrichstraße."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_MUC_UMWELTZONE",
+      "country": "DE",
+      "city": "Munich",
+      "zone_name": "Umweltzone München (Mittlerer Ring)",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100 EUR",
+      "polygon": [
+        [
+          11.522,
+          48.165
+        ],
+        [
+          11.558,
+          48.176
+        ],
+        [
+          11.602,
+          48.172
+        ],
+        [
+          11.624,
+          48.148
+        ],
+        [
+          11.618,
+          48.118
+        ],
+        [
+          11.582,
+          48.105
+        ],
+        [
+          11.538,
+          48.108
+        ],
+        [
+          11.515,
+          48.135
+        ],
+        [
+          11.522,
+          48.165
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Fröttmaning (Allianz Arena)",
+          "type": "Park & Ride",
+          "lat": 48.2122,
+          "lng": 11.6167,
+          "note": "Outside Mittlerer Ring; U6 direct to Marienplatz."
+        }
+      ]
+    }
+  ]
+}

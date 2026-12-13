@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_fr",
+  "version": "2026.12.1",
+  "group": "country",
+  "country_codes": [
+    "FR"
+  ],
+  "title": "France (Crit'Air)",
+  "description": "French ZFE-m Low-Emission Zones (Paris, Lyon, Marseille)",
+  "updated_at": "2026-12-13",
+  "zones": [
+    {
+      "zone_id": "FR_PAR_ZFEM",
+      "country": "FR",
+      "city": "Paris",
+      "zone_name": "ZFE-m Grand Paris (intra-A86)",
+      "schedule": "Mon-Fri 08:00-20:00",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "68 - 135 EUR",
+      "polygon": [
+        [
+          2.265,
+          48.882
+        ],
+        [
+          2.312,
+          48.901
+        ],
+        [
+          2.362,
+          48.902
+        ],
+        [
+          2.408,
+          48.884
+        ],
+        [
+          2.417,
+          48.855
+        ],
+        [
+          2.405,
+          48.828
+        ],
+        [
+          2.365,
+          48.816
+        ],
+        [
+          2.318,
+          48.817
+        ],
+        [
+          2.275,
+          48.829
+        ],
+        [
+          2.254,
+          48.854
+        ],
+        [
+          2.265,
+          48.882
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Porte d'Orléans",
+          "type": "Park & Ride",
+          "lat": 48.8232,
+          "lng": 2.3256,
+          "note": "Ring-road parking with Metro Line 4 & Tram T3a."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_LYS_ZFEM",
+      "country": "FR",
+      "city": "Lyon",
+      "zone_name": "ZFE-m Métropole de Lyon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "68 EUR",
+      "polygon": [
+        [
+          4.795,
+          45.785
+        ],
+        [
+          4.832,
+          45.798
+        ],
+        [
+          4.878,
+          45.792
+        ],
+        [
+          4.898,
+          45.768
+        ],
+        [
+          4.892,
+          45.735
+        ],
+        [
+          4.858,
+          45.718
+        ],
+        [
+          4.818,
+          45.722
+        ],
+        [
+          4.792,
+          45.748
+        ],
+        [
+          4.795,
+          45.785
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Vaise (TCL)",
+          "type": "Park & Ride",
+          "lat": 45.7801,
+          "lng": 4.8048,
+          "note": "Metro Line D access into Lyon center."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_MRS_ZFEM",
+      "country": "FR",
+      "city": "Marseille",
+      "zone_name": "ZFE-m Marseille Centre",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2",
+        "CRIT_3"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "68 EUR",
+      "polygon": [
+        [
+          5.352,
+          43.318
+        ],
+        [
+          5.382,
+          43.321
+        ],
+        [
+          5.408,
+          43.308
+        ],
+        [
+          5.414,
+          43.285
+        ],
+        [
+          5.398,
+          43.271
+        ],
+        [
+          5.368,
+          43.272
+        ],
+        [
+          5.349,
+          43.289
+        ],
+        [
+          5.352,
+          43.318
+        ]
+      ],
+      "cameras": [],
+      "parkings": []
+    }
+  ]
+}

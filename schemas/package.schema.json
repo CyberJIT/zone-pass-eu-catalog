@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ZonePass EU Downloadable City/Corridor Package",
+  "type": "object",
+  "required": ["schema_version", "package_id", "version", "group", "country_codes", "title", "description", "updated_at", "zones"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "package_id": { "type": "string" },
+    "version": { "type": "string" },
+    "group": { "type": "string", "enum": ["country", "corridor"] },
+    "country_codes": { "type": "array", "items": { "type": "string" } },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "updated_at": { "type": "string" },
+    "zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["zone_id", "country", "city", "zone_name", "schedule", "min_allowed_tags", "conditional_tags", "fine_eur_range", "polygon", "cameras", "parkings"],
+        "properties": {
+          "zone_id": { "type": "string" },
+          "country": { "type": "string" },
+          "city": { "type": "string" },
+          "zone_name": { "type": "string" },
+          "schedule": { "type": "string" },
+          "min_allowed_tags": { "type": "array", "items": { "type": "string" } },
+          "conditional_tags": { "type": "object" },
+          "fine_eur_range": { "type": "string" },
+          "polygon": { "type": "array" },
+          "cameras": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "lat", "lng"],
+              "properties": {
+                "name": { "type": "string" },
+                "lat": { "type": "number" },
+                "lng": { "type": "number" },
+                "direction": { "type": "string" }
+              }
+            }
+          },
+          "parkings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "type", "lat", "lng", "note"],
+              "properties": {
+                "name": { "type": "string" },
+                "type": { "type": "string" },
+                "lat": { "type": "number" },
+                "lng": { "type": "number" },
+                "note": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

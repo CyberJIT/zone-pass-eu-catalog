@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T15:53:49Z",
+  "base_url": "https://raw.githubusercontent.com/CyberJIT/zone-pass-eu-catalog/main/",
+  "packages": [
+    {
+      "package_id": "corridor_es_fr",
+      "version": "2026.12.1",
+      "group": "corridor",
+      "country_codes": [
+        "ES",
+        "FR"
+      ],
+      "title": "Spain <-> France Corridor",
+      "description": "Popular road-trip corridor: Madrid, Barcelona, Lyon, Paris",
+      "file": "packages/corridor_es_fr.json",
+      "zone_count": 4,
+      "size_bytes": 31130,
+      "sha256": "7f43a92eaa3360390f747ecf25bcfae0990db189a0a9bd3af7121fca02e84ab0",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "package_id": "country_de",
+      "version": "2026.12.1",
+      "group": "country",
+      "country_codes": [
+        "DE"
+      ],
+      "title": "Germany (Umweltzone)",
+      "description": "German Umweltzonen (Berlin, Munich)",
+      "file": "packages/country_de.json",
+      "zone_count": 2,
+      "size_bytes": 2534,
+      "sha256": "84084b5651fb09bec6221381db4fdbf042ef7aa17b421135efaf10d0629a183f",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "package_id": "country_es",
+      "version": "2026.12.1",
+      "group": "country",
+      "country_codes": [
+        "ES"
+      ],
+      "title": "Spain (ZBE)",
+      "description": "Spanish Low-Emission Zones (Madrid, Barcelona, Valencia)",
+      "file": "packages/country_es.json",
+      "zone_count": 3,
+      "size_bytes": 29732,
+      "sha256": "da8f76161505e6c65d7d24cffc94edf8dcf8440444039bf184e1fb10376128b7",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "package_id": "country_fr",
+      "version": "2026.12.1",
+      "group": "country",
+      "country_codes": [
+        "FR"
+      ],
+      "title": "France (Crit'Air)",
+      "description": "French ZFE-m Low-Emission Zones (Paris, Lyon, Marseille)",
+      "file": "packages/country_fr.json",
+      "zone_count": 3,
+      "size_bytes": 3474,
+      "sha256": "521672ae20fdc74519be06d6cc71d74bae1f3b38c1e71d7b3d18b5c454cedb61",
+      "updated_at": "2026-12-13"
+    },
+    {
+      "package_id": "country_it",
+      "version": "2026.12.1",
+      "group": "country",
+      "country_codes": [
+        "IT"
+      ],
+      "title": "Italy (ZTL / Area B)",
+      "description": "Italian ZTL & Fascia Verde Zones (Milan, Rome, Florence)",
+      "file": "packages/country_it.json",
+      "zone_count": 3,
+      "size_bytes": 4063,
+      "sha256": "1841ae9b164dda8c2d74f3732cabe3512da2756c2cb37c1cb5981cf705dc897b",
+      "updated_at": "2026-12-13"
+    }
+  ]
+}

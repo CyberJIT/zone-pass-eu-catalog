@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_it",
+  "version": "2026.12.1",
+  "group": "country",
+  "country_codes": [
+    "IT"
+  ],
+  "title": "Italy (ZTL / Area B)",
+  "description": "Italian ZTL & Fascia Verde Zones (Milan, Rome, Florence)",
+  "updated_at": "2026-12-13",
+  "zones": [
+    {
+      "zone_id": "IT_MIL_AREA_B",
+      "country": "IT",
+      "city": "Milan",
+      "zone_name": "Area B (ZTL)",
+      "schedule": "Mon-Fri 07:30-19:30",
+      "min_allowed_tags": [
+        "IT_ZERO",
+        "IT_EURO_6D",
+        "IT_EURO_6"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5": "Petrol Euro 5 allowed; Diesel Euro 5 restricted without Move-In."
+      },
+      "fine_eur_range": "163 - 658 EUR",
+      "polygon": [
+        [
+          9.115,
+          45.512
+        ],
+        [
+          9.165,
+          45.524
+        ],
+        [
+          9.218,
+          45.521
+        ],
+        [
+          9.254,
+          45.495
+        ],
+        [
+          9.256,
+          45.452
+        ],
+        [
+          9.232,
+          45.42
+        ],
+        [
+          9.182,
+          45.414
+        ],
+        [
+          9.132,
+          45.425
+        ],
+        [
+          9.108,
+          45.462
+        ],
+        [
+          9.115,
+          45.512
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Lampugnano (ATM)",
+          "type": "Park & Ride",
+          "lat": 45.4894,
+          "lng": 9.1274,
+          "note": "Direct highway access outside Area B; Metro M1."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_ROM_FASCIA_VERDE",
+      "country": "IT",
+      "city": "Rome",
+      "zone_name": "Fascia Verde",
+      "schedule": "Mon-Sat 07:30-20:30",
+      "min_allowed_tags": [
+        "IT_ZERO",
+        "IT_EURO_6D",
+        "IT_EURO_6",
+        "IT_EURO_5",
+        "IT_EURO_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "168 - 679 EUR",
+      "polygon": [
+        [
+          12.425,
+          41.938
+        ],
+        [
+          12.478,
+          41.951
+        ],
+        [
+          12.535,
+          41.942
+        ],
+        [
+          12.562,
+          41.908
+        ],
+        [
+          12.554,
+          41.862
+        ],
+        [
+          12.512,
+          41.842
+        ],
+        [
+          12.458,
+          41.846
+        ],
+        [
+          12.421,
+          41.878
+        ],
+        [
+          12.418,
+          41.912
+        ],
+        [
+          12.425,
+          41.938
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "P+R Anagnina (ATAC)",
+          "type": "Park & Ride",
+          "lat": 41.8422,
+          "lng": 12.5861,
+          "note": "GRA perimeter parking with Metro Line A."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_FLR_ZTL",
+      "country": "IT",
+      "city": "Florence",
+      "zone_name": "ZTL Centro Storico",
+      "schedule": "Mon-Fri 07:30-20:00, Sat 07:30-16:00",
+      "min_allowed_tags": [
+        "IT_ZERO"
+      ],
+      "conditional_tags": {
+        "IT_EURO_6D": "Permit required for non-residents; hotel/garage registration needed."
+      },
+      "fine_eur_range": "83 - 332 EUR",
+      "polygon": [
+        [
+          11.2425,
+          43.7795
+        ],
+        [
+          11.251,
+          43.7835
+        ],
+        [
+          11.2615,
+          43.782
+        ],
+        [
+          11.2685,
+          43.7755
+        ],
+        [
+          11.2675,
+          43.7675
+        ],
+        [
+          11.2585,
+          43.7635
+        ],
+        [
+          11.2475,
+          43.7645
+        ],
+        [
+          11.2415,
+          43.7715
+        ],
+        [
+          11.2425,
+          43.7795
+        ]
+      ],
+      "cameras": [],
+      "parkings": [
+        {
+          "name": "Parcheggio Villa Costanza (Tramvia T1)",
+          "type": "Park & Ride",
+          "lat": 43.7495,
+          "lng": 11.1795,
+          "note": "Direct A1 motorway exit; 20 min tram to Santa Maria Novella."
+        }
+      ]
+    }
+  ]
+}

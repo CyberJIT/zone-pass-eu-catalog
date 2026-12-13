@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ZonePass EU Catalog Index",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "base_url", "packages"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "base_url": { "type": "string" },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["package_id", "version", "group", "country_codes", "title", "description", "file", "zone_count", "size_bytes", "sha256", "updated_at"],
+        "properties": {
+          "package_id": { "type": "string" },
+          "version": { "type": "string" },
+          "group": { "type": "string", "enum": ["country", "corridor"] },
+          "country_codes": { "type": "array", "items": { "type": "string" } },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "file": { "type": "string" },
+          "zone_count": { "type": "integer", "minimum": 1 },
+          "size_bytes": { "type": "integer", "minimum": 1 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "updated_at": { "type": "string" }
+        }
+      }
+    }
+  }
+}
