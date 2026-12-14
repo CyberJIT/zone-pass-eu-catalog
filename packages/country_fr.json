@@ -1,197 +1,2984 @@
 {
   "schema_version": "1.0.0",
   "package_id": "country_fr",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "group": "country",
   "country_codes": [
     "FR"
   ],
   "title": "France (Crit'Air)",
-  "description": "French ZFE-m Low-Emission Zones (Paris, Lyon, Marseille)",
-  "updated_at": "2026-12-13",
+  "description": "French Zones à Faibles Émissions (ZFE-m) across 30 cities",
+  "updated_at": "2026-12-14",
   "zones": [
     {
-      "zone_id": "FR_PAR_ZFEM",
+      "zone_id": "FR_PAR_ZFE",
       "country": "FR",
       "city": "Paris",
-      "zone_name": "ZFE-m Grand Paris (intra-A86)",
-      "schedule": "Mon-Fri 08:00-20:00",
+      "zone_name": "Paris ZFE-m (A86 Perimeter)",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
       "min_allowed_tags": [
         "CRIT_0",
         "CRIT_1",
         "CRIT_2"
       ],
-      "conditional_tags": {},
-      "fine_eur_range": "68 - 135 EUR",
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
       "polygon": [
         [
-          2.265,
-          48.882
+          2.450992,
+          48.8566
         ],
         [
-          2.312,
-          48.901
+          2.448023,
+          48.893
         ],
         [
-          2.362,
-          48.902
+          2.401596,
+          48.912892
         ],
         [
-          2.408,
-          48.884
+          2.3522,
+          48.9138
         ],
         [
-          2.417,
-          48.855
+          2.302804,
+          48.912892
         ],
         [
-          2.405,
+          2.256377,
+          48.893
+        ],
+        [
+          2.253408,
+          48.8566
+        ],
+        [
+          2.27691,
           48.828
         ],
         [
-          2.365,
-          48.816
+          2.302804,
+          48.800308
         ],
         [
-          2.318,
-          48.817
+          2.3522,
+          48.7838
         ],
         [
-          2.275,
-          48.829
+          2.401596,
+          48.800308
         ],
         [
-          2.254,
-          48.854
+          2.42749,
+          48.828
         ],
         [
-          2.265,
-          48.882
+          2.450992,
+          48.8566
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Paris North Arterial ANPR",
+          "lat": 48.9203,
+          "lng": 2.3522,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Paris South Access ANPR",
+          "lat": 48.7929,
+          "lng": 2.3522,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Paris West Ring Camera",
+          "lat": 48.8566,
+          "lng": 2.255384,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Porte d'Orléans",
-          "type": "Park & Ride",
-          "lat": 48.8232,
-          "lng": 2.3256,
-          "note": "Ring-road parking with Metro Line 4 & Tram T3a."
+          "name": "P+R Paris Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.93785,
+          "lng": 2.376898,
+          "note": "Outside Paris LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     },
     {
-      "zone_id": "FR_LYS_ZFEM",
+      "zone_id": "FR_LYO_ZFE",
       "country": "FR",
       "city": "Lyon",
-      "zone_name": "ZFE-m Métropole de Lyon",
-      "schedule": "24/7",
+      "zone_name": "Lyon Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
       "min_allowed_tags": [
         "CRIT_0",
         "CRIT_1",
         "CRIT_2"
       ],
-      "conditional_tags": {},
-      "fine_eur_range": "68 EUR",
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
       "polygon": [
         [
-          4.795,
-          45.785
+          4.895905,
+          45.764
         ],
         [
-          4.832,
-          45.798
+          4.894096,
+          45.78752
         ],
         [
-          4.878,
-          45.792
+          4.865803,
+          45.800373
         ],
         [
-          4.898,
-          45.768
+          4.8357,
+          45.80096
         ],
         [
-          4.892,
-          45.735
+          4.805597,
+          45.800373
         ],
         [
-          4.858,
-          45.718
+          4.777304,
+          45.78752
         ],
         [
-          4.818,
-          45.722
+          4.775495,
+          45.764
         ],
         [
-          4.792,
-          45.748
+          4.789818,
+          45.74552
         ],
         [
-          4.795,
-          45.785
+          4.805597,
+          45.727627
+        ],
+        [
+          4.8357,
+          45.71696
+        ],
+        [
+          4.865803,
+          45.727627
+        ],
+        [
+          4.881582,
+          45.74552
+        ],
+        [
+          4.895905,
+          45.764
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Lyon North Arterial ANPR",
+          "lat": 45.80516,
+          "lng": 4.8357,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Lyon South Access ANPR",
+          "lat": 45.72284,
+          "lng": 4.8357,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Lyon West Ring Camera",
+          "lat": 45.764,
+          "lng": 4.776699,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Vaise (TCL)",
-          "type": "Park & Ride",
-          "lat": 45.7801,
-          "lng": 4.8048,
-          "note": "Metro Line D access into Lyon center."
+          "name": "P+R Lyon Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.8165,
+          "lng": 4.850751,
+          "note": "Outside Lyon LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     },
     {
-      "zone_id": "FR_MRS_ZFEM",
+      "zone_id": "FR_MRS_ZFE",
       "country": "FR",
       "city": "Marseille",
-      "zone_name": "ZFE-m Marseille Centre",
-      "schedule": "24/7",
+      "zone_name": "Marseille ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
       "min_allowed_tags": [
         "CRIT_0",
         "CRIT_1",
-        "CRIT_2",
-        "CRIT_3"
+        "CRIT_2"
       ],
-      "conditional_tags": {},
-      "fine_eur_range": "68 EUR",
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
       "polygon": [
         [
-          5.352,
-          43.318
+          5.413767,
+          43.2965
         ],
         [
-          5.382,
-          43.321
+          5.412446,
+          43.31442
         ],
         [
-          5.408,
-          43.308
+          5.391784,
+          43.324213
         ],
         [
-          5.414,
-          43.285
+          5.3698,
+          43.32466
         ],
         [
-          5.398,
-          43.271
+          5.347816,
+          43.324213
         ],
         [
-          5.368,
-          43.272
+          5.327154,
+          43.31442
         ],
         [
-          5.349,
-          43.289
+          5.325833,
+          43.2965
         ],
         [
-          5.352,
-          43.318
+          5.336292,
+          43.28242
+        ],
+        [
+          5.347816,
+          43.268787
+        ],
+        [
+          5.3698,
+          43.26066
+        ],
+        [
+          5.391784,
+          43.268787
+        ],
+        [
+          5.403308,
+          43.28242
+        ],
+        [
+          5.413767,
+          43.2965
         ]
       ],
-      "cameras": [],
-      "parkings": []
+      "cameras": [
+        {
+          "name": "Marseille North Arterial ANPR",
+          "lat": 43.32786,
+          "lng": 5.3698,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Marseille South Access ANPR",
+          "lat": 43.26514,
+          "lng": 5.3698,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Marseille West Ring Camera",
+          "lat": 43.2965,
+          "lng": 5.326712,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Marseille Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.3365,
+          "lng": 5.380792,
+          "note": "Outside Marseille LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_TLS_ZFE",
+      "country": "FR",
+      "city": "Toulouse",
+      "zone_name": "Toulouse Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          1.492535,
+          43.6047
+        ],
+        [
+          1.491082,
+          43.6243
+        ],
+        [
+          1.468367,
+          43.635011
+        ],
+        [
+          1.4442,
+          43.6355
+        ],
+        [
+          1.420033,
+          43.635011
+        ],
+        [
+          1.397318,
+          43.6243
+        ],
+        [
+          1.395865,
+          43.6047
+        ],
+        [
+          1.407364,
+          43.5893
+        ],
+        [
+          1.420033,
+          43.574389
+        ],
+        [
+          1.4442,
+          43.5655
+        ],
+        [
+          1.468367,
+          43.574389
+        ],
+        [
+          1.481036,
+          43.5893
+        ],
+        [
+          1.492535,
+          43.6047
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Toulouse North Arterial ANPR",
+          "lat": 43.639,
+          "lng": 1.4442,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Toulouse South Access ANPR",
+          "lat": 43.5704,
+          "lng": 1.4442,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Toulouse West Ring Camera",
+          "lat": 43.6047,
+          "lng": 1.396832,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Toulouse Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.64845,
+          "lng": 1.456284,
+          "note": "Outside Toulouse LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_NCE_ZFE",
+      "country": "FR",
+      "city": "Nice",
+      "zone_name": "Nice Côte d'Azur ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          7.296586,
+          43.7102
+        ],
+        [
+          7.295546,
+          43.7242
+        ],
+        [
+          7.279293,
+          43.731851
+        ],
+        [
+          7.262,
+          43.7322
+        ],
+        [
+          7.244707,
+          43.731851
+        ],
+        [
+          7.228454,
+          43.7242
+        ],
+        [
+          7.227414,
+          43.7102
+        ],
+        [
+          7.235642,
+          43.6992
+        ],
+        [
+          7.244707,
+          43.688549
+        ],
+        [
+          7.262,
+          43.6822
+        ],
+        [
+          7.279293,
+          43.688549
+        ],
+        [
+          7.288358,
+          43.6992
+        ],
+        [
+          7.296586,
+          43.7102
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nice North Arterial ANPR",
+          "lat": 43.7347,
+          "lng": 7.262,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nice South Access ANPR",
+          "lat": 43.6857,
+          "lng": 7.262,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nice West Ring Camera",
+          "lat": 43.7102,
+          "lng": 7.228106,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nice Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.74145,
+          "lng": 7.270646,
+          "note": "Outside Nice LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_MPL_ZFE",
+      "country": "FR",
+      "city": "Montpellier",
+      "zone_name": "Montpellier ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          3.909847,
+          43.6108
+        ],
+        [
+          3.908851,
+          43.62424
+        ],
+        [
+          3.893274,
+          43.631585
+        ],
+        [
+          3.8767,
+          43.63192
+        ],
+        [
+          3.860126,
+          43.631585
+        ],
+        [
+          3.844549,
+          43.62424
+        ],
+        [
+          3.843553,
+          43.6108
+        ],
+        [
+          3.851438,
+          43.60024
+        ],
+        [
+          3.860126,
+          43.590015
+        ],
+        [
+          3.8767,
+          43.58392
+        ],
+        [
+          3.893274,
+          43.590015
+        ],
+        [
+          3.901962,
+          43.60024
+        ],
+        [
+          3.909847,
+          43.6108
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Montpellier North Arterial ANPR",
+          "lat": 43.63432,
+          "lng": 3.8767,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Montpellier South Access ANPR",
+          "lat": 43.58728,
+          "lng": 3.8767,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Montpellier West Ring Camera",
+          "lat": 43.6108,
+          "lng": 3.844216,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Montpellier Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.6408,
+          "lng": 3.884987,
+          "note": "Outside Montpellier LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_SXB_ZFE",
+      "country": "FR",
+      "city": "Strasbourg",
+      "zone_name": "Strasbourg Eurométropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          7.794418,
+          48.5734
+        ],
+        [
+          7.793146,
+          48.58908
+        ],
+        [
+          7.773259,
+          48.597649
+        ],
+        [
+          7.7521,
+          48.59804
+        ],
+        [
+          7.730941,
+          48.597649
+        ],
+        [
+          7.711054,
+          48.58908
+        ],
+        [
+          7.709782,
+          48.5734
+        ],
+        [
+          7.71985,
+          48.56108
+        ],
+        [
+          7.730941,
+          48.549151
+        ],
+        [
+          7.7521,
+          48.54204
+        ],
+        [
+          7.773259,
+          48.549151
+        ],
+        [
+          7.78435,
+          48.56108
+        ],
+        [
+          7.794418,
+          48.5734
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Strasbourg North Arterial ANPR",
+          "lat": 48.60084,
+          "lng": 7.7521,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Strasbourg South Access ANPR",
+          "lat": 48.54596,
+          "lng": 7.7521,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Strasbourg West Ring Camera",
+          "lat": 48.5734,
+          "lng": 7.710629,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Strasbourg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.6084,
+          "lng": 7.762679,
+          "note": "Outside Strasbourg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_URO_ZFE",
+      "country": "FR",
+      "city": "Rouen",
+      "zone_name": "Rouen Normandie ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          1.133136,
+          49.4432
+        ],
+        [
+          1.132119,
+          49.45552
+        ],
+        [
+          1.116218,
+          49.462253
+        ],
+        [
+          1.0993,
+          49.46256
+        ],
+        [
+          1.082382,
+          49.462253
+        ],
+        [
+          1.066481,
+          49.45552
+        ],
+        [
+          1.065464,
+          49.4432
+        ],
+        [
+          1.073514,
+          49.43352
+        ],
+        [
+          1.082382,
+          49.424147
+        ],
+        [
+          1.0993,
+          49.41856
+        ],
+        [
+          1.116218,
+          49.424147
+        ],
+        [
+          1.125086,
+          49.43352
+        ],
+        [
+          1.133136,
+          49.4432
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Rouen North Arterial ANPR",
+          "lat": 49.46476,
+          "lng": 1.0993,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Rouen South Access ANPR",
+          "lat": 49.42164,
+          "lng": 1.0993,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Rouen West Ring Camera",
+          "lat": 49.4432,
+          "lng": 1.066141,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Rouen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.4707,
+          "lng": 1.107759,
+          "note": "Outside Rouen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_RHE_ZFE",
+      "country": "FR",
+      "city": "Reims",
+      "zone_name": "Reims ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          4.062344,
+          49.2583
+        ],
+        [
+          4.061423,
+          49.2695
+        ],
+        [
+          4.047022,
+          49.275621
+        ],
+        [
+          4.0317,
+          49.2759
+        ],
+        [
+          4.016378,
+          49.275621
+        ],
+        [
+          4.001977,
+          49.2695
+        ],
+        [
+          4.001056,
+          49.2583
+        ],
+        [
+          4.008346,
+          49.2495
+        ],
+        [
+          4.016378,
+          49.240979
+        ],
+        [
+          4.0317,
+          49.2359
+        ],
+        [
+          4.047022,
+          49.240979
+        ],
+        [
+          4.055054,
+          49.2495
+        ],
+        [
+          4.062344,
+          49.2583
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Reims North Arterial ANPR",
+          "lat": 49.2779,
+          "lng": 4.0317,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Reims South Access ANPR",
+          "lat": 49.2387,
+          "lng": 4.0317,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Reims West Ring Camera",
+          "lat": 49.2583,
+          "lng": 4.001669,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Reims Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.2833,
+          "lng": 4.039361,
+          "note": "Outside Reims LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_EBU_ZFE",
+      "country": "FR",
+      "city": "Saint-Étienne",
+      "zone_name": "Saint-Étienne ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          4.415704,
+          45.4397
+        ],
+        [
+          4.414847,
+          45.4509
+        ],
+        [
+          4.401452,
+          45.457021
+        ],
+        [
+          4.3872,
+          45.4573
+        ],
+        [
+          4.372948,
+          45.457021
+        ],
+        [
+          4.359553,
+          45.4509
+        ],
+        [
+          4.358696,
+          45.4397
+        ],
+        [
+          4.365477,
+          45.4309
+        ],
+        [
+          4.372948,
+          45.422379
+        ],
+        [
+          4.3872,
+          45.4173
+        ],
+        [
+          4.401452,
+          45.422379
+        ],
+        [
+          4.408923,
+          45.4309
+        ],
+        [
+          4.415704,
+          45.4397
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Saint-Étienne North Arterial ANPR",
+          "lat": 45.4593,
+          "lng": 4.3872,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Saint-Étienne South Access ANPR",
+          "lat": 45.4201,
+          "lng": 4.3872,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Saint-Étienne West Ring Camera",
+          "lat": 45.4397,
+          "lng": 4.359266,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Saint-Étienne Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.4647,
+          "lng": 4.394326,
+          "note": "Outside Saint-Étienne LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_GNB_ZFE",
+      "country": "FR",
+      "city": "Grenoble",
+      "zone_name": "Grenoble-Alpes ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.759972,
+          45.1885
+        ],
+        [
+          5.758906,
+          45.2025
+        ],
+        [
+          5.742236,
+          45.210151
+        ],
+        [
+          5.7245,
+          45.2105
+        ],
+        [
+          5.706764,
+          45.210151
+        ],
+        [
+          5.690094,
+          45.2025
+        ],
+        [
+          5.689028,
+          45.1885
+        ],
+        [
+          5.697467,
+          45.1775
+        ],
+        [
+          5.706764,
+          45.166849
+        ],
+        [
+          5.7245,
+          45.1605
+        ],
+        [
+          5.742236,
+          45.166849
+        ],
+        [
+          5.751533,
+          45.1775
+        ],
+        [
+          5.759972,
+          45.1885
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Grenoble North Arterial ANPR",
+          "lat": 45.213,
+          "lng": 5.7245,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Grenoble South Access ANPR",
+          "lat": 45.164,
+          "lng": 5.7245,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Grenoble West Ring Camera",
+          "lat": 45.1885,
+          "lng": 5.689737,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Grenoble Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.21975,
+          "lng": 5.733368,
+          "note": "Outside Grenoble LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_BOD_ZFE",
+      "country": "FR",
+      "city": "Bordeaux",
+      "zone_name": "Bordeaux Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -0.536893,
+          44.8378
+        ],
+        [
+          -0.538165,
+          44.8546
+        ],
+        [
+          -0.558047,
+          44.863781
+        ],
+        [
+          -0.5792,
+          44.8642
+        ],
+        [
+          -0.600353,
+          44.863781
+        ],
+        [
+          -0.620235,
+          44.8546
+        ],
+        [
+          -0.621507,
+          44.8378
+        ],
+        [
+          -0.611442,
+          44.8246
+        ],
+        [
+          -0.600353,
+          44.811819
+        ],
+        [
+          -0.5792,
+          44.8042
+        ],
+        [
+          -0.558047,
+          44.811819
+        ],
+        [
+          -0.546958,
+          44.8246
+        ],
+        [
+          -0.536893,
+          44.8378
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bordeaux North Arterial ANPR",
+          "lat": 44.8672,
+          "lng": -0.5792,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bordeaux South Access ANPR",
+          "lat": 44.8084,
+          "lng": -0.5792,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bordeaux West Ring Camera",
+          "lat": 44.8378,
+          "lng": -0.620661,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bordeaux Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.8753,
+          "lng": -0.568623,
+          "note": "Outside Bordeaux LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_LIL_ZFE",
+      "country": "FR",
+      "city": "Lille",
+      "zone_name": "Lille Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          3.101441,
+          50.6292
+        ],
+        [
+          3.100114,
+          50.64488
+        ],
+        [
+          3.07937,
+          50.653449
+        ],
+        [
+          3.0573,
+          50.65384
+        ],
+        [
+          3.03523,
+          50.653449
+        ],
+        [
+          3.014486,
+          50.64488
+        ],
+        [
+          3.013159,
+          50.6292
+        ],
+        [
+          3.02366,
+          50.61688
+        ],
+        [
+          3.03523,
+          50.604951
+        ],
+        [
+          3.0573,
+          50.59784
+        ],
+        [
+          3.07937,
+          50.604951
+        ],
+        [
+          3.09094,
+          50.61688
+        ],
+        [
+          3.101441,
+          50.6292
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Lille North Arterial ANPR",
+          "lat": 50.65664,
+          "lng": 3.0573,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Lille South Access ANPR",
+          "lat": 50.60176,
+          "lng": 3.0573,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Lille West Ring Camera",
+          "lat": 50.6292,
+          "lng": 3.014042,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Lille Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.6642,
+          "lng": 3.068335,
+          "note": "Outside Lille LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_NTE_ZFE",
+      "country": "FR",
+      "city": "Nantes",
+      "zone_name": "Nantes Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -1.516792,
+          47.2184
+        ],
+        [
+          -1.517898,
+          47.2324
+        ],
+        [
+          -1.535196,
+          47.240051
+        ],
+        [
+          -1.5536,
+          47.2404
+        ],
+        [
+          -1.572004,
+          47.240051
+        ],
+        [
+          -1.589302,
+          47.2324
+        ],
+        [
+          -1.590408,
+          47.2184
+        ],
+        [
+          -1.581651,
+          47.2074
+        ],
+        [
+          -1.572004,
+          47.196749
+        ],
+        [
+          -1.5536,
+          47.1904
+        ],
+        [
+          -1.535196,
+          47.196749
+        ],
+        [
+          -1.525549,
+          47.2074
+        ],
+        [
+          -1.516792,
+          47.2184
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nantes North Arterial ANPR",
+          "lat": 47.2429,
+          "lng": -1.5536,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nantes South Access ANPR",
+          "lat": 47.1939,
+          "lng": -1.5536,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nantes West Ring Camera",
+          "lat": 47.2184,
+          "lng": -1.589672,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nantes Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.24965,
+          "lng": -1.544398,
+          "note": "Outside Nantes LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_RNS_ZFE",
+      "country": "FR",
+      "city": "Rennes",
+      "zone_name": "Rennes Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -1.644847,
+          48.1173
+        ],
+        [
+          -1.645837,
+          48.12962
+        ],
+        [
+          -1.661323,
+          48.136353
+        ],
+        [
+          -1.6778,
+          48.13666
+        ],
+        [
+          -1.694277,
+          48.136353
+        ],
+        [
+          -1.709763,
+          48.12962
+        ],
+        [
+          -1.710753,
+          48.1173
+        ],
+        [
+          -1.702914,
+          48.10762
+        ],
+        [
+          -1.694277,
+          48.098247
+        ],
+        [
+          -1.6778,
+          48.09266
+        ],
+        [
+          -1.661323,
+          48.098247
+        ],
+        [
+          -1.652686,
+          48.10762
+        ],
+        [
+          -1.644847,
+          48.1173
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Rennes North Arterial ANPR",
+          "lat": 48.13886,
+          "lng": -1.6778,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Rennes South Access ANPR",
+          "lat": 48.09574,
+          "lng": -1.6778,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Rennes West Ring Camera",
+          "lat": 48.1173,
+          "lng": -1.710094,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Rennes Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.1448,
+          "lng": -1.669562,
+          "note": "Outside Rennes LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_CFE_ZFE",
+      "country": "FR",
+      "city": "Clermont-Ferrand",
+      "zone_name": "Clermont-Ferrand ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          3.115676,
+          45.7772
+        ],
+        [
+          3.114814,
+          45.7884
+        ],
+        [
+          3.101338,
+          45.794521
+        ],
+        [
+          3.087,
+          45.7948
+        ],
+        [
+          3.072662,
+          45.794521
+        ],
+        [
+          3.059186,
+          45.7884
+        ],
+        [
+          3.058324,
+          45.7772
+        ],
+        [
+          3.065146,
+          45.7684
+        ],
+        [
+          3.072662,
+          45.759879
+        ],
+        [
+          3.087,
+          45.7548
+        ],
+        [
+          3.101338,
+          45.759879
+        ],
+        [
+          3.108854,
+          45.7684
+        ],
+        [
+          3.115676,
+          45.7772
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Clermont-Ferrand North Arterial ANPR",
+          "lat": 45.7968,
+          "lng": 3.087,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Clermont-Ferrand South Access ANPR",
+          "lat": 45.7576,
+          "lng": 3.087,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Clermont-Ferrand West Ring Camera",
+          "lat": 45.7772,
+          "lng": 3.058898,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Clermont-Ferrand Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.8022,
+          "lng": 3.094169,
+          "note": "Outside Clermont-Ferrand LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_DIJ_ZFE",
+      "country": "FR",
+      "city": "Dijon",
+      "zone_name": "Dijon Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.068053,
+          47.322
+        ],
+        [
+          5.067255,
+          47.33208
+        ],
+        [
+          5.054777,
+          47.337588
+        ],
+        [
+          5.0415,
+          47.33784
+        ],
+        [
+          5.028223,
+          47.337588
+        ],
+        [
+          5.015745,
+          47.33208
+        ],
+        [
+          5.014947,
+          47.322
+        ],
+        [
+          5.021264,
+          47.31408
+        ],
+        [
+          5.028223,
+          47.306412
+        ],
+        [
+          5.0415,
+          47.30184
+        ],
+        [
+          5.054777,
+          47.306412
+        ],
+        [
+          5.061736,
+          47.31408
+        ],
+        [
+          5.068053,
+          47.322
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Dijon North Arterial ANPR",
+          "lat": 47.33964,
+          "lng": 5.0415,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Dijon South Access ANPR",
+          "lat": 47.30436,
+          "lng": 5.0415,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Dijon West Ring Camera",
+          "lat": 47.322,
+          "lng": 5.015478,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Dijon Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.3445,
+          "lng": 5.048138,
+          "note": "Outside Dijon LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_TUF_ZFE",
+      "country": "FR",
+      "city": "Tours",
+      "zone_name": "Tours Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          0.71139,
+          47.3941
+        ],
+        [
+          0.710591,
+          47.40418
+        ],
+        [
+          0.698095,
+          47.409688
+        ],
+        [
+          0.6848,
+          47.40994
+        ],
+        [
+          0.671505,
+          47.409688
+        ],
+        [
+          0.659009,
+          47.40418
+        ],
+        [
+          0.65821,
+          47.3941
+        ],
+        [
+          0.664536,
+          47.38618
+        ],
+        [
+          0.671505,
+          47.378512
+        ],
+        [
+          0.6848,
+          47.37394
+        ],
+        [
+          0.698095,
+          47.378512
+        ],
+        [
+          0.705064,
+          47.38618
+        ],
+        [
+          0.71139,
+          47.3941
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Tours North Arterial ANPR",
+          "lat": 47.41174,
+          "lng": 0.6848,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Tours South Access ANPR",
+          "lat": 47.37646,
+          "lng": 0.6848,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Tours West Ring Camera",
+          "lat": 47.3941,
+          "lng": 0.658742,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Tours Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.4166,
+          "lng": 0.691447,
+          "note": "Outside Tours LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_ANE_ZFE",
+      "country": "FR",
+      "city": "Angers",
+      "zone_name": "Angers Loire ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -0.536568,
+          47.4784
+        ],
+        [
+          -0.537368,
+          47.48848
+        ],
+        [
+          -0.549884,
+          47.493988
+        ],
+        [
+          -0.5632,
+          47.49424
+        ],
+        [
+          -0.576516,
+          47.493988
+        ],
+        [
+          -0.589032,
+          47.48848
+        ],
+        [
+          -0.589832,
+          47.4784
+        ],
+        [
+          -0.583497,
+          47.47048
+        ],
+        [
+          -0.576516,
+          47.462812
+        ],
+        [
+          -0.5632,
+          47.45824
+        ],
+        [
+          -0.549884,
+          47.462812
+        ],
+        [
+          -0.542903,
+          47.47048
+        ],
+        [
+          -0.536568,
+          47.4784
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Angers North Arterial ANPR",
+          "lat": 47.49604,
+          "lng": -0.5632,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Angers South Access ANPR",
+          "lat": 47.46076,
+          "lng": -0.5632,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Angers West Ring Camera",
+          "lat": 47.4784,
+          "lng": -0.5893,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Angers Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.5009,
+          "lng": -0.556542,
+          "note": "Outside Angers LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_ENC_ZFE",
+      "country": "FR",
+      "city": "Nancy",
+      "zone_name": "Grand Nancy ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          6.211668,
+          48.6921
+        ],
+        [
+          6.210849,
+          48.70218
+        ],
+        [
+          6.198034,
+          48.707688
+        ],
+        [
+          6.1844,
+          48.70794
+        ],
+        [
+          6.170766,
+          48.707688
+        ],
+        [
+          6.157951,
+          48.70218
+        ],
+        [
+          6.157132,
+          48.6921
+        ],
+        [
+          6.163619,
+          48.68418
+        ],
+        [
+          6.170766,
+          48.676512
+        ],
+        [
+          6.1844,
+          48.67194
+        ],
+        [
+          6.198034,
+          48.676512
+        ],
+        [
+          6.205181,
+          48.68418
+        ],
+        [
+          6.211668,
+          48.6921
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nancy North Arterial ANPR",
+          "lat": 48.70974,
+          "lng": 6.1844,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nancy South Access ANPR",
+          "lat": 48.67446,
+          "lng": 6.1844,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nancy West Ring Camera",
+          "lat": 48.6921,
+          "lng": 6.157677,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nancy Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.7146,
+          "lng": 6.191217,
+          "note": "Outside Nancy LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_MZM_ZFE",
+      "country": "FR",
+      "city": "Metz",
+      "zone_name": "Metz Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          6.203202,
+          49.1193
+        ],
+        [
+          6.202376,
+          49.12938
+        ],
+        [
+          6.189451,
+          49.134888
+        ],
+        [
+          6.1757,
+          49.13514
+        ],
+        [
+          6.161949,
+          49.134888
+        ],
+        [
+          6.149024,
+          49.12938
+        ],
+        [
+          6.148198,
+          49.1193
+        ],
+        [
+          6.15474,
+          49.11138
+        ],
+        [
+          6.161949,
+          49.103712
+        ],
+        [
+          6.1757,
+          49.09914
+        ],
+        [
+          6.189451,
+          49.103712
+        ],
+        [
+          6.19666,
+          49.11138
+        ],
+        [
+          6.203202,
+          49.1193
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Metz North Arterial ANPR",
+          "lat": 49.13694,
+          "lng": 6.1757,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Metz South Access ANPR",
+          "lat": 49.10166,
+          "lng": 6.1757,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Metz West Ring Camera",
+          "lat": 49.1193,
+          "lng": 6.148748,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Metz Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.1418,
+          "lng": 6.182576,
+          "note": "Outside Metz LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_NCY_ZFE",
+      "country": "FR",
+      "city": "Annecy",
+      "zone_name": "Grand Annecy ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          6.155265,
+          45.8992
+        ],
+        [
+          6.154488,
+          45.90928
+        ],
+        [
+          6.142332,
+          45.914788
+        ],
+        [
+          6.1294,
+          45.91504
+        ],
+        [
+          6.116468,
+          45.914788
+        ],
+        [
+          6.104312,
+          45.90928
+        ],
+        [
+          6.103535,
+          45.8992
+        ],
+        [
+          6.109688,
+          45.89128
+        ],
+        [
+          6.116468,
+          45.883612
+        ],
+        [
+          6.1294,
+          45.87904
+        ],
+        [
+          6.142332,
+          45.883612
+        ],
+        [
+          6.149112,
+          45.89128
+        ],
+        [
+          6.155265,
+          45.8992
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Annecy North Arterial ANPR",
+          "lat": 45.91684,
+          "lng": 6.1294,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Annecy South Access ANPR",
+          "lat": 45.88156,
+          "lng": 6.1294,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Annecy West Ring Camera",
+          "lat": 45.8992,
+          "lng": 6.104052,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Annecy Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.9217,
+          "lng": 6.135866,
+          "note": "Outside Annecy LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_CMF_ZFE",
+      "country": "FR",
+      "city": "Chambéry",
+      "zone_name": "Grand Chambéry ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.940654,
+          45.5646
+        ],
+        [
+          5.939967,
+          45.57356
+        ],
+        [
+          5.929227,
+          45.578456
+        ],
+        [
+          5.9178,
+          45.57868
+        ],
+        [
+          5.906373,
+          45.578456
+        ],
+        [
+          5.895633,
+          45.57356
+        ],
+        [
+          5.894946,
+          45.5646
+        ],
+        [
+          5.900383,
+          45.55756
+        ],
+        [
+          5.906373,
+          45.550744
+        ],
+        [
+          5.9178,
+          45.54668
+        ],
+        [
+          5.929227,
+          45.550744
+        ],
+        [
+          5.935217,
+          45.55756
+        ],
+        [
+          5.940654,
+          45.5646
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Chambéry North Arterial ANPR",
+          "lat": 45.58028,
+          "lng": 5.9178,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Chambéry South Access ANPR",
+          "lat": 45.54892,
+          "lng": 5.9178,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Chambéry West Ring Camera",
+          "lat": 45.5646,
+          "lng": 5.895403,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Chambéry Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.5846,
+          "lng": 5.923513,
+          "note": "Outside Chambéry LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_BIQ_ZFE",
+      "country": "FR",
+      "city": "Bayonne",
+      "zone_name": "Pays Basque (Bayonne) ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -1.449988,
+          43.4929
+        ],
+        [
+          -1.450734,
+          43.50298
+        ],
+        [
+          -1.462394,
+          43.508488
+        ],
+        [
+          -1.4748,
+          43.50874
+        ],
+        [
+          -1.487206,
+          43.508488
+        ],
+        [
+          -1.498866,
+          43.50298
+        ],
+        [
+          -1.499612,
+          43.4929
+        ],
+        [
+          -1.493709,
+          43.48498
+        ],
+        [
+          -1.487206,
+          43.477312
+        ],
+        [
+          -1.4748,
+          43.47274
+        ],
+        [
+          -1.462394,
+          43.477312
+        ],
+        [
+          -1.455891,
+          43.48498
+        ],
+        [
+          -1.449988,
+          43.4929
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bayonne North Arterial ANPR",
+          "lat": 43.51054,
+          "lng": -1.4748,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bayonne South Access ANPR",
+          "lat": 43.47526,
+          "lng": -1.4748,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bayonne West Ring Camera",
+          "lat": 43.4929,
+          "lng": -1.499116,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bayonne Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.5154,
+          "lng": -1.468597,
+          "note": "Outside Bayonne LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_AVN_ZFE",
+      "country": "FR",
+      "city": "Avignon",
+      "zone_name": "Grand Avignon ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          4.827724,
+          43.9493
+        ],
+        [
+          4.827056,
+          43.95826
+        ],
+        [
+          4.816612,
+          43.963156
+        ],
+        [
+          4.8055,
+          43.96338
+        ],
+        [
+          4.794388,
+          43.963156
+        ],
+        [
+          4.783944,
+          43.95826
+        ],
+        [
+          4.783276,
+          43.9493
+        ],
+        [
+          4.788563,
+          43.94226
+        ],
+        [
+          4.794388,
+          43.935444
+        ],
+        [
+          4.8055,
+          43.93138
+        ],
+        [
+          4.816612,
+          43.935444
+        ],
+        [
+          4.822437,
+          43.94226
+        ],
+        [
+          4.827724,
+          43.9493
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Avignon North Arterial ANPR",
+          "lat": 43.96498,
+          "lng": 4.8055,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Avignon South Access ANPR",
+          "lat": 43.93362,
+          "lng": 4.8055,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Avignon West Ring Camera",
+          "lat": 43.9493,
+          "lng": 4.783721,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Avignon Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.9693,
+          "lng": 4.811056,
+          "note": "Outside Avignon LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_FNI_ZFE",
+      "country": "FR",
+      "city": "Nîmes",
+      "zone_name": "Nîmes Métropole ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          4.385054,
+          43.8367
+        ],
+        [
+          4.384304,
+          43.84678
+        ],
+        [
+          4.372577,
+          43.852288
+        ],
+        [
+          4.3601,
+          43.85254
+        ],
+        [
+          4.347623,
+          43.852288
+        ],
+        [
+          4.335896,
+          43.84678
+        ],
+        [
+          4.335146,
+          43.8367
+        ],
+        [
+          4.341082,
+          43.82878
+        ],
+        [
+          4.347623,
+          43.821112
+        ],
+        [
+          4.3601,
+          43.81654
+        ],
+        [
+          4.372577,
+          43.821112
+        ],
+        [
+          4.379118,
+          43.82878
+        ],
+        [
+          4.385054,
+          43.8367
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nîmes North Arterial ANPR",
+          "lat": 43.85434,
+          "lng": 4.3601,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nîmes South Access ANPR",
+          "lat": 43.81906,
+          "lng": 4.3601,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nîmes West Ring Camera",
+          "lat": 43.8367,
+          "lng": 4.335645,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nîmes Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.8592,
+          "lng": 4.366339,
+          "note": "Outside Nîmes LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_PGF_ZFE",
+      "country": "FR",
+      "city": "Perpignan",
+      "zone_name": "Perpignan Méditerranée ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          2.916567,
+          42.6887
+        ],
+        [
+          2.915913,
+          42.69766
+        ],
+        [
+          2.905684,
+          42.702556
+        ],
+        [
+          2.8948,
+          42.70278
+        ],
+        [
+          2.883916,
+          42.702556
+        ],
+        [
+          2.873687,
+          42.69766
+        ],
+        [
+          2.873033,
+          42.6887
+        ],
+        [
+          2.878211,
+          42.68166
+        ],
+        [
+          2.883916,
+          42.674844
+        ],
+        [
+          2.8948,
+          42.67078
+        ],
+        [
+          2.905684,
+          42.674844
+        ],
+        [
+          2.911389,
+          42.68166
+        ],
+        [
+          2.916567,
+          42.6887
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Perpignan North Arterial ANPR",
+          "lat": 42.70438,
+          "lng": 2.8948,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Perpignan South Access ANPR",
+          "lat": 42.67302,
+          "lng": 2.8948,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Perpignan West Ring Camera",
+          "lat": 42.6887,
+          "lng": 2.873468,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Perpignan Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 42.7087,
+          "lng": 2.900242,
+          "note": "Outside Perpignan LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_TLN_ZFE",
+      "country": "FR",
+      "city": "Toulon",
+      "zone_name": "Toulon Provence ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.952662,
+          43.1242
+        ],
+        [
+          5.951921,
+          43.13428
+        ],
+        [
+          5.940331,
+          43.139788
+        ],
+        [
+          5.928,
+          43.14004
+        ],
+        [
+          5.915669,
+          43.139788
+        ],
+        [
+          5.904079,
+          43.13428
+        ],
+        [
+          5.903338,
+          43.1242
+        ],
+        [
+          5.909205,
+          43.11628
+        ],
+        [
+          5.915669,
+          43.108612
+        ],
+        [
+          5.928,
+          43.10404
+        ],
+        [
+          5.940331,
+          43.108612
+        ],
+        [
+          5.946795,
+          43.11628
+        ],
+        [
+          5.952662,
+          43.1242
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Toulon North Arterial ANPR",
+          "lat": 43.14184,
+          "lng": 5.928,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Toulon South Access ANPR",
+          "lat": 43.10656,
+          "lng": 5.928,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Toulon West Ring Camera",
+          "lat": 43.1242,
+          "lng": 5.903831,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Toulon Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.1467,
+          "lng": 5.934165,
+          "note": "Outside Toulon LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_AIX_ZFE",
+      "country": "FR",
+      "city": "Aix-en-Provence",
+      "zone_name": "Aix-en-Provence ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.469468,
+          43.5297
+        ],
+        [
+          5.468805,
+          43.53866
+        ],
+        [
+          5.458434,
+          43.543556
+        ],
+        [
+          5.4474,
+          43.54378
+        ],
+        [
+          5.436366,
+          43.543556
+        ],
+        [
+          5.425995,
+          43.53866
+        ],
+        [
+          5.425332,
+          43.5297
+        ],
+        [
+          5.430582,
+          43.52266
+        ],
+        [
+          5.436366,
+          43.515844
+        ],
+        [
+          5.4474,
+          43.51178
+        ],
+        [
+          5.458434,
+          43.515844
+        ],
+        [
+          5.464218,
+          43.52266
+        ],
+        [
+          5.469468,
+          43.5297
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Aix-en-Provence North Arterial ANPR",
+          "lat": 43.54538,
+          "lng": 5.4474,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Aix-en-Provence South Access ANPR",
+          "lat": 43.51402,
+          "lng": 5.4474,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Aix-en-Provence West Ring Camera",
+          "lat": 43.5297,
+          "lng": 5.425773,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Aix-en-Provence Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.5497,
+          "lng": 5.452917,
+          "note": "Outside Aix-en-Provence LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_CFR_ZFE",
+      "country": "FR",
+      "city": "Caen",
+      "zone_name": "Caen la Mer ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          -0.343162,
+          49.1829
+        ],
+        [
+          -0.34399,
+          49.19298
+        ],
+        [
+          -0.356931,
+          49.198488
+        ],
+        [
+          -0.3707,
+          49.19874
+        ],
+        [
+          -0.384469,
+          49.198488
+        ],
+        [
+          -0.39741,
+          49.19298
+        ],
+        [
+          -0.398238,
+          49.1829
+        ],
+        [
+          -0.391687,
+          49.17498
+        ],
+        [
+          -0.384469,
+          49.167312
+        ],
+        [
+          -0.3707,
+          49.16274
+        ],
+        [
+          -0.356931,
+          49.167312
+        ],
+        [
+          -0.349713,
+          49.17498
+        ],
+        [
+          -0.343162,
+          49.1829
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Caen North Arterial ANPR",
+          "lat": 49.20054,
+          "lng": -0.3707,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Caen South Access ANPR",
+          "lat": 49.16526,
+          "lng": -0.3707,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Caen West Ring Camera",
+          "lat": 49.1829,
+          "lng": -0.397687,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Caen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.2054,
+          "lng": -0.363816,
+          "note": "Outside Caen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
     }
   ]
 }

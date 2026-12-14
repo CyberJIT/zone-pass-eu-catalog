@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_dk",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "DK"
+  ],
+  "title": "Denmark (Miljøzone)",
+  "description": "Danish Miljøzoner (Copenhagen, Aarhus, Odense, Aalborg)",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "DK_CPH_LEZ",
+      "country": "DK",
+      "city": "Copenhagen",
+      "zone_name": "Copenhagen & Frederiksberg Miljøzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DK_EURO_5_DIESEL",
+        "DK_PETROL_ALL",
+        "DK_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          12.648106,
+          55.6761
+        ],
+        [
+          12.645707,
+          55.7013
+        ],
+        [
+          12.608203,
+          55.715071
+        ],
+        [
+          12.5683,
+          55.7157
+        ],
+        [
+          12.528397,
+          55.715071
+        ],
+        [
+          12.490893,
+          55.7013
+        ],
+        [
+          12.488494,
+          55.6761
+        ],
+        [
+          12.50748,
+          55.6563
+        ],
+        [
+          12.528397,
+          55.637129
+        ],
+        [
+          12.5683,
+          55.6257
+        ],
+        [
+          12.608203,
+          55.637129
+        ],
+        [
+          12.62912,
+          55.6563
+        ],
+        [
+          12.648106,
+          55.6761
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Copenhagen North Arterial ANPR",
+          "lat": 55.7202,
+          "lng": 12.5683,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Copenhagen South Access ANPR",
+          "lat": 55.632,
+          "lng": 12.5683,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Copenhagen West Ring Camera",
+          "lat": 55.6761,
+          "lng": 12.490091,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Copenhagen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 55.73235,
+          "lng": 12.588251,
+          "note": "Outside Copenhagen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DK_AAR_LEZ",
+      "country": "DK",
+      "city": "Aarhus",
+      "zone_name": "Aarhus Miljøzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DK_EURO_5_DIESEL",
+        "DK_PETROL_ALL",
+        "DK_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          10.248797,
+          56.1629
+        ],
+        [
+          10.247448,
+          56.1769
+        ],
+        [
+          10.226348,
+          56.184551
+        ],
+        [
+          10.2039,
+          56.1849
+        ],
+        [
+          10.181452,
+          56.184551
+        ],
+        [
+          10.160352,
+          56.1769
+        ],
+        [
+          10.159003,
+          56.1629
+        ],
+        [
+          10.169684,
+          56.1519
+        ],
+        [
+          10.181452,
+          56.141249
+        ],
+        [
+          10.2039,
+          56.1349
+        ],
+        [
+          10.226348,
+          56.141249
+        ],
+        [
+          10.238116,
+          56.1519
+        ],
+        [
+          10.248797,
+          56.1629
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Aarhus North Arterial ANPR",
+          "lat": 56.1874,
+          "lng": 10.2039,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Aarhus South Access ANPR",
+          "lat": 56.1384,
+          "lng": 10.2039,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Aarhus West Ring Camera",
+          "lat": 56.1629,
+          "lng": 10.159901,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Aarhus Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 56.19415,
+          "lng": 10.215124,
+          "note": "Outside Aarhus LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DK_ODE_LEZ",
+      "country": "DK",
+      "city": "Odense",
+      "zone_name": "Odense Miljøzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DK_EURO_5_DIESEL",
+        "DK_PETROL_ALL",
+        "DK_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          10.437624,
+          55.4038
+        ],
+        [
+          10.436566,
+          55.415
+        ],
+        [
+          10.420012,
+          55.421121
+        ],
+        [
+          10.4024,
+          55.4214
+        ],
+        [
+          10.384788,
+          55.421121
+        ],
+        [
+          10.368234,
+          55.415
+        ],
+        [
+          10.367176,
+          55.4038
+        ],
+        [
+          10.375555,
+          55.395
+        ],
+        [
+          10.384788,
+          55.386479
+        ],
+        [
+          10.4024,
+          55.3814
+        ],
+        [
+          10.420012,
+          55.386479
+        ],
+        [
+          10.429245,
+          55.395
+        ],
+        [
+          10.437624,
+          55.4038
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Odense North Arterial ANPR",
+          "lat": 55.4234,
+          "lng": 10.4024,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Odense South Access ANPR",
+          "lat": 55.3842,
+          "lng": 10.4024,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Odense West Ring Camera",
+          "lat": 55.4038,
+          "lng": 10.36788,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Odense Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 55.4288,
+          "lng": 10.411206,
+          "note": "Outside Odense LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DK_AAL_LEZ",
+      "country": "DK",
+      "city": "Aalborg",
+      "zone_name": "Aalborg Miljøzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DK_EURO_5_DIESEL",
+        "DK_PETROL_ALL",
+        "DK_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          9.95847,
+          57.0488
+        ],
+        [
+          9.957365,
+          57.06
+        ],
+        [
+          9.940085,
+          57.066121
+        ],
+        [
+          9.9217,
+          57.0664
+        ],
+        [
+          9.903315,
+          57.066121
+        ],
+        [
+          9.886035,
+          57.06
+        ],
+        [
+          9.88493,
+          57.0488
+        ],
+        [
+          9.893678,
+          57.04
+        ],
+        [
+          9.903315,
+          57.031479
+        ],
+        [
+          9.9217,
+          57.0264
+        ],
+        [
+          9.940085,
+          57.031479
+        ],
+        [
+          9.949722,
+          57.04
+        ],
+        [
+          9.95847,
+          57.0488
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Aalborg North Arterial ANPR",
+          "lat": 57.0684,
+          "lng": 9.9217,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Aalborg South Access ANPR",
+          "lat": 57.0292,
+          "lng": 9.9217,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Aalborg West Ring Camera",
+          "lat": 57.0488,
+          "lng": 9.885666,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Aalborg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 57.0738,
+          "lng": 9.930892,
+          "note": "Outside Aalborg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

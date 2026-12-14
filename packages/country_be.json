@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_be",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "BE"
+  ],
+  "title": "Belgium (LEZ)",
+  "description": "Belgian Low-Emission Zones (Brussels, Antwerp, Ghent)",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "BE_BRU_LEZ",
+      "country": "BE",
+      "city": "Brussels",
+      "zone_name": "Brussels-Capital Region LEZ",
+      "schedule": "24/7 (foreign plate pre-registration mandatory)",
+      "min_allowed_tags": [
+        "BE_EURO_6_DIESEL",
+        "BE_EURO_5_PETROL",
+        "BE_EV"
+      ],
+      "conditional_tags": {
+        "BE_EURO_5_DIESEL": "Day pass required (max 8-12/year)"
+      },
+      "fine_eur_range": "150-350",
+      "polygon": [
+        [
+          4.438815,
+          50.8503
+        ],
+        [
+          4.436197,
+          50.8811
+        ],
+        [
+          4.395258,
+          50.897931
+        ],
+        [
+          4.3517,
+          50.8987
+        ],
+        [
+          4.308142,
+          50.897931
+        ],
+        [
+          4.267203,
+          50.8811
+        ],
+        [
+          4.264585,
+          50.8503
+        ],
+        [
+          4.285309,
+          50.8261
+        ],
+        [
+          4.308142,
+          50.802669
+        ],
+        [
+          4.3517,
+          50.7887
+        ],
+        [
+          4.395258,
+          50.802669
+        ],
+        [
+          4.418091,
+          50.8261
+        ],
+        [
+          4.438815,
+          50.8503
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Brussels North Arterial ANPR",
+          "lat": 50.9042,
+          "lng": 4.3517,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Brussels South Access ANPR",
+          "lat": 50.7964,
+          "lng": 4.3517,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Brussels West Ring Camera",
+          "lat": 50.8503,
+          "lng": 4.266327,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Brussels Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.91905,
+          "lng": 4.373479,
+          "note": "Outside Brussels LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "BE_ANR_LEZ",
+      "country": "BE",
+      "city": "Antwerp",
+      "zone_name": "Antwerp LEZ (Ring R1)",
+      "schedule": "24/7 (foreign plate pre-registration mandatory)",
+      "min_allowed_tags": [
+        "BE_EURO_6_DIESEL",
+        "BE_EURO_5_PETROL",
+        "BE_EV"
+      ],
+      "conditional_tags": {
+        "BE_EURO_5_DIESEL": "Day pass required (max 8-12/year)"
+      },
+      "fine_eur_range": "150-350",
+      "polygon": [
+        [
+          4.45838,
+          51.2194
+        ],
+        [
+          4.456701,
+          51.239
+        ],
+        [
+          4.43044,
+          51.249711
+        ],
+        [
+          4.4025,
+          51.2502
+        ],
+        [
+          4.37456,
+          51.249711
+        ],
+        [
+          4.348299,
+          51.239
+        ],
+        [
+          4.34662,
+          51.2194
+        ],
+        [
+          4.359914,
+          51.204
+        ],
+        [
+          4.37456,
+          51.189089
+        ],
+        [
+          4.4025,
+          51.1802
+        ],
+        [
+          4.43044,
+          51.189089
+        ],
+        [
+          4.445086,
+          51.204
+        ],
+        [
+          4.45838,
+          51.2194
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Antwerp North Arterial ANPR",
+          "lat": 51.2537,
+          "lng": 4.4025,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Antwerp South Access ANPR",
+          "lat": 51.1851,
+          "lng": 4.4025,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Antwerp West Ring Camera",
+          "lat": 51.2194,
+          "lng": 4.347737,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Antwerp Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.26315,
+          "lng": 4.41647,
+          "note": "Outside Antwerp LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "BE_GNE_LEZ",
+      "country": "BE",
+      "city": "Ghent",
+      "zone_name": "Ghent LEZ (R40 Inner Ring)",
+      "schedule": "24/7 (foreign plate pre-registration mandatory)",
+      "min_allowed_tags": [
+        "BE_EURO_6_DIESEL",
+        "BE_EURO_5_PETROL",
+        "BE_EV"
+      ],
+      "conditional_tags": {
+        "BE_EURO_5_DIESEL": "Day pass required (max 8-12/year)"
+      },
+      "fine_eur_range": "150-350",
+      "polygon": [
+        [
+          3.757172,
+          51.0543
+        ],
+        [
+          3.755977,
+          51.0683
+        ],
+        [
+          3.737286,
+          51.075951
+        ],
+        [
+          3.7174,
+          51.0763
+        ],
+        [
+          3.697514,
+          51.075951
+        ],
+        [
+          3.678823,
+          51.0683
+        ],
+        [
+          3.677628,
+          51.0543
+        ],
+        [
+          3.68709,
+          51.0433
+        ],
+        [
+          3.697514,
+          51.032649
+        ],
+        [
+          3.7174,
+          51.0263
+        ],
+        [
+          3.737286,
+          51.032649
+        ],
+        [
+          3.74771,
+          51.0433
+        ],
+        [
+          3.757172,
+          51.0543
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Ghent North Arterial ANPR",
+          "lat": 51.0788,
+          "lng": 3.7174,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Ghent South Access ANPR",
+          "lat": 51.0298,
+          "lng": 3.7174,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Ghent West Ring Camera",
+          "lat": 51.0543,
+          "lng": 3.678423,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Ghent Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.08555,
+          "lng": 3.727343,
+          "note": "Outside Ghent LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

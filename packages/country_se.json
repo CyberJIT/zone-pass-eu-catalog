@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_se",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "SE"
+  ],
+  "title": "Sweden (Miljözon)",
+  "description": "Swedish Miljözon Class 2/3 (Stockholm, Gothenburg, Malmö, Uppsala)",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "SE_STO_LEZ",
+      "country": "SE",
+      "city": "Stockholm",
+      "zone_name": "Stockholm Miljözon Class 2/3",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          18.143095,
+          59.3293
+        ],
+        [
+          18.140856,
+          59.35058
+        ],
+        [
+          18.105847,
+          59.362209
+        ],
+        [
+          18.0686,
+          59.36274
+        ],
+        [
+          18.031353,
+          59.362209
+        ],
+        [
+          17.996344,
+          59.35058
+        ],
+        [
+          17.994105,
+          59.3293
+        ],
+        [
+          18.011827,
+          59.31258
+        ],
+        [
+          18.031353,
+          59.296391
+        ],
+        [
+          18.0686,
+          59.28674
+        ],
+        [
+          18.105847,
+          59.296391
+        ],
+        [
+          18.125373,
+          59.31258
+        ],
+        [
+          18.143095,
+          59.3293
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Stockholm North Arterial ANPR",
+          "lat": 59.36654,
+          "lng": 18.0686,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Stockholm South Access ANPR",
+          "lat": 59.29206,
+          "lng": 18.0686,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Stockholm West Ring Camera",
+          "lat": 59.3293,
+          "lng": 17.995595,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Stockholm Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 59.3768,
+          "lng": 18.087224,
+          "note": "Outside Stockholm LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_GOT_LEZ",
+      "country": "SE",
+      "city": "Gothenburg",
+      "zone_name": "Gothenburg Miljözon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          12.030757,
+          57.7089
+        ],
+        [
+          12.029069,
+          57.7257
+        ],
+        [
+          12.002678,
+          57.734881
+        ],
+        [
+          11.9746,
+          57.7353
+        ],
+        [
+          11.946522,
+          57.734881
+        ],
+        [
+          11.920131,
+          57.7257
+        ],
+        [
+          11.918443,
+          57.7089
+        ],
+        [
+          11.931803,
+          57.6957
+        ],
+        [
+          11.946522,
+          57.682919
+        ],
+        [
+          11.9746,
+          57.6753
+        ],
+        [
+          12.002678,
+          57.682919
+        ],
+        [
+          12.017397,
+          57.6957
+        ],
+        [
+          12.030757,
+          57.7089
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Gothenburg North Arterial ANPR",
+          "lat": 57.7383,
+          "lng": 11.9746,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Gothenburg South Access ANPR",
+          "lat": 57.6795,
+          "lng": 11.9746,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Gothenburg West Ring Camera",
+          "lat": 57.7089,
+          "lng": 11.919567,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Gothenburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 57.7464,
+          "lng": 11.988639,
+          "note": "Outside Gothenburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_MMX_LEZ",
+      "country": "SE",
+      "city": "Malmö",
+      "zone_name": "Malmö Miljözon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          13.048056,
+          55.605
+        ],
+        [
+          13.046726,
+          55.619
+        ],
+        [
+          13.025928,
+          55.626651
+        ],
+        [
+          13.0038,
+          55.627
+        ],
+        [
+          12.981672,
+          55.626651
+        ],
+        [
+          12.960874,
+          55.619
+        ],
+        [
+          12.959544,
+          55.605
+        ],
+        [
+          12.970072,
+          55.594
+        ],
+        [
+          12.981672,
+          55.583349
+        ],
+        [
+          13.0038,
+          55.577
+        ],
+        [
+          13.025928,
+          55.583349
+        ],
+        [
+          13.037528,
+          55.594
+        ],
+        [
+          13.048056,
+          55.605
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Malmö North Arterial ANPR",
+          "lat": 55.6295,
+          "lng": 13.0038,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Malmö South Access ANPR",
+          "lat": 55.5805,
+          "lng": 13.0038,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Malmö West Ring Camera",
+          "lat": 55.605,
+          "lng": 12.960429,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Malmö Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 55.63625,
+          "lng": 13.014864,
+          "note": "Outside Malmö LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_UPP_LEZ",
+      "country": "SE",
+      "city": "Uppsala",
+      "zone_name": "Uppsala Miljözon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          17.67873,
+          59.8586
+        ],
+        [
+          17.677533,
+          59.8698
+        ],
+        [
+          17.658815,
+          59.875921
+        ],
+        [
+          17.6389,
+          59.8762
+        ],
+        [
+          17.618985,
+          59.875921
+        ],
+        [
+          17.600267,
+          59.8698
+        ],
+        [
+          17.59907,
+          59.8586
+        ],
+        [
+          17.608546,
+          59.8498
+        ],
+        [
+          17.618985,
+          59.841279
+        ],
+        [
+          17.6389,
+          59.8362
+        ],
+        [
+          17.658815,
+          59.841279
+        ],
+        [
+          17.669254,
+          59.8498
+        ],
+        [
+          17.67873,
+          59.8586
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Uppsala North Arterial ANPR",
+          "lat": 59.8782,
+          "lng": 17.6389,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Uppsala South Access ANPR",
+          "lat": 59.839,
+          "lng": 17.6389,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Uppsala West Ring Camera",
+          "lat": 59.8586,
+          "lng": 17.599867,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Uppsala Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 59.8836,
+          "lng": 17.648857,
+          "note": "Outside Uppsala LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

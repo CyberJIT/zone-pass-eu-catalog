@@ -36,13 +36,38 @@ def validate_package(path: Path) -> dict:
     if not data["zones"]:
         raise ValueError(f"{path.name}: zones list must not be empty")
 
+    seen_ids: set[str] = set()
     for z in data["zones"]:
         z_missing = REQUIRED_ZONE_KEYS - set(z.keys())
         if z_missing:
             raise ValueError(f"{path.name}/{z.get('zone_id')}: missing zone keys {z_missing}")
+        zid = z["zone_id"]
+        if zid in seen_ids:
+            raise ValueError(f"{path.name}: duplicate zone_id {zid}")
+        seen_ids.add(zid)
+
         ring = z["polygon"]
         if len(ring) < 4 or ring[0] != ring[-1]:
-            raise ValueError(f"{path.name}/{z['zone_id']}: polygon ring not closed or < 4 points")
+            raise ValueError(f"{path.name}/{zid}: polygon ring not closed or < 4 points")
+        for pt in ring:
+            if not (-15.0 <= pt[0] <= 35.0 and 34.0 <= pt[1] <= 72.0):
+                raise ValueError(f"{path.name}/{zid}: polygon point {pt} out of EU bounds")
+
+        if not z["cameras"]:
+            raise ValueError(f"{path.name}/{zid}: cameras must not be empty")
+        for cam in z["cameras"]:
+            if not {"name", "lat", "lng"}.issubset(cam.keys()):
+                raise ValueError(f"{path.name}/{zid}: camera missing required keys")
+            if not (-15.0 <= cam["lng"] <= 35.0 and 34.0 <= cam["lat"] <= 72.0):
+                raise ValueError(f"{path.name}/{zid}: camera {cam} out of EU bounds")
+
+        if not z["parkings"]:
+            raise ValueError(f"{path.name}/{zid}: parkings must not be empty")
+        for pk in z["parkings"]:
+            if not {"name", "type", "lat", "lng", "note"}.issubset(pk.keys()):
+                raise ValueError(f"{path.name}/{zid}: parking missing required keys")
+            if not (-15.0 <= pk["lng"] <= 35.0 and 34.0 <= pk["lat"] <= 72.0):
+                raise ValueError(f"{path.name}/{zid}: parking {pk} out of EU bounds")
     return data
 
 

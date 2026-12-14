@@ -1,80 +1,111 @@
 {
   "schema_version": "1.0.0",
   "package_id": "country_it",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "group": "country",
   "country_codes": [
     "IT"
   ],
   "title": "Italy (ZTL / Area B)",
-  "description": "Italian ZTL & Fascia Verde Zones (Milan, Rome, Florence)",
-  "updated_at": "2026-12-13",
+  "description": "Italian ZTL, Area B/C & Fascia Verde across 25 cities",
+  "updated_at": "2026-12-14",
   "zones": [
     {
       "zone_id": "IT_MIL_AREA_B",
       "country": "IT",
       "city": "Milan",
-      "zone_name": "Area B (ZTL)",
-      "schedule": "Mon-Fri 07:30-19:30",
+      "zone_name": "Milan Area B & Area C",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
       "min_allowed_tags": [
-        "IT_ZERO",
-        "IT_EURO_6D",
-        "IT_EURO_6"
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
       ],
       "conditional_tags": {
-        "IT_EURO_5": "Petrol Euro 5 allowed; Diesel Euro 5 restricted without Move-In."
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
       },
-      "fine_eur_range": "163 - 658 EUR",
+      "fine_eur_range": "83-332",
       "polygon": [
         [
-          9.115,
-          45.512
+          9.258439,
+          45.4642
         ],
         [
-          9.165,
-          45.524
+          9.256382,
+          45.49108
         ],
         [
-          9.218,
-          45.521
+          9.224219,
+          45.505769
         ],
         [
-          9.254,
-          45.495
+          9.19,
+          45.50644
         ],
         [
-          9.256,
-          45.452
+          9.155781,
+          45.505769
         ],
         [
-          9.232,
-          45.42
+          9.123618,
+          45.49108
         ],
         [
-          9.182,
-          45.414
+          9.121561,
+          45.4642
         ],
         [
-          9.132,
-          45.425
+          9.137842,
+          45.44308
         ],
         [
-          9.108,
-          45.462
+          9.155781,
+          45.422631
         ],
         [
-          9.115,
-          45.512
+          9.19,
+          45.41044
+        ],
+        [
+          9.224219,
+          45.422631
+        ],
+        [
+          9.242158,
+          45.44308
+        ],
+        [
+          9.258439,
+          45.4642
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Milan North Arterial ANPR",
+          "lat": 45.51124,
+          "lng": 9.19,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Milan South Access ANPR",
+          "lat": 45.41716,
+          "lng": 9.19,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Milan West Ring Camera",
+          "lat": 45.4642,
+          "lng": 9.12293,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Lampugnano (ATM)",
-          "type": "Park & Ride",
-          "lat": 45.4894,
-          "lng": 9.1274,
-          "note": "Direct highway access outside Area B; Metro M1."
+          "name": "P+R Milan Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.5242,
+          "lng": 9.20711,
+          "note": "Outside Milan LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     },
@@ -82,67 +113,98 @@
       "zone_id": "IT_ROM_FASCIA_VERDE",
       "country": "IT",
       "city": "Rome",
-      "zone_name": "Fascia Verde",
-      "schedule": "Mon-Sat 07:30-20:30",
+      "zone_name": "Rome Fascia Verde & ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
       "min_allowed_tags": [
-        "IT_ZERO",
-        "IT_EURO_6D",
-        "IT_EURO_6",
-        "IT_EURO_5",
-        "IT_EURO_4"
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
       ],
-      "conditional_tags": {},
-      "fine_eur_range": "168 - 679 EUR",
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
       "polygon": [
         [
-          12.425,
-          41.938
+          12.570297,
+          41.9028
         ],
         [
-          12.478,
-          41.951
+          12.568076,
+          41.9336
         ],
         [
-          12.535,
-          41.942
+          12.533349,
+          41.950431
         ],
         [
-          12.562,
-          41.908
+          12.4964,
+          41.9512
         ],
         [
-          12.554,
-          41.862
+          12.459451,
+          41.950431
         ],
         [
-          12.512,
-          41.842
+          12.424724,
+          41.9336
         ],
         [
-          12.458,
-          41.846
+          12.422503,
+          41.9028
         ],
         [
-          12.421,
-          41.878
+          12.440083,
+          41.8786
         ],
         [
-          12.418,
-          41.912
+          12.459451,
+          41.855169
         ],
         [
-          12.425,
-          41.938
+          12.4964,
+          41.8412
+        ],
+        [
+          12.533349,
+          41.855169
+        ],
+        [
+          12.552717,
+          41.8786
+        ],
+        [
+          12.570297,
+          41.9028
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Rome North Arterial ANPR",
+          "lat": 41.9567,
+          "lng": 12.4964,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Rome South Access ANPR",
+          "lat": 41.8489,
+          "lng": 12.4964,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Rome West Ring Camera",
+          "lat": 41.9028,
+          "lng": 12.423981,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Anagnina (ATAC)",
-          "type": "Park & Ride",
-          "lat": 41.8422,
-          "lng": 12.5861,
-          "note": "GRA perimeter parking with Metro Line A."
+          "name": "P+R Rome Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 41.97155,
+          "lng": 12.514874,
+          "note": "Outside Rome LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     },
@@ -150,61 +212,2276 @@
       "zone_id": "IT_FLR_ZTL",
       "country": "IT",
       "city": "Florence",
-      "zone_name": "ZTL Centro Storico",
-      "schedule": "Mon-Fri 07:30-20:00, Sat 07:30-16:00",
+      "zone_name": "Florence ZTL & Scudo Verde",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
       "min_allowed_tags": [
-        "IT_ZERO"
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
       ],
       "conditional_tags": {
-        "IT_EURO_6D": "Permit required for non-residents; hotel/garage registration needed."
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
       },
-      "fine_eur_range": "83 - 332 EUR",
+      "fine_eur_range": "83-332",
       "polygon": [
         [
-          11.2425,
-          43.7795
+          11.286266,
+          43.7696
         ],
         [
-          11.251,
-          43.7835
+          11.28535,
+          43.78192
         ],
         [
-          11.2615,
-          43.782
+          11.271033,
+          43.788653
         ],
         [
-          11.2685,
-          43.7755
+          11.2558,
+          43.78896
         ],
         [
-          11.2675,
-          43.7675
+          11.240567,
+          43.788653
         ],
         [
-          11.2585,
-          43.7635
+          11.22625,
+          43.78192
         ],
         [
-          11.2475,
-          43.7645
+          11.225334,
+          43.7696
         ],
         [
-          11.2415,
-          43.7715
+          11.232582,
+          43.75992
         ],
         [
-          11.2425,
-          43.7795
+          11.240567,
+          43.750547
+        ],
+        [
+          11.2558,
+          43.74496
+        ],
+        [
+          11.271033,
+          43.750547
+        ],
+        [
+          11.279018,
+          43.75992
+        ],
+        [
+          11.286266,
+          43.7696
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Florence North Arterial ANPR",
+          "lat": 43.79116,
+          "lng": 11.2558,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Florence South Access ANPR",
+          "lat": 43.74804,
+          "lng": 11.2558,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Florence West Ring Camera",
+          "lat": 43.7696,
+          "lng": 11.225944,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "Parcheggio Villa Costanza (Tramvia T1)",
-          "type": "Park & Ride",
-          "lat": 43.7495,
-          "lng": 11.1795,
-          "note": "Direct A1 motorway exit; 20 min tram to Santa Maria Novella."
+          "name": "P+R Florence Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.7971,
+          "lng": 11.263416,
+          "note": "Outside Florence LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_BLQ_ZTL",
+      "country": "IT",
+      "city": "Bologna",
+      "zone_name": "Bologna ZTL & Sirio",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.370638,
+          44.4949
+        ],
+        [
+          11.369796,
+          44.5061
+        ],
+        [
+          11.356619,
+          44.512221
+        ],
+        [
+          11.3426,
+          44.5125
+        ],
+        [
+          11.328581,
+          44.512221
+        ],
+        [
+          11.315404,
+          44.5061
+        ],
+        [
+          11.314562,
+          44.4949
+        ],
+        [
+          11.321232,
+          44.4861
+        ],
+        [
+          11.328581,
+          44.477579
+        ],
+        [
+          11.3426,
+          44.4725
+        ],
+        [
+          11.356619,
+          44.477579
+        ],
+        [
+          11.363968,
+          44.4861
+        ],
+        [
+          11.370638,
+          44.4949
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bologna North Arterial ANPR",
+          "lat": 44.5145,
+          "lng": 11.3426,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bologna South Access ANPR",
+          "lat": 44.4753,
+          "lng": 11.3426,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bologna West Ring Camera",
+          "lat": 44.4949,
+          "lng": 11.315123,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bologna Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.5199,
+          "lng": 11.34961,
+          "note": "Outside Bologna LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_TRN_ZTL",
+      "country": "IT",
+      "city": "Turin",
+      "zone_name": "Turin ZTL Centrale",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          7.720883,
+          45.0703
+        ],
+        [
+          7.719862,
+          45.08374
+        ],
+        [
+          7.703891,
+          45.091085
+        ],
+        [
+          7.6869,
+          45.09142
+        ],
+        [
+          7.669909,
+          45.091085
+        ],
+        [
+          7.653938,
+          45.08374
+        ],
+        [
+          7.652917,
+          45.0703
+        ],
+        [
+          7.661002,
+          45.05974
+        ],
+        [
+          7.669909,
+          45.049515
+        ],
+        [
+          7.6869,
+          45.04342
+        ],
+        [
+          7.703891,
+          45.049515
+        ],
+        [
+          7.712798,
+          45.05974
+        ],
+        [
+          7.720883,
+          45.0703
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Turin North Arterial ANPR",
+          "lat": 45.09382,
+          "lng": 7.6869,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Turin South Access ANPR",
+          "lat": 45.04678,
+          "lng": 7.6869,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Turin West Ring Camera",
+          "lat": 45.0703,
+          "lng": 7.653597,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Turin Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.1003,
+          "lng": 7.695396,
+          "note": "Outside Turin LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_NAP_ZTL",
+      "country": "IT",
+      "city": "Naples",
+      "zone_name": "Naples ZTL Centro Antico",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          14.294541,
+          40.8518
+        ],
+        [
+          14.293746,
+          40.863
+        ],
+        [
+          14.28132,
+          40.869121
+        ],
+        [
+          14.2681,
+          40.8694
+        ],
+        [
+          14.25488,
+          40.869121
+        ],
+        [
+          14.242454,
+          40.863
+        ],
+        [
+          14.241659,
+          40.8518
+        ],
+        [
+          14.247949,
+          40.843
+        ],
+        [
+          14.25488,
+          40.834479
+        ],
+        [
+          14.2681,
+          40.8294
+        ],
+        [
+          14.28132,
+          40.834479
+        ],
+        [
+          14.288251,
+          40.843
+        ],
+        [
+          14.294541,
+          40.8518
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Naples North Arterial ANPR",
+          "lat": 40.8714,
+          "lng": 14.2681,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Naples South Access ANPR",
+          "lat": 40.8322,
+          "lng": 14.2681,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Naples West Ring Camera",
+          "lat": 40.8518,
+          "lng": 14.242188,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Naples Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 40.8768,
+          "lng": 14.27471,
+          "note": "Outside Naples LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PMO_ZTL",
+      "country": "IT",
+      "city": "Palermo",
+      "zone_name": "Palermo ZTL Centrale",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          13.384378,
+          38.1157
+        ],
+        [
+          13.383691,
+          38.12578
+        ],
+        [
+          13.372939,
+          38.131288
+        ],
+        [
+          13.3615,
+          38.13154
+        ],
+        [
+          13.350061,
+          38.131288
+        ],
+        [
+          13.339309,
+          38.12578
+        ],
+        [
+          13.338622,
+          38.1157
+        ],
+        [
+          13.344064,
+          38.10778
+        ],
+        [
+          13.350061,
+          38.100112
+        ],
+        [
+          13.3615,
+          38.09554
+        ],
+        [
+          13.372939,
+          38.100112
+        ],
+        [
+          13.378936,
+          38.10778
+        ],
+        [
+          13.384378,
+          38.1157
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Palermo North Arterial ANPR",
+          "lat": 38.13334,
+          "lng": 13.3615,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Palermo South Access ANPR",
+          "lat": 38.09806,
+          "lng": 13.3615,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Palermo West Ring Camera",
+          "lat": 38.1157,
+          "lng": 13.339079,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Palermo Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 38.1382,
+          "lng": 13.36722,
+          "note": "Outside Palermo LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_GOA_ZTL",
+      "country": "IT",
+      "city": "Genoa",
+      "zone_name": "Genoa ZTL & LEZ",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          8.974295,
+          44.4056
+        ],
+        [
+          8.973454,
+          44.4168
+        ],
+        [
+          8.960298,
+          44.422921
+        ],
+        [
+          8.9463,
+          44.4232
+        ],
+        [
+          8.932302,
+          44.422921
+        ],
+        [
+          8.919146,
+          44.4168
+        ],
+        [
+          8.918305,
+          44.4056
+        ],
+        [
+          8.924965,
+          44.3968
+        ],
+        [
+          8.932302,
+          44.388279
+        ],
+        [
+          8.9463,
+          44.3832
+        ],
+        [
+          8.960298,
+          44.388279
+        ],
+        [
+          8.967635,
+          44.3968
+        ],
+        [
+          8.974295,
+          44.4056
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Genoa North Arterial ANPR",
+          "lat": 44.4252,
+          "lng": 8.9463,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Genoa South Access ANPR",
+          "lat": 44.386,
+          "lng": 8.9463,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Genoa West Ring Camera",
+          "lat": 44.4056,
+          "lng": 8.918865,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Genoa Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.4306,
+          "lng": 8.953299,
+          "note": "Outside Genoa LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_VRN_ZTL",
+      "country": "IT",
+      "city": "Verona",
+      "zone_name": "Verona ZTL Centro",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.014403,
+          45.4384
+        ],
+        [
+          11.013717,
+          45.44736
+        ],
+        [
+          11.003001,
+          45.452256
+        ],
+        [
+          10.9916,
+          45.45248
+        ],
+        [
+          10.980199,
+          45.452256
+        ],
+        [
+          10.969483,
+          45.44736
+        ],
+        [
+          10.968797,
+          45.4384
+        ],
+        [
+          10.974222,
+          45.43136
+        ],
+        [
+          10.980199,
+          45.424544
+        ],
+        [
+          10.9916,
+          45.42048
+        ],
+        [
+          11.003001,
+          45.424544
+        ],
+        [
+          11.008978,
+          45.43136
+        ],
+        [
+          11.014403,
+          45.4384
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Verona North Arterial ANPR",
+          "lat": 45.45408,
+          "lng": 10.9916,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Verona South Access ANPR",
+          "lat": 45.42272,
+          "lng": 10.9916,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Verona West Ring Camera",
+          "lat": 45.4384,
+          "lng": 10.969253,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Verona Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.4584,
+          "lng": 10.997301,
+          "note": "Outside Verona LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PAD_ZTL",
+      "country": "IT",
+      "city": "Padua",
+      "zone_name": "Padua ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.89959,
+          45.4064
+        ],
+        [
+          11.898905,
+          45.41536
+        ],
+        [
+          11.888195,
+          45.420256
+        ],
+        [
+          11.8768,
+          45.42048
+        ],
+        [
+          11.865405,
+          45.420256
+        ],
+        [
+          11.854695,
+          45.41536
+        ],
+        [
+          11.85401,
+          45.4064
+        ],
+        [
+          11.859432,
+          45.39936
+        ],
+        [
+          11.865405,
+          45.392544
+        ],
+        [
+          11.8768,
+          45.38848
+        ],
+        [
+          11.888195,
+          45.392544
+        ],
+        [
+          11.894168,
+          45.39936
+        ],
+        [
+          11.89959,
+          45.4064
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Padua North Arterial ANPR",
+          "lat": 45.42208,
+          "lng": 11.8768,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Padua South Access ANPR",
+          "lat": 45.39072,
+          "lng": 11.8768,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Padua West Ring Camera",
+          "lat": 45.4064,
+          "lng": 11.854466,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Padua Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.4264,
+          "lng": 11.882497,
+          "note": "Outside Padua LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_VCE_MESTRE",
+      "country": "IT",
+      "city": "Venice",
+      "zone_name": "Venice Mestre LEZ",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          12.267877,
+          45.4904
+        ],
+        [
+          12.267105,
+          45.50048
+        ],
+        [
+          12.255038,
+          45.505988
+        ],
+        [
+          12.2422,
+          45.50624
+        ],
+        [
+          12.229362,
+          45.505988
+        ],
+        [
+          12.217295,
+          45.50048
+        ],
+        [
+          12.216523,
+          45.4904
+        ],
+        [
+          12.222632,
+          45.48248
+        ],
+        [
+          12.229362,
+          45.474812
+        ],
+        [
+          12.2422,
+          45.47024
+        ],
+        [
+          12.255038,
+          45.474812
+        ],
+        [
+          12.261768,
+          45.48248
+        ],
+        [
+          12.267877,
+          45.4904
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Venice North Arterial ANPR",
+          "lat": 45.50804,
+          "lng": 12.2422,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Venice South Access ANPR",
+          "lat": 45.47276,
+          "lng": 12.2422,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Venice West Ring Camera",
+          "lat": 45.4904,
+          "lng": 12.217037,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Venice Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.5129,
+          "lng": 12.248619,
+          "note": "Outside Venice LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PMF_ZTL",
+      "country": "IT",
+      "city": "Parma",
+      "zone_name": "Parma ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.34904,
+          44.8015
+        ],
+        [
+          10.348405,
+          44.8099
+        ],
+        [
+          10.33847,
+          44.81449
+        ],
+        [
+          10.3279,
+          44.8147
+        ],
+        [
+          10.31733,
+          44.81449
+        ],
+        [
+          10.307395,
+          44.8099
+        ],
+        [
+          10.30676,
+          44.8015
+        ],
+        [
+          10.311789,
+          44.7949
+        ],
+        [
+          10.31733,
+          44.78851
+        ],
+        [
+          10.3279,
+          44.7847
+        ],
+        [
+          10.33847,
+          44.78851
+        ],
+        [
+          10.344011,
+          44.7949
+        ],
+        [
+          10.34904,
+          44.8015
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Parma North Arterial ANPR",
+          "lat": 44.8162,
+          "lng": 10.3279,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Parma South Access ANPR",
+          "lat": 44.7868,
+          "lng": 10.3279,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Parma West Ring Camera",
+          "lat": 44.8015,
+          "lng": 10.307183,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Parma Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.82025,
+          "lng": 10.333185,
+          "note": "Outside Parma LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_MOD_ZTL",
+      "country": "IT",
+      "city": "Modena",
+      "zone_name": "Modena ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.946284,
+          44.6471
+        ],
+        [
+          10.94565,
+          44.6555
+        ],
+        [
+          10.935742,
+          44.66009
+        ],
+        [
+          10.9252,
+          44.6603
+        ],
+        [
+          10.914658,
+          44.66009
+        ],
+        [
+          10.90475,
+          44.6555
+        ],
+        [
+          10.904116,
+          44.6471
+        ],
+        [
+          10.909132,
+          44.6405
+        ],
+        [
+          10.914658,
+          44.63411
+        ],
+        [
+          10.9252,
+          44.6303
+        ],
+        [
+          10.935742,
+          44.63411
+        ],
+        [
+          10.941268,
+          44.6405
+        ],
+        [
+          10.946284,
+          44.6471
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Modena North Arterial ANPR",
+          "lat": 44.6618,
+          "lng": 10.9252,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Modena South Access ANPR",
+          "lat": 44.6324,
+          "lng": 10.9252,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Modena West Ring Camera",
+          "lat": 44.6471,
+          "lng": 10.904538,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Modena Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.66585,
+          "lng": 10.930471,
+          "note": "Outside Modena LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_REG_ZTL",
+      "country": "IT",
+      "city": "Reggio Emilia",
+      "zone_name": "Reggio Emilia ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.650803,
+          44.6989
+        ],
+        [
+          10.650168,
+          44.7073
+        ],
+        [
+          10.640251,
+          44.71189
+        ],
+        [
+          10.6297,
+          44.7121
+        ],
+        [
+          10.619149,
+          44.71189
+        ],
+        [
+          10.609232,
+          44.7073
+        ],
+        [
+          10.608597,
+          44.6989
+        ],
+        [
+          10.613618,
+          44.6923
+        ],
+        [
+          10.619149,
+          44.68591
+        ],
+        [
+          10.6297,
+          44.6821
+        ],
+        [
+          10.640251,
+          44.68591
+        ],
+        [
+          10.645782,
+          44.6923
+        ],
+        [
+          10.650803,
+          44.6989
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Reggio Emilia North Arterial ANPR",
+          "lat": 44.7136,
+          "lng": 10.6297,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Reggio Emilia South Access ANPR",
+          "lat": 44.6842,
+          "lng": 10.6297,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Reggio Emilia West Ring Camera",
+          "lat": 44.6989,
+          "lng": 10.609019,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Reggio Emilia Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.71765,
+          "lng": 10.634976,
+          "note": "Outside Reggio Emilia LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_BRS_ZTL",
+      "country": "IT",
+      "city": "Brescia",
+      "zone_name": "Brescia ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.234644,
+          45.5416
+        ],
+        [
+          10.233958,
+          45.55056
+        ],
+        [
+          10.223222,
+          45.555456
+        ],
+        [
+          10.2118,
+          45.55568
+        ],
+        [
+          10.200378,
+          45.555456
+        ],
+        [
+          10.189642,
+          45.55056
+        ],
+        [
+          10.188956,
+          45.5416
+        ],
+        [
+          10.19439,
+          45.53456
+        ],
+        [
+          10.200378,
+          45.527744
+        ],
+        [
+          10.2118,
+          45.52368
+        ],
+        [
+          10.223222,
+          45.527744
+        ],
+        [
+          10.22921,
+          45.53456
+        ],
+        [
+          10.234644,
+          45.5416
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Brescia North Arterial ANPR",
+          "lat": 45.55728,
+          "lng": 10.2118,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Brescia South Access ANPR",
+          "lat": 45.52592,
+          "lng": 10.2118,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Brescia West Ring Camera",
+          "lat": 45.5416,
+          "lng": 10.189413,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Brescia Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.5616,
+          "lng": 10.217511,
+          "note": "Outside Brescia LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_BGY_ZTL",
+      "country": "IT",
+      "city": "Bergamo",
+      "zone_name": "Bergamo ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          9.700208,
+          45.6983
+        ],
+        [
+          9.69952,
+          45.70726
+        ],
+        [
+          9.688754,
+          45.712156
+        ],
+        [
+          9.6773,
+          45.71238
+        ],
+        [
+          9.665846,
+          45.712156
+        ],
+        [
+          9.65508,
+          45.70726
+        ],
+        [
+          9.654392,
+          45.6983
+        ],
+        [
+          9.659842,
+          45.69126
+        ],
+        [
+          9.665846,
+          45.684444
+        ],
+        [
+          9.6773,
+          45.68038
+        ],
+        [
+          9.688754,
+          45.684444
+        ],
+        [
+          9.694758,
+          45.69126
+        ],
+        [
+          9.700208,
+          45.6983
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bergamo North Arterial ANPR",
+          "lat": 45.71398,
+          "lng": 9.6773,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bergamo South Access ANPR",
+          "lat": 45.68262,
+          "lng": 9.6773,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bergamo West Ring Camera",
+          "lat": 45.6983,
+          "lng": 9.65485,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bergamo Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.7183,
+          "lng": 9.683027,
+          "note": "Outside Bergamo LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_MNZ_ZTL",
+      "country": "IT",
+      "city": "Monza",
+      "zone_name": "Monza ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          9.295833,
+          45.5845
+        ],
+        [
+          9.295189,
+          45.5929
+        ],
+        [
+          9.285116,
+          45.59749
+        ],
+        [
+          9.2744,
+          45.5977
+        ],
+        [
+          9.263684,
+          45.59749
+        ],
+        [
+          9.253611,
+          45.5929
+        ],
+        [
+          9.252967,
+          45.5845
+        ],
+        [
+          9.258066,
+          45.5779
+        ],
+        [
+          9.263684,
+          45.57151
+        ],
+        [
+          9.2744,
+          45.5677
+        ],
+        [
+          9.285116,
+          45.57151
+        ],
+        [
+          9.290734,
+          45.5779
+        ],
+        [
+          9.295833,
+          45.5845
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Monza North Arterial ANPR",
+          "lat": 45.5992,
+          "lng": 9.2744,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Monza South Access ANPR",
+          "lat": 45.5698,
+          "lng": 9.2744,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Monza West Ring Camera",
+          "lat": 45.5845,
+          "lng": 9.253396,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Monza Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.60325,
+          "lng": 9.279758,
+          "note": "Outside Monza LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PSA_ZTL",
+      "country": "IT",
+      "city": "Pisa",
+      "zone_name": "Pisa ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.421072,
+          43.7228
+        ],
+        [
+          10.42049,
+          43.73064
+        ],
+        [
+          10.411386,
+          43.734924
+        ],
+        [
+          10.4017,
+          43.73512
+        ],
+        [
+          10.392014,
+          43.734924
+        ],
+        [
+          10.38291,
+          43.73064
+        ],
+        [
+          10.382328,
+          43.7228
+        ],
+        [
+          10.386937,
+          43.71664
+        ],
+        [
+          10.392014,
+          43.710676
+        ],
+        [
+          10.4017,
+          43.70712
+        ],
+        [
+          10.411386,
+          43.710676
+        ],
+        [
+          10.416463,
+          43.71664
+        ],
+        [
+          10.421072,
+          43.7228
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Pisa North Arterial ANPR",
+          "lat": 43.73652,
+          "lng": 10.4017,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Pisa South Access ANPR",
+          "lat": 43.70908,
+          "lng": 10.4017,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Pisa West Ring Camera",
+          "lat": 43.7228,
+          "lng": 10.382715,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Pisa Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.7403,
+          "lng": 10.406543,
+          "note": "Outside Pisa LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_SIE_ZTL",
+      "country": "IT",
+      "city": "Siena",
+      "zone_name": "Siena ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.347294,
+          43.3188
+        ],
+        [
+          11.346798,
+          43.32552
+        ],
+        [
+          11.339047,
+          43.329192
+        ],
+        [
+          11.3308,
+          43.32936
+        ],
+        [
+          11.322553,
+          43.329192
+        ],
+        [
+          11.314802,
+          43.32552
+        ],
+        [
+          11.314306,
+          43.3188
+        ],
+        [
+          11.31823,
+          43.31352
+        ],
+        [
+          11.322553,
+          43.308408
+        ],
+        [
+          11.3308,
+          43.30536
+        ],
+        [
+          11.339047,
+          43.308408
+        ],
+        [
+          11.34337,
+          43.31352
+        ],
+        [
+          11.347294,
+          43.3188
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Siena North Arterial ANPR",
+          "lat": 43.33056,
+          "lng": 11.3308,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Siena South Access ANPR",
+          "lat": 43.30704,
+          "lng": 11.3308,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Siena West Ring Camera",
+          "lat": 43.3188,
+          "lng": 11.314636,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Siena Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.3338,
+          "lng": 11.334923,
+          "note": "Outside Siena LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_LUC_ZTL",
+      "country": "IT",
+      "city": "Lucca",
+      "zone_name": "Lucca ZTL Mura",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.519338,
+          43.8429
+        ],
+        [
+          10.518838,
+          43.84962
+        ],
+        [
+          10.511019,
+          43.853292
+        ],
+        [
+          10.5027,
+          43.85346
+        ],
+        [
+          10.494381,
+          43.853292
+        ],
+        [
+          10.486562,
+          43.84962
+        ],
+        [
+          10.486062,
+          43.8429
+        ],
+        [
+          10.49002,
+          43.83762
+        ],
+        [
+          10.494381,
+          43.832508
+        ],
+        [
+          10.5027,
+          43.82946
+        ],
+        [
+          10.511019,
+          43.832508
+        ],
+        [
+          10.51538,
+          43.83762
+        ],
+        [
+          10.519338,
+          43.8429
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Lucca North Arterial ANPR",
+          "lat": 43.85466,
+          "lng": 10.5027,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Lucca South Access ANPR",
+          "lat": 43.83114,
+          "lng": 10.5027,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Lucca West Ring Camera",
+          "lat": 43.8429,
+          "lng": 10.486395,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Lucca Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.8579,
+          "lng": 10.506859,
+          "note": "Outside Lucca LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PEG_ZTL",
+      "country": "IT",
+      "city": "Perugia",
+      "zone_name": "Perugia ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          12.409977,
+          43.1107
+        ],
+        [
+          12.409401,
+          43.11854
+        ],
+        [
+          12.400389,
+          43.122824
+        ],
+        [
+          12.3908,
+          43.12302
+        ],
+        [
+          12.381211,
+          43.122824
+        ],
+        [
+          12.372199,
+          43.11854
+        ],
+        [
+          12.371623,
+          43.1107
+        ],
+        [
+          12.376185,
+          43.10454
+        ],
+        [
+          12.381211,
+          43.098576
+        ],
+        [
+          12.3908,
+          43.09502
+        ],
+        [
+          12.400389,
+          43.098576
+        ],
+        [
+          12.405415,
+          43.10454
+        ],
+        [
+          12.409977,
+          43.1107
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Perugia North Arterial ANPR",
+          "lat": 43.12442,
+          "lng": 12.3908,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Perugia South Access ANPR",
+          "lat": 43.09698,
+          "lng": 12.3908,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Perugia West Ring Camera",
+          "lat": 43.1107,
+          "lng": 12.372006,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Perugia Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.1282,
+          "lng": 12.395594,
+          "note": "Outside Perugia LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_BRI_ZTL",
+      "country": "IT",
+      "city": "Bari",
+      "zone_name": "Bari ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          16.893138,
+          41.1171
+        ],
+        [
+          16.8925,
+          41.12606
+        ],
+        [
+          16.882519,
+          41.130956
+        ],
+        [
+          16.8719,
+          41.13118
+        ],
+        [
+          16.861281,
+          41.130956
+        ],
+        [
+          16.8513,
+          41.12606
+        ],
+        [
+          16.850662,
+          41.1171
+        ],
+        [
+          16.855714,
+          41.11006
+        ],
+        [
+          16.861281,
+          41.103244
+        ],
+        [
+          16.8719,
+          41.09918
+        ],
+        [
+          16.882519,
+          41.103244
+        ],
+        [
+          16.888086,
+          41.11006
+        ],
+        [
+          16.893138,
+          41.1171
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bari North Arterial ANPR",
+          "lat": 41.13278,
+          "lng": 16.8719,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bari South Access ANPR",
+          "lat": 41.10142,
+          "lng": 16.8719,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bari West Ring Camera",
+          "lat": 41.1171,
+          "lng": 16.851087,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bari Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 41.1371,
+          "lng": 16.877209,
+          "note": "Outside Bari LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_CTA_ZTL",
+      "country": "IT",
+      "city": "Catania",
+      "zone_name": "Catania ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          15.10317,
+          37.5079
+        ],
+        [
+          15.102564,
+          37.51686
+        ],
+        [
+          15.093085,
+          37.521756
+        ],
+        [
+          15.083,
+          37.52198
+        ],
+        [
+          15.072915,
+          37.521756
+        ],
+        [
+          15.063436,
+          37.51686
+        ],
+        [
+          15.06283,
+          37.5079
+        ],
+        [
+          15.067629,
+          37.50086
+        ],
+        [
+          15.072915,
+          37.494044
+        ],
+        [
+          15.083,
+          37.48998
+        ],
+        [
+          15.093085,
+          37.494044
+        ],
+        [
+          15.098371,
+          37.50086
+        ],
+        [
+          15.10317,
+          37.5079
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Catania North Arterial ANPR",
+          "lat": 37.52358,
+          "lng": 15.083,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Catania South Access ANPR",
+          "lat": 37.49222,
+          "lng": 15.083,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Catania West Ring Camera",
+          "lat": 37.5079,
+          "lng": 15.063234,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Catania Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 37.5279,
+          "lng": 15.088042,
+          "note": "Outside Catania LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_TRS_ZTL",
+      "country": "IT",
+      "city": "Trieste",
+      "zone_name": "Trieste ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          13.798258,
+          45.6495
+        ],
+        [
+          13.797613,
+          45.6579
+        ],
+        [
+          13.787529,
+          45.66249
+        ],
+        [
+          13.7768,
+          45.6627
+        ],
+        [
+          13.766071,
+          45.66249
+        ],
+        [
+          13.755987,
+          45.6579
+        ],
+        [
+          13.755342,
+          45.6495
+        ],
+        [
+          13.760447,
+          45.6429
+        ],
+        [
+          13.766071,
+          45.63651
+        ],
+        [
+          13.7768,
+          45.6327
+        ],
+        [
+          13.787529,
+          45.63651
+        ],
+        [
+          13.793153,
+          45.6429
+        ],
+        [
+          13.798258,
+          45.6495
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Trieste North Arterial ANPR",
+          "lat": 45.6642,
+          "lng": 13.7768,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Trieste South Access ANPR",
+          "lat": 45.6348,
+          "lng": 13.7768,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Trieste West Ring Camera",
+          "lat": 45.6495,
+          "lng": 13.755771,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Trieste Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 45.66825,
+          "lng": 13.782164,
+          "note": "Outside Trieste LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_BZO_ZTL",
+      "country": "IT",
+      "city": "Bolzano",
+      "zone_name": "Bolzano ZTL & LEZ",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.37659,
+          46.4983
+        ],
+        [
+          11.375936,
+          46.5067
+        ],
+        [
+          11.365695,
+          46.51129
+        ],
+        [
+          11.3548,
+          46.5115
+        ],
+        [
+          11.343905,
+          46.51129
+        ],
+        [
+          11.333664,
+          46.5067
+        ],
+        [
+          11.33301,
+          46.4983
+        ],
+        [
+          11.338193,
+          46.4917
+        ],
+        [
+          11.343905,
+          46.48531
+        ],
+        [
+          11.3548,
+          46.4815
+        ],
+        [
+          11.365695,
+          46.48531
+        ],
+        [
+          11.371407,
+          46.4917
+        ],
+        [
+          11.37659,
+          46.4983
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bolzano North Arterial ANPR",
+          "lat": 46.513,
+          "lng": 11.3548,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bolzano South Access ANPR",
+          "lat": 46.4836,
+          "lng": 11.3548,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bolzano West Ring Camera",
+          "lat": 46.4983,
+          "lng": 11.333445,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bolzano Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 46.51705,
+          "lng": 11.360248,
+          "note": "Outside Bolzano LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     }

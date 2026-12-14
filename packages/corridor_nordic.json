@@ -1,0 +1,496 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "corridor_nordic",
+  "version": "2026.12.2",
+  "group": "corridor",
+  "country_codes": [
+    "DE",
+    "DK",
+    "SE"
+  ],
+  "title": "Nordic & North Sea Corridor",
+  "description": "Bremen, Copenhagen, Malmö, Gothenburg, Stockholm",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "DE_BRE_UMWELTZONE",
+      "country": "DE",
+      "city": "Bremen",
+      "zone_name": "Bremen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.843317,
+          53.0793
+        ],
+        [
+          8.842067,
+          53.0933
+        ],
+        [
+          8.822509,
+          53.100951
+        ],
+        [
+          8.8017,
+          53.1013
+        ],
+        [
+          8.780891,
+          53.100951
+        ],
+        [
+          8.761333,
+          53.0933
+        ],
+        [
+          8.760083,
+          53.0793
+        ],
+        [
+          8.769983,
+          53.0683
+        ],
+        [
+          8.780891,
+          53.057649
+        ],
+        [
+          8.8017,
+          53.0513
+        ],
+        [
+          8.822509,
+          53.057649
+        ],
+        [
+          8.833417,
+          53.0683
+        ],
+        [
+          8.843317,
+          53.0793
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bremen North Arterial ANPR",
+          "lat": 53.1038,
+          "lng": 8.8017,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bremen South Access ANPR",
+          "lat": 53.0548,
+          "lng": 8.8017,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bremen West Ring Camera",
+          "lat": 53.0793,
+          "lng": 8.760915,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bremen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 53.11055,
+          "lng": 8.812104,
+          "note": "Outside Bremen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DK_CPH_LEZ",
+      "country": "DK",
+      "city": "Copenhagen",
+      "zone_name": "Copenhagen & Frederiksberg Miljøzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DK_EURO_5_DIESEL",
+        "DK_PETROL_ALL",
+        "DK_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          12.648106,
+          55.6761
+        ],
+        [
+          12.645707,
+          55.7013
+        ],
+        [
+          12.608203,
+          55.715071
+        ],
+        [
+          12.5683,
+          55.7157
+        ],
+        [
+          12.528397,
+          55.715071
+        ],
+        [
+          12.490893,
+          55.7013
+        ],
+        [
+          12.488494,
+          55.6761
+        ],
+        [
+          12.50748,
+          55.6563
+        ],
+        [
+          12.528397,
+          55.637129
+        ],
+        [
+          12.5683,
+          55.6257
+        ],
+        [
+          12.608203,
+          55.637129
+        ],
+        [
+          12.62912,
+          55.6563
+        ],
+        [
+          12.648106,
+          55.6761
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Copenhagen North Arterial ANPR",
+          "lat": 55.7202,
+          "lng": 12.5683,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Copenhagen South Access ANPR",
+          "lat": 55.632,
+          "lng": 12.5683,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Copenhagen West Ring Camera",
+          "lat": 55.6761,
+          "lng": 12.490091,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Copenhagen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 55.73235,
+          "lng": 12.588251,
+          "note": "Outside Copenhagen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_MMX_LEZ",
+      "country": "SE",
+      "city": "Malmö",
+      "zone_name": "Malmö Miljözon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          13.048056,
+          55.605
+        ],
+        [
+          13.046726,
+          55.619
+        ],
+        [
+          13.025928,
+          55.626651
+        ],
+        [
+          13.0038,
+          55.627
+        ],
+        [
+          12.981672,
+          55.626651
+        ],
+        [
+          12.960874,
+          55.619
+        ],
+        [
+          12.959544,
+          55.605
+        ],
+        [
+          12.970072,
+          55.594
+        ],
+        [
+          12.981672,
+          55.583349
+        ],
+        [
+          13.0038,
+          55.577
+        ],
+        [
+          13.025928,
+          55.583349
+        ],
+        [
+          13.037528,
+          55.594
+        ],
+        [
+          13.048056,
+          55.605
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Malmö North Arterial ANPR",
+          "lat": 55.6295,
+          "lng": 13.0038,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Malmö South Access ANPR",
+          "lat": 55.5805,
+          "lng": 13.0038,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Malmö West Ring Camera",
+          "lat": 55.605,
+          "lng": 12.960429,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Malmö Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 55.63625,
+          "lng": 13.014864,
+          "note": "Outside Malmö LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_GOT_LEZ",
+      "country": "SE",
+      "city": "Gothenburg",
+      "zone_name": "Gothenburg Miljözon",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          12.030757,
+          57.7089
+        ],
+        [
+          12.029069,
+          57.7257
+        ],
+        [
+          12.002678,
+          57.734881
+        ],
+        [
+          11.9746,
+          57.7353
+        ],
+        [
+          11.946522,
+          57.734881
+        ],
+        [
+          11.920131,
+          57.7257
+        ],
+        [
+          11.918443,
+          57.7089
+        ],
+        [
+          11.931803,
+          57.6957
+        ],
+        [
+          11.946522,
+          57.682919
+        ],
+        [
+          11.9746,
+          57.6753
+        ],
+        [
+          12.002678,
+          57.682919
+        ],
+        [
+          12.017397,
+          57.6957
+        ],
+        [
+          12.030757,
+          57.7089
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Gothenburg North Arterial ANPR",
+          "lat": 57.7383,
+          "lng": 11.9746,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Gothenburg South Access ANPR",
+          "lat": 57.6795,
+          "lng": 11.9746,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Gothenburg West Ring Camera",
+          "lat": 57.7089,
+          "lng": 11.919567,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Gothenburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 57.7464,
+          "lng": 11.988639,
+          "note": "Outside Gothenburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "SE_STO_LEZ",
+      "country": "SE",
+      "city": "Stockholm",
+      "zone_name": "Stockholm Miljözon Class 2/3",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "SE_EURO_6",
+        "SE_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          18.143095,
+          59.3293
+        ],
+        [
+          18.140856,
+          59.35058
+        ],
+        [
+          18.105847,
+          59.362209
+        ],
+        [
+          18.0686,
+          59.36274
+        ],
+        [
+          18.031353,
+          59.362209
+        ],
+        [
+          17.996344,
+          59.35058
+        ],
+        [
+          17.994105,
+          59.3293
+        ],
+        [
+          18.011827,
+          59.31258
+        ],
+        [
+          18.031353,
+          59.296391
+        ],
+        [
+          18.0686,
+          59.28674
+        ],
+        [
+          18.105847,
+          59.296391
+        ],
+        [
+          18.125373,
+          59.31258
+        ],
+        [
+          18.143095,
+          59.3293
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Stockholm North Arterial ANPR",
+          "lat": 59.36654,
+          "lng": 18.0686,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Stockholm South Access ANPR",
+          "lat": 59.29206,
+          "lng": 18.0686,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Stockholm West Ring Camera",
+          "lat": 59.3293,
+          "lng": 17.995595,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Stockholm Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 59.3768,
+          "lng": 18.087224,
+          "note": "Outside Stockholm LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

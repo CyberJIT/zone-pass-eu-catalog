@@ -1,83 +1,242 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T15:53:49Z",
+  "generated_at": "2026-12-14T12:58:39Z",
   "base_url": "https://raw.githubusercontent.com/CyberJIT/zone-pass-eu-catalog/main/",
   "packages": [
     {
+      "package_id": "corridor_benelux_rhine",
+      "version": "2026.12.2",
+      "group": "corridor",
+      "country_codes": [
+        "NL",
+        "BE",
+        "DE",
+        "FR"
+      ],
+      "title": "Benelux <-> Rhine-Ruhr Corridor",
+      "description": "Amsterdam, Rotterdam, Utrecht, Antwerp, Brussels, Ghent, Aachen, Cologne, Düsseldorf, Frankfurt, Stuttgart, Strasbourg",
+      "file": "packages/corridor_benelux_rhine.json",
+      "zone_count": 12,
+      "size_bytes": 23804,
+      "sha256": "b1e15f9d4a7345a6f8e238da5b898d6d3e527b746d43e0d1b4523e54d6c65d8c",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "corridor_de_it",
+      "version": "2026.12.2",
+      "group": "corridor",
+      "country_codes": [
+        "DE",
+        "AT",
+        "IT"
+      ],
+      "title": "Germany <-> Italy Alpine Corridor",
+      "description": "Munich, Innsbruck, Bolzano, Verona, Milan, Bologna, Florence, Rome",
+      "file": "packages/corridor_de_it.json",
+      "zone_count": 8,
+      "size_bytes": 16570,
+      "sha256": "15dd5bd77aa203c1e78cc03f8da6d55742bb9a35c8f2170e7333584428ef4c79",
+      "updated_at": "2026-12-14"
+    },
+    {
       "package_id": "corridor_es_fr",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "group": "corridor",
       "country_codes": [
         "ES",
         "FR"
       ],
       "title": "Spain <-> France Corridor",
-      "description": "Popular road-trip corridor: Madrid, Barcelona, Lyon, Paris",
+      "description": "Popular road-trip corridor: Madrid, Zaragoza, Barcelona, Perpignan, Montpellier, Lyon, Paris, San Sebastián, Bayonne, Bordeaux",
       "file": "packages/corridor_es_fr.json",
+      "zone_count": 10,
+      "size_bytes": 45794,
+      "sha256": "9d15a71e213713b947325dff01d480fe268eebcb1123c623242bee439a9a11e6",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "corridor_mediterranean",
+      "version": "2026.12.2",
+      "group": "corridor",
+      "country_codes": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "title": "Mediterranean Coast Corridor",
+      "description": "Málaga, Granada, Murcia, Alicante, Valencia, Barcelona, Perpignan, Montpellier, Marseille, Nice, Genoa, Pisa, Florence, Rome",
+      "file": "packages/corridor_mediterranean.json",
+      "zone_count": 14,
+      "size_bytes": 28846,
+      "sha256": "4bb951cec302a82b44df000d742c4889a99b7b07377373ac7072630d27151489",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "corridor_nordic",
+      "version": "2026.12.2",
+      "group": "corridor",
+      "country_codes": [
+        "DE",
+        "DK",
+        "SE"
+      ],
+      "title": "Nordic & North Sea Corridor",
+      "description": "Bremen, Copenhagen, Malmö, Gothenburg, Stockholm",
+      "file": "packages/corridor_nordic.json",
+      "zone_count": 5,
+      "size_bytes": 9894,
+      "sha256": "961e739d65ffdf9d88fc5f3e878ab2e9c65002de5cf74d0825ac54fd22bb0f96",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_at",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "AT"
+      ],
+      "title": "Austria (Umweltzone)",
+      "description": "Austrian Low-Emission & IG-L zones (Vienna, Graz, Linz, Innsbruck)",
+      "file": "packages/country_at.json",
       "zone_count": 4,
-      "size_bytes": 31130,
-      "sha256": "7f43a92eaa3360390f747ecf25bcfae0990db189a0a9bd3af7121fca02e84ab0",
-      "updated_at": "2026-12-13"
+      "size_bytes": 7911,
+      "sha256": "9562e85cd0e56058c111ff07dd4eb9174f4b344361b0e1c0aa225991a92d9131",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_be",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "BE"
+      ],
+      "title": "Belgium (LEZ)",
+      "description": "Belgian Low-Emission Zones (Brussels, Antwerp, Ghent)",
+      "file": "packages/country_be.json",
+      "zone_count": 3,
+      "size_bytes": 6402,
+      "sha256": "cfe999c89445fd1fb20f7fc77dca5a1bacffc7cd12c743065c2353fc26725d52",
+      "updated_at": "2026-12-14"
     },
     {
       "package_id": "country_de",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "group": "country",
       "country_codes": [
         "DE"
       ],
       "title": "Germany (Umweltzone)",
-      "description": "German Umweltzonen (Berlin, Munich)",
+      "description": "German Umweltzonen across 33 cities & Ruhrgebiet",
       "file": "packages/country_de.json",
-      "zone_count": 2,
-      "size_bytes": 2534,
-      "sha256": "84084b5651fb09bec6221381db4fdbf042ef7aa17b421135efaf10d0629a183f",
-      "updated_at": "2026-12-13"
+      "zone_count": 33,
+      "size_bytes": 62596,
+      "sha256": "79fb362afa9db6831c9530d5369791802ea496525dd62d24643056419366cfa3",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_dk",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "DK"
+      ],
+      "title": "Denmark (Miljøzone)",
+      "description": "Danish Miljøzoner (Copenhagen, Aarhus, Odense, Aalborg)",
+      "file": "packages/country_dk.json",
+      "zone_count": 4,
+      "size_bytes": 8017,
+      "sha256": "7859c74a961a74577d8c8c063c7dbaf09a864dba93a0e749381f038e2939a3fe",
+      "updated_at": "2026-12-14"
     },
     {
       "package_id": "country_es",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "group": "country",
       "country_codes": [
         "ES"
       ],
       "title": "Spain (ZBE)",
-      "description": "Spanish Low-Emission Zones (Madrid, Barcelona, Valencia)",
+      "description": "Spanish Zonas de Bajas Emisiones across 31 cities & towns",
       "file": "packages/country_es.json",
-      "zone_count": 3,
-      "size_bytes": 29732,
-      "sha256": "da8f76161505e6c65d7d24cffc94edf8dcf8440444039bf184e1fb10376128b7",
-      "updated_at": "2026-12-13"
+      "zone_count": 32,
+      "size_bytes": 90210,
+      "sha256": "dd552a1c48faf47de97feca981b49c6601098bf92ede136caffefae63ef99649",
+      "updated_at": "2026-12-14"
     },
     {
       "package_id": "country_fr",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "group": "country",
       "country_codes": [
         "FR"
       ],
       "title": "France (Crit'Air)",
-      "description": "French ZFE-m Low-Emission Zones (Paris, Lyon, Marseille)",
+      "description": "French Zones à Faibles Émissions (ZFE-m) across 30 cities",
       "file": "packages/country_fr.json",
-      "zone_count": 3,
-      "size_bytes": 3474,
-      "sha256": "521672ae20fdc74519be06d6cc71d74bae1f3b38c1e71d7b3d18b5c454cedb61",
-      "updated_at": "2026-12-13"
+      "zone_count": 30,
+      "size_bytes": 60984,
+      "sha256": "50ba086c9d02ead0a79e740bb4d991d45f1efb3f074b0b6db5f344643397283c",
+      "updated_at": "2026-12-14"
     },
     {
       "package_id": "country_it",
-      "version": "2026.12.1",
+      "version": "2026.12.2",
       "group": "country",
       "country_codes": [
         "IT"
       ],
       "title": "Italy (ZTL / Area B)",
-      "description": "Italian ZTL & Fascia Verde Zones (Milan, Rome, Florence)",
+      "description": "Italian ZTL, Area B/C & Fascia Verde across 25 cities",
       "file": "packages/country_it.json",
-      "zone_count": 3,
-      "size_bytes": 4063,
-      "sha256": "1841ae9b164dda8c2d74f3732cabe3512da2756c2cb37c1cb5981cf705dc897b",
-      "updated_at": "2026-12-13"
+      "zone_count": 25,
+      "size_bytes": 51730,
+      "sha256": "1db7b660a792fdd3e432d50c0e8c42d51c560ed66f55f8a52ab8ddbb77665c0f",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_nl",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "NL"
+      ],
+      "title": "Netherlands (Milieuzone)",
+      "description": "Dutch Milieuzones across 12 cities",
+      "file": "packages/country_nl.json",
+      "zone_count": 12,
+      "size_bytes": 23413,
+      "sha256": "8905cc628559ba509c9df5ffead96b53ba01978c5df61df4371d0f31af28045b",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_pt",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "PT"
+      ],
+      "title": "Portugal (ZER)",
+      "description": "Portuguese Zona de Emissões Reduzidas (Lisbon)",
+      "file": "packages/country_pt.json",
+      "zone_count": 1,
+      "size_bytes": 2211,
+      "sha256": "cd94e03bf5409877e452427b7c107621c2d73ada814d2267269322fe5beb8beb",
+      "updated_at": "2026-12-14"
+    },
+    {
+      "package_id": "country_se",
+      "version": "2026.12.2",
+      "group": "country",
+      "country_codes": [
+        "SE"
+      ],
+      "title": "Sweden (Miljözon)",
+      "description": "Swedish Miljözon Class 2/3 (Stockholm, Gothenburg, Malmö, Uppsala)",
+      "file": "packages/country_se.json",
+      "zone_count": 4,
+      "size_bytes": 7939,
+      "sha256": "cea2d1ee761febc693ea5c9b9847150b41dcec5cbdc3cd251536b2a83d7ec7a6",
+      "updated_at": "2026-12-14"
     }
   ]
 }

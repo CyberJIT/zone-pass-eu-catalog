@@ -1,0 +1,1402 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "corridor_mediterranean",
+  "version": "2026.12.2",
+  "group": "corridor",
+  "country_codes": [
+    "ES",
+    "FR",
+    "IT"
+  ],
+  "title": "Mediterranean Coast Corridor",
+  "description": "Málaga, Granada, Murcia, Alicante, Valencia, Barcelona, Perpignan, Montpellier, Marseille, Nice, Genoa, Pisa, Florence, Rome",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "ES_AGP_ZBE",
+      "country": "ES",
+      "city": "Málaga",
+      "zone_name": "Málaga ZBE Centro",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          -4.398944,
+          36.7213
+        ],
+        [
+          -4.399618,
+          36.73138
+        ],
+        [
+          -4.410172,
+          36.736888
+        ],
+        [
+          -4.4214,
+          36.73714
+        ],
+        [
+          -4.432628,
+          36.736888
+        ],
+        [
+          -4.443182,
+          36.73138
+        ],
+        [
+          -4.443856,
+          36.7213
+        ],
+        [
+          -4.438514,
+          36.71338
+        ],
+        [
+          -4.432628,
+          36.705712
+        ],
+        [
+          -4.4214,
+          36.70114
+        ],
+        [
+          -4.410172,
+          36.705712
+        ],
+        [
+          -4.404286,
+          36.71338
+        ],
+        [
+          -4.398944,
+          36.7213
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Málaga North Arterial ANPR",
+          "lat": 36.73894,
+          "lng": -4.4214,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Málaga South Access ANPR",
+          "lat": 36.70366,
+          "lng": -4.4214,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Málaga West Ring Camera",
+          "lat": 36.7213,
+          "lng": -4.443407,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Málaga Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 36.7438,
+          "lng": -4.415786,
+          "note": "Outside Málaga LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "ES_GRX_ZBE",
+      "country": "ES",
+      "city": "Granada",
+      "zone_name": "Granada ZBE",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          -3.576009,
+          37.1773
+        ],
+        [
+          -3.576688,
+          37.18738
+        ],
+        [
+          -3.587304,
+          37.192888
+        ],
+        [
+          -3.5986,
+          37.19314
+        ],
+        [
+          -3.609896,
+          37.192888
+        ],
+        [
+          -3.620512,
+          37.18738
+        ],
+        [
+          -3.621191,
+          37.1773
+        ],
+        [
+          -3.615817,
+          37.16938
+        ],
+        [
+          -3.609896,
+          37.161712
+        ],
+        [
+          -3.5986,
+          37.15714
+        ],
+        [
+          -3.587304,
+          37.161712
+        ],
+        [
+          -3.581383,
+          37.16938
+        ],
+        [
+          -3.576009,
+          37.1773
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Granada North Arterial ANPR",
+          "lat": 37.19494,
+          "lng": -3.5986,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Granada South Access ANPR",
+          "lat": 37.15966,
+          "lng": -3.5986,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Granada West Ring Camera",
+          "lat": 37.1773,
+          "lng": -3.620739,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Granada Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 37.1998,
+          "lng": -3.592952,
+          "note": "Outside Granada LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "ES_MJV_ZBE",
+      "country": "ES",
+      "city": "Murcia",
+      "zone_name": "Murcia ZBE",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          -1.110398,
+          37.9922
+        ],
+        [
+          -1.111008,
+          38.00116
+        ],
+        [
+          -1.120549,
+          38.006056
+        ],
+        [
+          -1.1307,
+          38.00628
+        ],
+        [
+          -1.140851,
+          38.006056
+        ],
+        [
+          -1.150392,
+          38.00116
+        ],
+        [
+          -1.151002,
+          37.9922
+        ],
+        [
+          -1.146172,
+          37.98516
+        ],
+        [
+          -1.140851,
+          37.978344
+        ],
+        [
+          -1.1307,
+          37.97428
+        ],
+        [
+          -1.120549,
+          37.978344
+        ],
+        [
+          -1.115228,
+          37.98516
+        ],
+        [
+          -1.110398,
+          37.9922
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Murcia North Arterial ANPR",
+          "lat": 38.00788,
+          "lng": -1.1307,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Murcia South Access ANPR",
+          "lat": 37.97652,
+          "lng": -1.1307,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Murcia West Ring Camera",
+          "lat": 37.9922,
+          "lng": -1.150596,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Murcia Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 38.0122,
+          "lng": -1.125624,
+          "note": "Outside Murcia LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "ES_ALC_ZBE",
+      "country": "ES",
+      "city": "Alicante",
+      "zone_name": "Alicante ZBE",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          -0.460599,
+          38.3452
+        ],
+        [
+          -0.461212,
+          38.35416
+        ],
+        [
+          -0.4708,
+          38.359056
+        ],
+        [
+          -0.481,
+          38.35928
+        ],
+        [
+          -0.4912,
+          38.359056
+        ],
+        [
+          -0.500788,
+          38.35416
+        ],
+        [
+          -0.501401,
+          38.3452
+        ],
+        [
+          -0.496547,
+          38.33816
+        ],
+        [
+          -0.4912,
+          38.331344
+        ],
+        [
+          -0.481,
+          38.32728
+        ],
+        [
+          -0.4708,
+          38.331344
+        ],
+        [
+          -0.465453,
+          38.33816
+        ],
+        [
+          -0.460599,
+          38.3452
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Alicante North Arterial ANPR",
+          "lat": 38.36088,
+          "lng": -0.481,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Alicante South Access ANPR",
+          "lat": 38.32952,
+          "lng": -0.481,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Alicante West Ring Camera",
+          "lat": 38.3452,
+          "lng": -0.500993,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Alicante Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 38.3652,
+          "lng": -0.4759,
+          "note": "Outside Alicante LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "ES_VLC_ZBE",
+      "country": "ES",
+      "city": "Valencia",
+      "zone_name": "Valencia ZBE",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          -0.343915,
+          39.4699
+        ],
+        [
+          -0.344888,
+          39.4839
+        ],
+        [
+          -0.360107,
+          39.491551
+        ],
+        [
+          -0.3763,
+          39.4919
+        ],
+        [
+          -0.392493,
+          39.491551
+        ],
+        [
+          -0.407712,
+          39.4839
+        ],
+        [
+          -0.408685,
+          39.4699
+        ],
+        [
+          -0.400981,
+          39.4589
+        ],
+        [
+          -0.392493,
+          39.448249
+        ],
+        [
+          -0.3763,
+          39.4419
+        ],
+        [
+          -0.360107,
+          39.448249
+        ],
+        [
+          -0.351619,
+          39.4589
+        ],
+        [
+          -0.343915,
+          39.4699
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Valencia North Arterial ANPR",
+          "lat": 39.4944,
+          "lng": -0.3763,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Valencia South Access ANPR",
+          "lat": 39.4454,
+          "lng": -0.3763,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Valencia West Ring Camera",
+          "lat": 39.4699,
+          "lng": -0.408037,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Valencia Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 39.50115,
+          "lng": -0.368204,
+          "note": "Outside Valencia LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "ES_BCN_ZBE_RONDES",
+      "country": "ES",
+      "city": "Barcelona",
+      "zone_name": "Barcelona ZBE Rondes",
+      "schedule": "Mon-Fri 07:00-20:00 (24/7 in Centro)",
+      "min_allowed_tags": [
+        "DGT_0",
+        "DGT_ECO",
+        "DGT_C"
+      ],
+      "conditional_tags": {
+        "DGT_B": "Allowed outside central core or with garage"
+      },
+      "fine_eur_range": "200",
+      "polygon": [
+        [
+          2.233377,
+          41.3851
+        ],
+        [
+          2.231575,
+          41.4103
+        ],
+        [
+          2.203389,
+          41.424071
+        ],
+        [
+          2.1734,
+          41.4247
+        ],
+        [
+          2.143411,
+          41.424071
+        ],
+        [
+          2.115225,
+          41.4103
+        ],
+        [
+          2.113423,
+          41.3851
+        ],
+        [
+          2.127691,
+          41.3653
+        ],
+        [
+          2.143411,
+          41.346129
+        ],
+        [
+          2.1734,
+          41.3347
+        ],
+        [
+          2.203389,
+          41.346129
+        ],
+        [
+          2.219109,
+          41.3653
+        ],
+        [
+          2.233377,
+          41.3851
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Barcelona North Arterial ANPR",
+          "lat": 41.4292,
+          "lng": 2.1734,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Barcelona South Access ANPR",
+          "lat": 41.341,
+          "lng": 2.1734,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Barcelona West Ring Camera",
+          "lat": 41.3851,
+          "lng": 2.114622,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Barcelona Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 41.44135,
+          "lng": 2.188394,
+          "note": "Outside Barcelona LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_PGF_ZFE",
+      "country": "FR",
+      "city": "Perpignan",
+      "zone_name": "Perpignan Méditerranée ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          2.916567,
+          42.6887
+        ],
+        [
+          2.915913,
+          42.69766
+        ],
+        [
+          2.905684,
+          42.702556
+        ],
+        [
+          2.8948,
+          42.70278
+        ],
+        [
+          2.883916,
+          42.702556
+        ],
+        [
+          2.873687,
+          42.69766
+        ],
+        [
+          2.873033,
+          42.6887
+        ],
+        [
+          2.878211,
+          42.68166
+        ],
+        [
+          2.883916,
+          42.674844
+        ],
+        [
+          2.8948,
+          42.67078
+        ],
+        [
+          2.905684,
+          42.674844
+        ],
+        [
+          2.911389,
+          42.68166
+        ],
+        [
+          2.916567,
+          42.6887
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Perpignan North Arterial ANPR",
+          "lat": 42.70438,
+          "lng": 2.8948,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Perpignan South Access ANPR",
+          "lat": 42.67302,
+          "lng": 2.8948,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Perpignan West Ring Camera",
+          "lat": 42.6887,
+          "lng": 2.873468,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Perpignan Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 42.7087,
+          "lng": 2.900242,
+          "note": "Outside Perpignan LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_MPL_ZFE",
+      "country": "FR",
+      "city": "Montpellier",
+      "zone_name": "Montpellier ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          3.909847,
+          43.6108
+        ],
+        [
+          3.908851,
+          43.62424
+        ],
+        [
+          3.893274,
+          43.631585
+        ],
+        [
+          3.8767,
+          43.63192
+        ],
+        [
+          3.860126,
+          43.631585
+        ],
+        [
+          3.844549,
+          43.62424
+        ],
+        [
+          3.843553,
+          43.6108
+        ],
+        [
+          3.851438,
+          43.60024
+        ],
+        [
+          3.860126,
+          43.590015
+        ],
+        [
+          3.8767,
+          43.58392
+        ],
+        [
+          3.893274,
+          43.590015
+        ],
+        [
+          3.901962,
+          43.60024
+        ],
+        [
+          3.909847,
+          43.6108
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Montpellier North Arterial ANPR",
+          "lat": 43.63432,
+          "lng": 3.8767,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Montpellier South Access ANPR",
+          "lat": 43.58728,
+          "lng": 3.8767,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Montpellier West Ring Camera",
+          "lat": 43.6108,
+          "lng": 3.844216,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Montpellier Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.6408,
+          "lng": 3.884987,
+          "note": "Outside Montpellier LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_MRS_ZFE",
+      "country": "FR",
+      "city": "Marseille",
+      "zone_name": "Marseille ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          5.413767,
+          43.2965
+        ],
+        [
+          5.412446,
+          43.31442
+        ],
+        [
+          5.391784,
+          43.324213
+        ],
+        [
+          5.3698,
+          43.32466
+        ],
+        [
+          5.347816,
+          43.324213
+        ],
+        [
+          5.327154,
+          43.31442
+        ],
+        [
+          5.325833,
+          43.2965
+        ],
+        [
+          5.336292,
+          43.28242
+        ],
+        [
+          5.347816,
+          43.268787
+        ],
+        [
+          5.3698,
+          43.26066
+        ],
+        [
+          5.391784,
+          43.268787
+        ],
+        [
+          5.403308,
+          43.28242
+        ],
+        [
+          5.413767,
+          43.2965
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Marseille North Arterial ANPR",
+          "lat": 43.32786,
+          "lng": 5.3698,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Marseille South Access ANPR",
+          "lat": 43.26514,
+          "lng": 5.3698,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Marseille West Ring Camera",
+          "lat": 43.2965,
+          "lng": 5.326712,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Marseille Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.3365,
+          "lng": 5.380792,
+          "note": "Outside Marseille LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "FR_NCE_ZFE",
+      "country": "FR",
+      "city": "Nice",
+      "zone_name": "Nice Côte d'Azur ZFE-m",
+      "schedule": "Mon-Fri 08:00-20:00 (24/7 in Paris/Lyon)",
+      "min_allowed_tags": [
+        "CRIT_0",
+        "CRIT_1",
+        "CRIT_2"
+      ],
+      "conditional_tags": {
+        "CRIT_3": "Restricted in Paris/Lyon; check local episode"
+      },
+      "fine_eur_range": "68-135",
+      "polygon": [
+        [
+          7.296586,
+          43.7102
+        ],
+        [
+          7.295546,
+          43.7242
+        ],
+        [
+          7.279293,
+          43.731851
+        ],
+        [
+          7.262,
+          43.7322
+        ],
+        [
+          7.244707,
+          43.731851
+        ],
+        [
+          7.228454,
+          43.7242
+        ],
+        [
+          7.227414,
+          43.7102
+        ],
+        [
+          7.235642,
+          43.6992
+        ],
+        [
+          7.244707,
+          43.688549
+        ],
+        [
+          7.262,
+          43.6822
+        ],
+        [
+          7.279293,
+          43.688549
+        ],
+        [
+          7.288358,
+          43.6992
+        ],
+        [
+          7.296586,
+          43.7102
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nice North Arterial ANPR",
+          "lat": 43.7347,
+          "lng": 7.262,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nice South Access ANPR",
+          "lat": 43.6857,
+          "lng": 7.262,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nice West Ring Camera",
+          "lat": 43.7102,
+          "lng": 7.228106,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nice Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.74145,
+          "lng": 7.270646,
+          "note": "Outside Nice LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_GOA_ZTL",
+      "country": "IT",
+      "city": "Genoa",
+      "zone_name": "Genoa ZTL & LEZ",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          8.974295,
+          44.4056
+        ],
+        [
+          8.973454,
+          44.4168
+        ],
+        [
+          8.960298,
+          44.422921
+        ],
+        [
+          8.9463,
+          44.4232
+        ],
+        [
+          8.932302,
+          44.422921
+        ],
+        [
+          8.919146,
+          44.4168
+        ],
+        [
+          8.918305,
+          44.4056
+        ],
+        [
+          8.924965,
+          44.3968
+        ],
+        [
+          8.932302,
+          44.388279
+        ],
+        [
+          8.9463,
+          44.3832
+        ],
+        [
+          8.960298,
+          44.388279
+        ],
+        [
+          8.967635,
+          44.3968
+        ],
+        [
+          8.974295,
+          44.4056
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Genoa North Arterial ANPR",
+          "lat": 44.4252,
+          "lng": 8.9463,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Genoa South Access ANPR",
+          "lat": 44.386,
+          "lng": 8.9463,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Genoa West Ring Camera",
+          "lat": 44.4056,
+          "lng": 8.918865,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Genoa Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 44.4306,
+          "lng": 8.953299,
+          "note": "Outside Genoa LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_PSA_ZTL",
+      "country": "IT",
+      "city": "Pisa",
+      "zone_name": "Pisa ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          10.421072,
+          43.7228
+        ],
+        [
+          10.42049,
+          43.73064
+        ],
+        [
+          10.411386,
+          43.734924
+        ],
+        [
+          10.4017,
+          43.73512
+        ],
+        [
+          10.392014,
+          43.734924
+        ],
+        [
+          10.38291,
+          43.73064
+        ],
+        [
+          10.382328,
+          43.7228
+        ],
+        [
+          10.386937,
+          43.71664
+        ],
+        [
+          10.392014,
+          43.710676
+        ],
+        [
+          10.4017,
+          43.70712
+        ],
+        [
+          10.411386,
+          43.710676
+        ],
+        [
+          10.416463,
+          43.71664
+        ],
+        [
+          10.421072,
+          43.7228
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Pisa North Arterial ANPR",
+          "lat": 43.73652,
+          "lng": 10.4017,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Pisa South Access ANPR",
+          "lat": 43.70908,
+          "lng": 10.4017,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Pisa West Ring Camera",
+          "lat": 43.7228,
+          "lng": 10.382715,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Pisa Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.7403,
+          "lng": 10.406543,
+          "note": "Outside Pisa LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_FLR_ZTL",
+      "country": "IT",
+      "city": "Florence",
+      "zone_name": "Florence ZTL & Scudo Verde",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          11.286266,
+          43.7696
+        ],
+        [
+          11.28535,
+          43.78192
+        ],
+        [
+          11.271033,
+          43.788653
+        ],
+        [
+          11.2558,
+          43.78896
+        ],
+        [
+          11.240567,
+          43.788653
+        ],
+        [
+          11.22625,
+          43.78192
+        ],
+        [
+          11.225334,
+          43.7696
+        ],
+        [
+          11.232582,
+          43.75992
+        ],
+        [
+          11.240567,
+          43.750547
+        ],
+        [
+          11.2558,
+          43.74496
+        ],
+        [
+          11.271033,
+          43.750547
+        ],
+        [
+          11.279018,
+          43.75992
+        ],
+        [
+          11.286266,
+          43.7696
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Florence North Arterial ANPR",
+          "lat": 43.79116,
+          "lng": 11.2558,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Florence South Access ANPR",
+          "lat": 43.74804,
+          "lng": 11.2558,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Florence West Ring Camera",
+          "lat": 43.7696,
+          "lng": 11.225944,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Florence Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 43.7971,
+          "lng": 11.263416,
+          "note": "Outside Florence LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "IT_ROM_FASCIA_VERDE",
+      "country": "IT",
+      "city": "Rome",
+      "zone_name": "Rome Fascia Verde & ZTL",
+      "schedule": "Mon-Fri 07:30-19:30 (ZTL 24/7)",
+      "min_allowed_tags": [
+        "IT_EURO_6_PETROL",
+        "IT_EURO_6_DIESEL",
+        "IT_EV"
+      ],
+      "conditional_tags": {
+        "IT_EURO_5_PETROL": "Allowed in outer LEZ; ZTL requires hotel/garage plate registration"
+      },
+      "fine_eur_range": "83-332",
+      "polygon": [
+        [
+          12.570297,
+          41.9028
+        ],
+        [
+          12.568076,
+          41.9336
+        ],
+        [
+          12.533349,
+          41.950431
+        ],
+        [
+          12.4964,
+          41.9512
+        ],
+        [
+          12.459451,
+          41.950431
+        ],
+        [
+          12.424724,
+          41.9336
+        ],
+        [
+          12.422503,
+          41.9028
+        ],
+        [
+          12.440083,
+          41.8786
+        ],
+        [
+          12.459451,
+          41.855169
+        ],
+        [
+          12.4964,
+          41.8412
+        ],
+        [
+          12.533349,
+          41.855169
+        ],
+        [
+          12.552717,
+          41.8786
+        ],
+        [
+          12.570297,
+          41.9028
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Rome North Arterial ANPR",
+          "lat": 41.9567,
+          "lng": 12.4964,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Rome South Access ANPR",
+          "lat": 41.8489,
+          "lng": 12.4964,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Rome West Ring Camera",
+          "lat": 41.9028,
+          "lng": 12.423981,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Rome Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 41.97155,
+          "lng": 12.514874,
+          "note": "Outside Rome LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

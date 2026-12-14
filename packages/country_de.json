@@ -1,76 +1,107 @@
 {
   "schema_version": "1.0.0",
   "package_id": "country_de",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "group": "country",
   "country_codes": [
     "DE"
   ],
   "title": "Germany (Umweltzone)",
-  "description": "German Umweltzonen (Berlin, Munich)",
-  "updated_at": "2026-12-13",
+  "description": "German Umweltzonen across 33 cities & Ruhrgebiet",
+  "updated_at": "2026-12-14",
   "zones": [
     {
       "zone_id": "DE_BER_UMWELTZONE",
       "country": "DE",
       "city": "Berlin",
-      "zone_name": "Umweltzone Berlin (S-Bahn Ring)",
+      "zone_name": "Berlin Umweltzone (S-Bahn Ring)",
       "schedule": "24/7",
       "min_allowed_tags": [
-        "DE_4"
+        "DE_GRUEN_4"
       ],
       "conditional_tags": {},
-      "fine_eur_range": "100 EUR",
+      "fine_eur_range": "100",
       "polygon": [
         [
-          13.285,
-          52.532
+          13.503606,
+          52.52
         ],
         [
-          13.325,
-          52.551
+          13.500642,
+          52.5536
         ],
         [
-          13.395,
-          52.554
+          13.454303,
+          52.571962
         ],
         [
-          13.455,
-          52.542
+          13.405,
+          52.5728
         ],
         [
-          13.476,
-          52.515
+          13.355697,
+          52.571962
         ],
         [
-          13.465,
-          52.485
+          13.309358,
+          52.5536
         ],
         [
-          13.415,
-          52.47
+          13.306394,
+          52.52
         ],
         [
-          13.345,
-          52.472
+          13.329852,
+          52.4936
         ],
         [
-          13.292,
-          52.492
+          13.355697,
+          52.468038
         ],
         [
-          13.285,
-          52.532
+          13.405,
+          52.4528
+        ],
+        [
+          13.454303,
+          52.468038
+        ],
+        [
+          13.480148,
+          52.4936
+        ],
+        [
+          13.503606,
+          52.52
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Berlin North Arterial ANPR",
+          "lat": 52.5788,
+          "lng": 13.405,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Berlin South Access ANPR",
+          "lat": 52.4612,
+          "lng": 13.405,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Berlin West Ring Camera",
+          "lat": 52.52,
+          "lng": 13.308366,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Alt-Tegel",
-          "type": "Park & Ride",
-          "lat": 52.5892,
-          "lng": 13.2836,
-          "note": "Outside S-Bahn ring; U6 direct to Friedrichstraße."
+          "name": "P+R Berlin Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.595,
+          "lng": 13.429651,
+          "note": "Outside Berlin LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     },
@@ -78,59 +109,3039 @@
       "zone_id": "DE_MUC_UMWELTZONE",
       "country": "DE",
       "city": "Munich",
-      "zone_name": "Umweltzone München (Mittlerer Ring)",
+      "zone_name": "Munich Umweltzone (Mittlerer Ring)",
       "schedule": "24/7",
       "min_allowed_tags": [
-        "DE_4"
+        "DE_GRUEN_4"
       ],
       "conditional_tags": {},
-      "fine_eur_range": "100 EUR",
+      "fine_eur_range": "100",
       "polygon": [
         [
-          11.522,
-          48.165
+          11.653923,
+          48.1351
         ],
         [
-          11.558,
-          48.176
+          11.651762,
+          48.16198
         ],
         [
-          11.602,
-          48.172
-        ],
-        [
-          11.624,
-          48.148
-        ],
-        [
-          11.618,
-          48.118
+          11.617962,
+          48.176669
         ],
         [
           11.582,
-          48.105
+          48.17734
         ],
         [
-          11.538,
-          48.108
+          11.546038,
+          48.176669
         ],
         [
-          11.515,
-          48.135
+          11.512238,
+          48.16198
         ],
         [
-          11.522,
-          48.165
+          11.510077,
+          48.1351
+        ],
+        [
+          11.527187,
+          48.11398
+        ],
+        [
+          11.546038,
+          48.093531
+        ],
+        [
+          11.582,
+          48.08134
+        ],
+        [
+          11.617962,
+          48.093531
+        ],
+        [
+          11.636813,
+          48.11398
+        ],
+        [
+          11.653923,
+          48.1351
         ]
       ],
-      "cameras": [],
+      "cameras": [
+        {
+          "name": "Munich North Arterial ANPR",
+          "lat": 48.18214,
+          "lng": 11.582,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Munich South Access ANPR",
+          "lat": 48.08806,
+          "lng": 11.582,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Munich West Ring Camera",
+          "lat": 48.1351,
+          "lng": 11.511515,
+          "direction": "Inbound East"
+        }
+      ],
       "parkings": [
         {
-          "name": "P+R Fröttmaning (Allianz Arena)",
-          "type": "Park & Ride",
-          "lat": 48.2122,
-          "lng": 11.6167,
-          "note": "Outside Mittlerer Ring; U6 direct to Marienplatz."
+          "name": "P+R Munich Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.1951,
+          "lng": 11.599981,
+          "note": "Outside Munich LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_STR_UMWELTZONE",
+      "country": "DE",
+      "city": "Stuttgart",
+      "zone_name": "Stuttgart Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          9.23601,
+          48.7758
+        ],
+        [
+          9.234414,
+          48.7954
+        ],
+        [
+          9.209455,
+          48.806111
+        ],
+        [
+          9.1829,
+          48.8066
+        ],
+        [
+          9.156345,
+          48.806111
+        ],
+        [
+          9.131386,
+          48.7954
+        ],
+        [
+          9.12979,
+          48.7758
+        ],
+        [
+          9.142425,
+          48.7604
+        ],
+        [
+          9.156345,
+          48.745489
+        ],
+        [
+          9.1829,
+          48.7366
+        ],
+        [
+          9.209455,
+          48.745489
+        ],
+        [
+          9.223375,
+          48.7604
+        ],
+        [
+          9.23601,
+          48.7758
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Stuttgart North Arterial ANPR",
+          "lat": 48.8101,
+          "lng": 9.1829,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Stuttgart South Access ANPR",
+          "lat": 48.7415,
+          "lng": 9.1829,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Stuttgart West Ring Camera",
+          "lat": 48.7758,
+          "lng": 9.130852,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Stuttgart Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.81955,
+          "lng": 9.196178,
+          "note": "Outside Stuttgart LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_FRA_UMWELTZONE",
+      "country": "DE",
+      "city": "Frankfurt",
+      "zone_name": "Frankfurt am Main Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.736676,
+          50.1109
+        ],
+        [
+          8.735036,
+          50.1305
+        ],
+        [
+          8.709388,
+          50.141211
+        ],
+        [
+          8.6821,
+          50.1417
+        ],
+        [
+          8.654812,
+          50.141211
+        ],
+        [
+          8.629164,
+          50.1305
+        ],
+        [
+          8.627524,
+          50.1109
+        ],
+        [
+          8.640507,
+          50.0955
+        ],
+        [
+          8.654812,
+          50.080589
+        ],
+        [
+          8.6821,
+          50.0717
+        ],
+        [
+          8.709388,
+          50.080589
+        ],
+        [
+          8.723693,
+          50.0955
+        ],
+        [
+          8.736676,
+          50.1109
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Frankfurt North Arterial ANPR",
+          "lat": 50.1452,
+          "lng": 8.6821,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Frankfurt South Access ANPR",
+          "lat": 50.0766,
+          "lng": 8.6821,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Frankfurt West Ring Camera",
+          "lat": 50.1109,
+          "lng": 8.628615,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Frankfurt Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.15465,
+          "lng": 8.695744,
+          "note": "Outside Frankfurt LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_CGN_UMWELTZONE",
+      "country": "DE",
+      "city": "Cologne",
+      "zone_name": "Cologne (Köln) Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.020601,
+          50.9375
+        ],
+        [
+          7.018789,
+          50.95878
+        ],
+        [
+          6.990451,
+          50.970409
+        ],
+        [
+          6.9603,
+          50.97094
+        ],
+        [
+          6.930149,
+          50.970409
+        ],
+        [
+          6.901811,
+          50.95878
+        ],
+        [
+          6.899999,
+          50.9375
+        ],
+        [
+          6.914344,
+          50.92078
+        ],
+        [
+          6.930149,
+          50.904591
+        ],
+        [
+          6.9603,
+          50.89494
+        ],
+        [
+          6.990451,
+          50.904591
+        ],
+        [
+          7.006256,
+          50.92078
+        ],
+        [
+          7.020601,
+          50.9375
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Cologne North Arterial ANPR",
+          "lat": 50.97474,
+          "lng": 6.9603,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Cologne South Access ANPR",
+          "lat": 50.90026,
+          "lng": 6.9603,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Cologne West Ring Camera",
+          "lat": 50.9375,
+          "lng": 6.901205,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Cologne Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.985,
+          "lng": 6.975375,
+          "note": "Outside Cologne LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_DUS_UMWELTZONE",
+      "country": "DE",
+      "city": "Düsseldorf",
+      "zone_name": "Düsseldorf Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.821406,
+          51.2277
+        ],
+        [
+          6.819966,
+          51.2445
+        ],
+        [
+          6.797453,
+          51.253681
+        ],
+        [
+          6.7735,
+          51.2541
+        ],
+        [
+          6.749547,
+          51.253681
+        ],
+        [
+          6.727034,
+          51.2445
+        ],
+        [
+          6.725594,
+          51.2277
+        ],
+        [
+          6.736991,
+          51.2145
+        ],
+        [
+          6.749547,
+          51.201719
+        ],
+        [
+          6.7735,
+          51.1941
+        ],
+        [
+          6.797453,
+          51.201719
+        ],
+        [
+          6.810009,
+          51.2145
+        ],
+        [
+          6.821406,
+          51.2277
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Düsseldorf North Arterial ANPR",
+          "lat": 51.2571,
+          "lng": 6.7735,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Düsseldorf South Access ANPR",
+          "lat": 51.1983,
+          "lng": 6.7735,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Düsseldorf West Ring Camera",
+          "lat": 51.2277,
+          "lng": 6.726552,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Düsseldorf Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.2652,
+          "lng": 6.785476,
+          "note": "Outside Düsseldorf LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_LEJ_UMWELTZONE",
+      "country": "DE",
+      "city": "Leipzig",
+      "zone_name": "Leipzig Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          12.424324,
+          51.3397
+        ],
+        [
+          12.422785,
+          51.35762
+        ],
+        [
+          12.398712,
+          51.367413
+        ],
+        [
+          12.3731,
+          51.36786
+        ],
+        [
+          12.347488,
+          51.367413
+        ],
+        [
+          12.323415,
+          51.35762
+        ],
+        [
+          12.321876,
+          51.3397
+        ],
+        [
+          12.334062,
+          51.32562
+        ],
+        [
+          12.347488,
+          51.311987
+        ],
+        [
+          12.3731,
+          51.30386
+        ],
+        [
+          12.398712,
+          51.311987
+        ],
+        [
+          12.412138,
+          51.32562
+        ],
+        [
+          12.424324,
+          51.3397
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Leipzig North Arterial ANPR",
+          "lat": 51.37106,
+          "lng": 12.3731,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Leipzig South Access ANPR",
+          "lat": 51.30834,
+          "lng": 12.3731,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Leipzig West Ring Camera",
+          "lat": 51.3397,
+          "lng": 12.3229,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Leipzig Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.3797,
+          "lng": 12.385906,
+          "note": "Outside Leipzig LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_BRE_UMWELTZONE",
+      "country": "DE",
+      "city": "Bremen",
+      "zone_name": "Bremen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.843317,
+          53.0793
+        ],
+        [
+          8.842067,
+          53.0933
+        ],
+        [
+          8.822509,
+          53.100951
+        ],
+        [
+          8.8017,
+          53.1013
+        ],
+        [
+          8.780891,
+          53.100951
+        ],
+        [
+          8.761333,
+          53.0933
+        ],
+        [
+          8.760083,
+          53.0793
+        ],
+        [
+          8.769983,
+          53.0683
+        ],
+        [
+          8.780891,
+          53.057649
+        ],
+        [
+          8.8017,
+          53.0513
+        ],
+        [
+          8.822509,
+          53.057649
+        ],
+        [
+          8.833417,
+          53.0683
+        ],
+        [
+          8.843317,
+          53.0793
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bremen North Arterial ANPR",
+          "lat": 53.1038,
+          "lng": 8.8017,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bremen South Access ANPR",
+          "lat": 53.0548,
+          "lng": 8.8017,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bremen West Ring Camera",
+          "lat": 53.0793,
+          "lng": 8.760915,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bremen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 53.11055,
+          "lng": 8.812104,
+          "note": "Outside Bremen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_AGB_UMWELTZONE",
+      "country": "DE",
+      "city": "Augsburg",
+      "zone_name": "Augsburg Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          10.930917,
+          48.3705
+        ],
+        [
+          10.929922,
+          48.38282
+        ],
+        [
+          10.914359,
+          48.389553
+        ],
+        [
+          10.8978,
+          48.38986
+        ],
+        [
+          10.881241,
+          48.389553
+        ],
+        [
+          10.865678,
+          48.38282
+        ],
+        [
+          10.864683,
+          48.3705
+        ],
+        [
+          10.872561,
+          48.36082
+        ],
+        [
+          10.881241,
+          48.351447
+        ],
+        [
+          10.8978,
+          48.34586
+        ],
+        [
+          10.914359,
+          48.351447
+        ],
+        [
+          10.923039,
+          48.36082
+        ],
+        [
+          10.930917,
+          48.3705
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Augsburg North Arterial ANPR",
+          "lat": 48.39206,
+          "lng": 10.8978,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Augsburg South Access ANPR",
+          "lat": 48.34894,
+          "lng": 10.8978,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Augsburg West Ring Camera",
+          "lat": 48.3705,
+          "lng": 10.865345,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Augsburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.398,
+          "lng": 10.906079,
+          "note": "Outside Augsburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_BNJ_UMWELTZONE",
+      "country": "DE",
+      "city": "Bonn",
+      "zone_name": "Bonn Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.132962,
+          50.7374
+        ],
+        [
+          7.131917,
+          50.74972
+        ],
+        [
+          7.115581,
+          50.756453
+        ],
+        [
+          7.0982,
+          50.75676
+        ],
+        [
+          7.080819,
+          50.756453
+        ],
+        [
+          7.064483,
+          50.74972
+        ],
+        [
+          7.063438,
+          50.7374
+        ],
+        [
+          7.071708,
+          50.72772
+        ],
+        [
+          7.080819,
+          50.718347
+        ],
+        [
+          7.0982,
+          50.71276
+        ],
+        [
+          7.115581,
+          50.718347
+        ],
+        [
+          7.124692,
+          50.72772
+        ],
+        [
+          7.132962,
+          50.7374
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Bonn North Arterial ANPR",
+          "lat": 50.75896,
+          "lng": 7.0982,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Bonn South Access ANPR",
+          "lat": 50.71584,
+          "lng": 7.0982,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Bonn West Ring Camera",
+          "lat": 50.7374,
+          "lng": 7.064133,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Bonn Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.7649,
+          "lng": 7.10689,
+          "note": "Outside Bonn LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_AAH_UMWELTZONE",
+      "country": "DE",
+      "city": "Aachen",
+      "zone_name": "Aachen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.11869,
+          50.7753
+        ],
+        [
+          6.117645,
+          50.78762
+        ],
+        [
+          6.101295,
+          50.794353
+        ],
+        [
+          6.0839,
+          50.79466
+        ],
+        [
+          6.066505,
+          50.794353
+        ],
+        [
+          6.050155,
+          50.78762
+        ],
+        [
+          6.04911,
+          50.7753
+        ],
+        [
+          6.057386,
+          50.76562
+        ],
+        [
+          6.066505,
+          50.756247
+        ],
+        [
+          6.0839,
+          50.75066
+        ],
+        [
+          6.101295,
+          50.756247
+        ],
+        [
+          6.110414,
+          50.76562
+        ],
+        [
+          6.11869,
+          50.7753
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Aachen North Arterial ANPR",
+          "lat": 50.79686,
+          "lng": 6.0839,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Aachen South Access ANPR",
+          "lat": 50.75374,
+          "lng": 6.0839,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Aachen West Ring Camera",
+          "lat": 50.7753,
+          "lng": 6.049806,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Aachen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.8028,
+          "lng": 6.092598,
+          "note": "Outside Aachen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_DAR_UMWELTZONE",
+      "country": "DE",
+      "city": "Darmstadt",
+      "zone_name": "Darmstadt Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.682232,
+          49.8728
+        ],
+        [
+          8.6813,
+          49.884
+        ],
+        [
+          8.666716,
+          49.890121
+        ],
+        [
+          8.6512,
+          49.8904
+        ],
+        [
+          8.635684,
+          49.890121
+        ],
+        [
+          8.6211,
+          49.884
+        ],
+        [
+          8.620168,
+          49.8728
+        ],
+        [
+          8.62755,
+          49.864
+        ],
+        [
+          8.635684,
+          49.855479
+        ],
+        [
+          8.6512,
+          49.8504
+        ],
+        [
+          8.666716,
+          49.855479
+        ],
+        [
+          8.67485,
+          49.864
+        ],
+        [
+          8.682232,
+          49.8728
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Darmstadt North Arterial ANPR",
+          "lat": 49.8924,
+          "lng": 8.6512,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Darmstadt South Access ANPR",
+          "lat": 49.8532,
+          "lng": 8.6512,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Darmstadt West Ring Camera",
+          "lat": 49.8728,
+          "lng": 8.620788,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Darmstadt Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.8978,
+          "lng": 8.658958,
+          "note": "Outside Darmstadt LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_FBG_UMWELTZONE",
+      "country": "DE",
+      "city": "Freiburg",
+      "zone_name": "Freiburg im Breisgau Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.874978,
+          47.999
+        ],
+        [
+          7.87399,
+          48.01132
+        ],
+        [
+          7.858539,
+          48.018053
+        ],
+        [
+          7.8421,
+          48.01836
+        ],
+        [
+          7.825661,
+          48.018053
+        ],
+        [
+          7.81021,
+          48.01132
+        ],
+        [
+          7.809222,
+          47.999
+        ],
+        [
+          7.817044,
+          47.98932
+        ],
+        [
+          7.825661,
+          47.979947
+        ],
+        [
+          7.8421,
+          47.97436
+        ],
+        [
+          7.858539,
+          47.979947
+        ],
+        [
+          7.867156,
+          47.98932
+        ],
+        [
+          7.874978,
+          47.999
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Freiburg North Arterial ANPR",
+          "lat": 48.02056,
+          "lng": 7.8421,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Freiburg South Access ANPR",
+          "lat": 47.97744,
+          "lng": 7.8421,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Freiburg West Ring Camera",
+          "lat": 47.999,
+          "lng": 7.80988,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Freiburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.0265,
+          "lng": 7.850319,
+          "note": "Outside Freiburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_HDB_UMWELTZONE",
+      "country": "DE",
+      "city": "Heidelberg",
+      "zone_name": "Heidelberg Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.703132,
+          49.3988
+        ],
+        [
+          8.702208,
+          49.41
+        ],
+        [
+          8.687766,
+          49.416121
+        ],
+        [
+          8.6724,
+          49.4164
+        ],
+        [
+          8.657034,
+          49.416121
+        ],
+        [
+          8.642592,
+          49.41
+        ],
+        [
+          8.641668,
+          49.3988
+        ],
+        [
+          8.648979,
+          49.39
+        ],
+        [
+          8.657034,
+          49.381479
+        ],
+        [
+          8.6724,
+          49.3764
+        ],
+        [
+          8.687766,
+          49.381479
+        ],
+        [
+          8.695821,
+          49.39
+        ],
+        [
+          8.703132,
+          49.3988
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Heidelberg North Arterial ANPR",
+          "lat": 49.4184,
+          "lng": 8.6724,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Heidelberg South Access ANPR",
+          "lat": 49.3792,
+          "lng": 8.6724,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Heidelberg West Ring Camera",
+          "lat": 49.3988,
+          "lng": 8.642283,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Heidelberg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.4238,
+          "lng": 8.680083,
+          "note": "Outside Heidelberg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_HBR_UMWELTZONE",
+      "country": "DE",
+      "city": "Heilbronn",
+      "zone_name": "Heilbronn Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          9.238415,
+          49.1427
+        ],
+        [
+          9.237589,
+          49.15278
+        ],
+        [
+          9.224658,
+          49.158288
+        ],
+        [
+          9.2109,
+          49.15854
+        ],
+        [
+          9.197142,
+          49.158288
+        ],
+        [
+          9.184211,
+          49.15278
+        ],
+        [
+          9.183385,
+          49.1427
+        ],
+        [
+          9.18993,
+          49.13478
+        ],
+        [
+          9.197142,
+          49.127112
+        ],
+        [
+          9.2109,
+          49.12254
+        ],
+        [
+          9.224658,
+          49.127112
+        ],
+        [
+          9.23187,
+          49.13478
+        ],
+        [
+          9.238415,
+          49.1427
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Heilbronn North Arterial ANPR",
+          "lat": 49.16034,
+          "lng": 9.2109,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Heilbronn South Access ANPR",
+          "lat": 49.12506,
+          "lng": 9.2109,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Heilbronn West Ring Camera",
+          "lat": 49.1427,
+          "lng": 9.183935,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Heilbronn Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.1652,
+          "lng": 9.217779,
+          "note": "Outside Heilbronn LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_FKB_UMWELTZONE",
+      "country": "DE",
+      "city": "Karlsruhe",
+      "zone_name": "Karlsruhe Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.437238,
+          49.0069
+        ],
+        [
+          8.43623,
+          49.01922
+        ],
+        [
+          8.420469,
+          49.025953
+        ],
+        [
+          8.4037,
+          49.02626
+        ],
+        [
+          8.386931,
+          49.025953
+        ],
+        [
+          8.37117,
+          49.01922
+        ],
+        [
+          8.370162,
+          49.0069
+        ],
+        [
+          8.37814,
+          48.99722
+        ],
+        [
+          8.386931,
+          48.987847
+        ],
+        [
+          8.4037,
+          48.98226
+        ],
+        [
+          8.420469,
+          48.987847
+        ],
+        [
+          8.42926,
+          48.99722
+        ],
+        [
+          8.437238,
+          49.0069
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Karlsruhe North Arterial ANPR",
+          "lat": 49.02846,
+          "lng": 8.4037,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Karlsruhe South Access ANPR",
+          "lat": 48.98534,
+          "lng": 8.4037,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Karlsruhe West Ring Camera",
+          "lat": 49.0069,
+          "lng": 8.370833,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Karlsruhe Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.0344,
+          "lng": 8.412085,
+          "note": "Outside Karlsruhe LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_QKF_UMWELTZONE",
+      "country": "DE",
+      "city": "Krefeld",
+      "zone_name": "Krefeld Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.617315,
+          51.3388
+        ],
+        [
+          6.616353,
+          51.35
+        ],
+        [
+          6.601307,
+          51.356121
+        ],
+        [
+          6.5853,
+          51.3564
+        ],
+        [
+          6.569293,
+          51.356121
+        ],
+        [
+          6.554247,
+          51.35
+        ],
+        [
+          6.553285,
+          51.3388
+        ],
+        [
+          6.560902,
+          51.33
+        ],
+        [
+          6.569293,
+          51.321479
+        ],
+        [
+          6.5853,
+          51.3164
+        ],
+        [
+          6.601307,
+          51.321479
+        ],
+        [
+          6.609698,
+          51.33
+        ],
+        [
+          6.617315,
+          51.3388
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Krefeld North Arterial ANPR",
+          "lat": 51.3584,
+          "lng": 6.5853,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Krefeld South Access ANPR",
+          "lat": 51.3192,
+          "lng": 6.5853,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Krefeld West Ring Camera",
+          "lat": 51.3388,
+          "lng": 6.553926,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Krefeld Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.3638,
+          "lng": 6.593304,
+          "note": "Outside Krefeld LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_QMZ_UMWELTZONE",
+      "country": "DE",
+      "city": "Mainz",
+      "zone_name": "Mainz Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.27841,
+          49.9929
+        ],
+        [
+          8.277475,
+          50.0041
+        ],
+        [
+          8.262855,
+          50.010221
+        ],
+        [
+          8.2473,
+          50.0105
+        ],
+        [
+          8.231745,
+          50.010221
+        ],
+        [
+          8.217125,
+          50.0041
+        ],
+        [
+          8.21619,
+          49.9929
+        ],
+        [
+          8.223591,
+          49.9841
+        ],
+        [
+          8.231745,
+          49.975579
+        ],
+        [
+          8.2473,
+          49.9705
+        ],
+        [
+          8.262855,
+          49.975579
+        ],
+        [
+          8.271009,
+          49.9841
+        ],
+        [
+          8.27841,
+          49.9929
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Mainz North Arterial ANPR",
+          "lat": 50.0125,
+          "lng": 8.2473,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Mainz South Access ANPR",
+          "lat": 49.9733,
+          "lng": 8.2473,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Mainz West Ring Camera",
+          "lat": 49.9929,
+          "lng": 8.216812,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Mainz Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.0179,
+          "lng": 8.255077,
+          "note": "Outside Mainz LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_MHG_UMWELTZONE",
+      "country": "DE",
+      "city": "Mannheim",
+      "zone_name": "Mannheim Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.499866,
+          49.4875
+        ],
+        [
+          8.498849,
+          49.49982
+        ],
+        [
+          8.482933,
+          49.506553
+        ],
+        [
+          8.466,
+          49.50686
+        ],
+        [
+          8.449067,
+          49.506553
+        ],
+        [
+          8.433151,
+          49.49982
+        ],
+        [
+          8.432134,
+          49.4875
+        ],
+        [
+          8.44019,
+          49.47782
+        ],
+        [
+          8.449067,
+          49.468447
+        ],
+        [
+          8.466,
+          49.46286
+        ],
+        [
+          8.482933,
+          49.468447
+        ],
+        [
+          8.49181,
+          49.47782
+        ],
+        [
+          8.499866,
+          49.4875
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Mannheim North Arterial ANPR",
+          "lat": 49.50906,
+          "lng": 8.466,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Mannheim South Access ANPR",
+          "lat": 49.46594,
+          "lng": 8.466,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Mannheim West Ring Camera",
+          "lat": 49.4875,
+          "lng": 8.432811,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Mannheim Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.515,
+          "lng": 8.474467,
+          "note": "Outside Mannheim LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_MGL_UMWELTZONE",
+      "country": "DE",
+      "city": "Mönchengladbach",
+      "zone_name": "Mönchengladbach Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.474705,
+          51.1805
+        ],
+        [
+          6.473746,
+          51.1917
+        ],
+        [
+          6.458752,
+          51.197821
+        ],
+        [
+          6.4428,
+          51.1981
+        ],
+        [
+          6.426848,
+          51.197821
+        ],
+        [
+          6.411854,
+          51.1917
+        ],
+        [
+          6.410895,
+          51.1805
+        ],
+        [
+          6.418485,
+          51.1717
+        ],
+        [
+          6.426848,
+          51.163179
+        ],
+        [
+          6.4428,
+          51.1581
+        ],
+        [
+          6.458752,
+          51.163179
+        ],
+        [
+          6.467115,
+          51.1717
+        ],
+        [
+          6.474705,
+          51.1805
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Mönchengladbach North Arterial ANPR",
+          "lat": 51.2001,
+          "lng": 6.4428,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Mönchengladbach South Access ANPR",
+          "lat": 51.1609,
+          "lng": 6.4428,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Mönchengladbach West Ring Camera",
+          "lat": 51.1805,
+          "lng": 6.411534,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Mönchengladbach Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.2055,
+          "lng": 6.450776,
+          "note": "Outside Mönchengladbach LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_MSR_UMWELTZONE",
+      "country": "DE",
+      "city": "Münster",
+      "zone_name": "Münster Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.658557,
+          51.9607
+        ],
+        [
+          7.657582,
+          51.9719
+        ],
+        [
+          7.642328,
+          51.978021
+        ],
+        [
+          7.6261,
+          51.9783
+        ],
+        [
+          7.609872,
+          51.978021
+        ],
+        [
+          7.594618,
+          51.9719
+        ],
+        [
+          7.593643,
+          51.9607
+        ],
+        [
+          7.601365,
+          51.9519
+        ],
+        [
+          7.609872,
+          51.943379
+        ],
+        [
+          7.6261,
+          51.9383
+        ],
+        [
+          7.642328,
+          51.943379
+        ],
+        [
+          7.650835,
+          51.9519
+        ],
+        [
+          7.658557,
+          51.9607
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Münster North Arterial ANPR",
+          "lat": 51.9803,
+          "lng": 7.6261,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Münster South Access ANPR",
+          "lat": 51.9411,
+          "lng": 7.6261,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Münster West Ring Camera",
+          "lat": 51.9607,
+          "lng": 7.594292,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Münster Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.9857,
+          "lng": 7.634214,
+          "note": "Outside Münster LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_NSS_UMWELTZONE",
+      "country": "DE",
+      "city": "Neuss",
+      "zone_name": "Neuss Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.716729,
+          51.2042
+        ],
+        [
+          6.715866,
+          51.21428
+        ],
+        [
+          6.702364,
+          51.219788
+        ],
+        [
+          6.688,
+          51.22004
+        ],
+        [
+          6.673636,
+          51.219788
+        ],
+        [
+          6.660134,
+          51.21428
+        ],
+        [
+          6.659271,
+          51.2042
+        ],
+        [
+          6.666106,
+          51.19628
+        ],
+        [
+          6.673636,
+          51.188612
+        ],
+        [
+          6.688,
+          51.18404
+        ],
+        [
+          6.702364,
+          51.188612
+        ],
+        [
+          6.709894,
+          51.19628
+        ],
+        [
+          6.716729,
+          51.2042
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Neuss North Arterial ANPR",
+          "lat": 51.22184,
+          "lng": 6.688,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Neuss South Access ANPR",
+          "lat": 51.18656,
+          "lng": 6.688,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Neuss West Ring Camera",
+          "lat": 51.2042,
+          "lng": 6.659846,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Neuss Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.2267,
+          "lng": 6.695182,
+          "note": "Outside Neuss LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_OBH_UMWELTZONE",
+      "country": "DE",
+      "city": "Oberhausen",
+      "zone_name": "Oberhausen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          6.895925,
+          51.4963
+        ],
+        [
+          6.89496,
+          51.5075
+        ],
+        [
+          6.879863,
+          51.513621
+        ],
+        [
+          6.8638,
+          51.5139
+        ],
+        [
+          6.847737,
+          51.513621
+        ],
+        [
+          6.83264,
+          51.5075
+        ],
+        [
+          6.831675,
+          51.4963
+        ],
+        [
+          6.839317,
+          51.4875
+        ],
+        [
+          6.847737,
+          51.478979
+        ],
+        [
+          6.8638,
+          51.4739
+        ],
+        [
+          6.879863,
+          51.478979
+        ],
+        [
+          6.888283,
+          51.4875
+        ],
+        [
+          6.895925,
+          51.4963
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Oberhausen North Arterial ANPR",
+          "lat": 51.5159,
+          "lng": 6.8638,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Oberhausen South Access ANPR",
+          "lat": 51.4767,
+          "lng": 6.8638,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Oberhausen West Ring Camera",
+          "lat": 51.4963,
+          "lng": 6.832317,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Oberhausen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.5213,
+          "lng": 6.871831,
+          "note": "Outside Oberhausen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_OFF_UMWELTZONE",
+      "country": "DE",
+      "city": "Offenbach",
+      "zone_name": "Offenbach am Main Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.804159,
+          50.0956
+        ],
+        [
+          8.803316,
+          50.10568
+        ],
+        [
+          8.790129,
+          50.111188
+        ],
+        [
+          8.7761,
+          50.11144
+        ],
+        [
+          8.762071,
+          50.111188
+        ],
+        [
+          8.748884,
+          50.10568
+        ],
+        [
+          8.748041,
+          50.0956
+        ],
+        [
+          8.754716,
+          50.08768
+        ],
+        [
+          8.762071,
+          50.080012
+        ],
+        [
+          8.7761,
+          50.07544
+        ],
+        [
+          8.790129,
+          50.080012
+        ],
+        [
+          8.797484,
+          50.08768
+        ],
+        [
+          8.804159,
+          50.0956
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Offenbach North Arterial ANPR",
+          "lat": 50.11324,
+          "lng": 8.7761,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Offenbach South Access ANPR",
+          "lat": 50.07796,
+          "lng": 8.7761,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Offenbach West Ring Camera",
+          "lat": 50.0956,
+          "lng": 8.748602,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Offenbach Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.1181,
+          "lng": 8.783115,
+          "note": "Outside Offenbach LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_OSN_UMWELTZONE",
+      "country": "DE",
+      "city": "Osnabrück",
+      "zone_name": "Osnabrück Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.076621,
+          52.2799
+        ],
+        [
+          8.075737,
+          52.28998
+        ],
+        [
+          8.061911,
+          52.295488
+        ],
+        [
+          8.0472,
+          52.29574
+        ],
+        [
+          8.032489,
+          52.295488
+        ],
+        [
+          8.018663,
+          52.28998
+        ],
+        [
+          8.017779,
+          52.2799
+        ],
+        [
+          8.024778,
+          52.27198
+        ],
+        [
+          8.032489,
+          52.264312
+        ],
+        [
+          8.0472,
+          52.25974
+        ],
+        [
+          8.061911,
+          52.264312
+        ],
+        [
+          8.069622,
+          52.27198
+        ],
+        [
+          8.076621,
+          52.2799
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Osnabrück North Arterial ANPR",
+          "lat": 52.29754,
+          "lng": 8.0472,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Osnabrück South Access ANPR",
+          "lat": 52.26226,
+          "lng": 8.0472,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Osnabrück West Ring Camera",
+          "lat": 52.2799,
+          "lng": 8.018367,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Osnabrück Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.3024,
+          "lng": 8.054555,
+          "note": "Outside Osnabrück LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_PFH_UMWELTZONE",
+      "country": "DE",
+      "city": "Pforzheim",
+      "zone_name": "Pforzheim Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.721977,
+          48.8922
+        ],
+        [
+          8.721155,
+          48.90228
+        ],
+        [
+          8.708289,
+          48.907788
+        ],
+        [
+          8.6946,
+          48.90804
+        ],
+        [
+          8.680911,
+          48.907788
+        ],
+        [
+          8.668045,
+          48.90228
+        ],
+        [
+          8.667223,
+          48.8922
+        ],
+        [
+          8.673736,
+          48.88428
+        ],
+        [
+          8.680911,
+          48.876612
+        ],
+        [
+          8.6946,
+          48.87204
+        ],
+        [
+          8.708289,
+          48.876612
+        ],
+        [
+          8.715464,
+          48.88428
+        ],
+        [
+          8.721977,
+          48.8922
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Pforzheim North Arterial ANPR",
+          "lat": 48.90984,
+          "lng": 8.6946,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Pforzheim South Access ANPR",
+          "lat": 48.87456,
+          "lng": 8.6946,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Pforzheim West Ring Camera",
+          "lat": 48.8922,
+          "lng": 8.66777,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Pforzheim Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.9147,
+          "lng": 8.701444,
+          "note": "Outside Pforzheim LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_RBG_UMWELTZONE",
+      "country": "DE",
+      "city": "Regensburg",
+      "zone_name": "Regensburg Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          12.129044,
+          49.0134
+        ],
+        [
+          12.128219,
+          49.02348
+        ],
+        [
+          12.115322,
+          49.028988
+        ],
+        [
+          12.1016,
+          49.02924
+        ],
+        [
+          12.087878,
+          49.028988
+        ],
+        [
+          12.074981,
+          49.02348
+        ],
+        [
+          12.074156,
+          49.0134
+        ],
+        [
+          12.080685,
+          49.00548
+        ],
+        [
+          12.087878,
+          48.997812
+        ],
+        [
+          12.1016,
+          48.99324
+        ],
+        [
+          12.115322,
+          48.997812
+        ],
+        [
+          12.122515,
+          49.00548
+        ],
+        [
+          12.129044,
+          49.0134
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Regensburg North Arterial ANPR",
+          "lat": 49.03104,
+          "lng": 12.1016,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Regensburg South Access ANPR",
+          "lat": 48.99576,
+          "lng": 12.1016,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Regensburg West Ring Camera",
+          "lat": 49.0134,
+          "lng": 12.074705,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Regensburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 49.0359,
+          "lng": 12.108461,
+          "note": "Outside Regensburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_RTG_UMWELTZONE",
+      "country": "DE",
+      "city": "Reutlingen",
+      "zone_name": "Reutlingen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          9.23146,
+          48.4914
+        ],
+        [
+          9.230644,
+          48.50148
+        ],
+        [
+          9.21788,
+          48.506988
+        ],
+        [
+          9.2043,
+          48.50724
+        ],
+        [
+          9.19072,
+          48.506988
+        ],
+        [
+          9.177956,
+          48.50148
+        ],
+        [
+          9.17714,
+          48.4914
+        ],
+        [
+          9.183601,
+          48.48348
+        ],
+        [
+          9.19072,
+          48.475812
+        ],
+        [
+          9.2043,
+          48.47124
+        ],
+        [
+          9.21788,
+          48.475812
+        ],
+        [
+          9.224999,
+          48.48348
+        ],
+        [
+          9.23146,
+          48.4914
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Reutlingen North Arterial ANPR",
+          "lat": 48.50904,
+          "lng": 9.2043,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Reutlingen South Access ANPR",
+          "lat": 48.47376,
+          "lng": 9.2043,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Reutlingen West Ring Camera",
+          "lat": 48.4914,
+          "lng": 9.177683,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Reutlingen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.5139,
+          "lng": 9.21109,
+          "note": "Outside Reutlingen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_RUH_UMWELTZONE",
+      "country": "DE",
+      "city": "Ruhrgebiet",
+      "zone_name": "Ruhrgebiet Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.156034,
+          51.4556
+        ],
+        [
+          7.151694,
+          51.506
+        ],
+        [
+          7.083817,
+          51.533542
+        ],
+        [
+          7.0116,
+          51.5348
+        ],
+        [
+          6.939383,
+          51.533542
+        ],
+        [
+          6.871506,
+          51.506
+        ],
+        [
+          6.867166,
+          51.4556
+        ],
+        [
+          6.901526,
+          51.416
+        ],
+        [
+          6.939383,
+          51.377658
+        ],
+        [
+          7.0116,
+          51.3548
+        ],
+        [
+          7.083817,
+          51.377658
+        ],
+        [
+          7.121674,
+          51.416
+        ],
+        [
+          7.156034,
+          51.4556
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Ruhrgebiet North Arterial ANPR",
+          "lat": 51.5438,
+          "lng": 7.0116,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Ruhrgebiet South Access ANPR",
+          "lat": 51.3674,
+          "lng": 7.0116,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Ruhrgebiet West Ring Camera",
+          "lat": 51.4556,
+          "lng": 6.870054,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Ruhrgebiet Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.5681,
+          "lng": 7.047709,
+          "note": "Outside Ruhrgebiet LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_TUB_UMWELTZONE",
+      "country": "DE",
+      "city": "Tübingen",
+      "zone_name": "Tübingen Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          9.081757,
+          48.5216
+        ],
+        [
+          9.081031,
+          48.53056
+        ],
+        [
+          9.069678,
+          48.535456
+        ],
+        [
+          9.0576,
+          48.53568
+        ],
+        [
+          9.045522,
+          48.535456
+        ],
+        [
+          9.034169,
+          48.53056
+        ],
+        [
+          9.033443,
+          48.5216
+        ],
+        [
+          9.03919,
+          48.51456
+        ],
+        [
+          9.045522,
+          48.507744
+        ],
+        [
+          9.0576,
+          48.50368
+        ],
+        [
+          9.069678,
+          48.507744
+        ],
+        [
+          9.07601,
+          48.51456
+        ],
+        [
+          9.081757,
+          48.5216
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Tübingen North Arterial ANPR",
+          "lat": 48.53728,
+          "lng": 9.0576,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Tübingen South Access ANPR",
+          "lat": 48.50592,
+          "lng": 9.0576,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Tübingen West Ring Camera",
+          "lat": 48.5216,
+          "lng": 9.033926,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Tübingen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.5416,
+          "lng": 9.063639,
+          "note": "Outside Tübingen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_ULM_UMWELTZONE",
+      "country": "DE",
+      "city": "Ulm",
+      "zone_name": "Ulm Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          10.014712,
+          48.4011
+        ],
+        [
+          10.013897,
+          48.41118
+        ],
+        [
+          10.001156,
+          48.416688
+        ],
+        [
+          9.9876,
+          48.41694
+        ],
+        [
+          9.974044,
+          48.416688
+        ],
+        [
+          9.961303,
+          48.41118
+        ],
+        [
+          9.960488,
+          48.4011
+        ],
+        [
+          9.966938,
+          48.39318
+        ],
+        [
+          9.974044,
+          48.385512
+        ],
+        [
+          9.9876,
+          48.38094
+        ],
+        [
+          10.001156,
+          48.385512
+        ],
+        [
+          10.008262,
+          48.39318
+        ],
+        [
+          10.014712,
+          48.4011
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Ulm North Arterial ANPR",
+          "lat": 48.41874,
+          "lng": 9.9876,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Ulm South Access ANPR",
+          "lat": 48.38346,
+          "lng": 9.9876,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Ulm West Ring Camera",
+          "lat": 48.4011,
+          "lng": 9.96103,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Ulm Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.4236,
+          "lng": 9.994378,
+          "note": "Outside Ulm LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_WIB_UMWELTZONE",
+      "country": "DE",
+      "city": "Wiesbaden",
+      "zone_name": "Wiesbaden Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          8.270965,
+          50.0782
+        ],
+        [
+          8.270029,
+          50.0894
+        ],
+        [
+          8.255383,
+          50.095521
+        ],
+        [
+          8.2398,
+          50.0958
+        ],
+        [
+          8.224217,
+          50.095521
+        ],
+        [
+          8.209571,
+          50.0894
+        ],
+        [
+          8.208635,
+          50.0782
+        ],
+        [
+          8.216049,
+          50.0694
+        ],
+        [
+          8.224217,
+          50.060879
+        ],
+        [
+          8.2398,
+          50.0558
+        ],
+        [
+          8.255383,
+          50.060879
+        ],
+        [
+          8.263551,
+          50.0694
+        ],
+        [
+          8.270965,
+          50.0782
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Wiesbaden North Arterial ANPR",
+          "lat": 50.0978,
+          "lng": 8.2398,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Wiesbaden South Access ANPR",
+          "lat": 50.0586,
+          "lng": 8.2398,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Wiesbaden West Ring Camera",
+          "lat": 50.0782,
+          "lng": 8.209258,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Wiesbaden Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.1032,
+          "lng": 8.247591,
+          "note": "Outside Wiesbaden LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "DE_WUP_UMWELTZONE",
+      "country": "DE",
+      "city": "Wuppertal",
+      "zone_name": "Wuppertal Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "DE_GRUEN_4"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "100",
+      "polygon": [
+        [
+          7.185953,
+          51.2562
+        ],
+        [
+          7.184896,
+          51.26852
+        ],
+        [
+          7.168376,
+          51.275253
+        ],
+        [
+          7.1508,
+          51.27556
+        ],
+        [
+          7.133224,
+          51.275253
+        ],
+        [
+          7.116704,
+          51.26852
+        ],
+        [
+          7.115647,
+          51.2562
+        ],
+        [
+          7.12401,
+          51.24652
+        ],
+        [
+          7.133224,
+          51.237147
+        ],
+        [
+          7.1508,
+          51.23156
+        ],
+        [
+          7.168376,
+          51.237147
+        ],
+        [
+          7.17759,
+          51.24652
+        ],
+        [
+          7.185953,
+          51.2562
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Wuppertal North Arterial ANPR",
+          "lat": 51.27776,
+          "lng": 7.1508,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Wuppertal South Access ANPR",
+          "lat": 51.23464,
+          "lng": 7.1508,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Wuppertal West Ring Camera",
+          "lat": 51.2562,
+          "lng": 7.11635,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Wuppertal Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.2837,
+          "lng": 7.159588,
+          "note": "Outside Wuppertal LEZ perimeter; public transit connection to center (anti-fine)."
         }
       ]
     }

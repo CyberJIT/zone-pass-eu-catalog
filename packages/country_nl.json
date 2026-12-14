@@ -1,0 +1,1178 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_nl",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "NL"
+  ],
+  "title": "Netherlands (Milieuzone)",
+  "description": "Dutch Milieuzones across 12 cities",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "NL_AMS_LEZ",
+      "country": "NL",
+      "city": "Amsterdam",
+      "zone_name": "Amsterdam Milieuzone (A10)",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.977799,
+          52.3676
+        ],
+        [
+          4.975584,
+          52.3928
+        ],
+        [
+          4.940949,
+          52.406571
+        ],
+        [
+          4.9041,
+          52.4072
+        ],
+        [
+          4.867251,
+          52.406571
+        ],
+        [
+          4.832616,
+          52.3928
+        ],
+        [
+          4.830401,
+          52.3676
+        ],
+        [
+          4.847934,
+          52.3478
+        ],
+        [
+          4.867251,
+          52.328629
+        ],
+        [
+          4.9041,
+          52.3172
+        ],
+        [
+          4.940949,
+          52.328629
+        ],
+        [
+          4.960266,
+          52.3478
+        ],
+        [
+          4.977799,
+          52.3676
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Amsterdam North Arterial ANPR",
+          "lat": 52.4117,
+          "lng": 4.9041,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Amsterdam South Access ANPR",
+          "lat": 52.3235,
+          "lng": 4.9041,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Amsterdam West Ring Camera",
+          "lat": 52.3676,
+          "lng": 4.831875,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Amsterdam Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.42385,
+          "lng": 4.922525,
+          "note": "Outside Amsterdam LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_RTM_LEZ",
+      "country": "NL",
+      "city": "Rotterdam",
+      "zone_name": "Rotterdam Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.534454,
+          51.9244
+        ],
+        [
+          4.532748,
+          51.944
+        ],
+        [
+          4.506077,
+          51.954711
+        ],
+        [
+          4.4777,
+          51.9552
+        ],
+        [
+          4.449323,
+          51.954711
+        ],
+        [
+          4.422652,
+          51.944
+        ],
+        [
+          4.420946,
+          51.9244
+        ],
+        [
+          4.434448,
+          51.909
+        ],
+        [
+          4.449323,
+          51.894089
+        ],
+        [
+          4.4777,
+          51.8852
+        ],
+        [
+          4.506077,
+          51.894089
+        ],
+        [
+          4.520952,
+          51.909
+        ],
+        [
+          4.534454,
+          51.9244
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Rotterdam North Arterial ANPR",
+          "lat": 51.9587,
+          "lng": 4.4777,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Rotterdam South Access ANPR",
+          "lat": 51.8901,
+          "lng": 4.4777,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Rotterdam West Ring Camera",
+          "lat": 51.9244,
+          "lng": 4.422081,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Rotterdam Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.96815,
+          "lng": 4.491888,
+          "note": "Outside Rotterdam LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_UTC_LEZ",
+      "country": "NL",
+      "city": "Utrecht",
+      "zone_name": "Utrecht Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.162089,
+          52.0907
+        ],
+        [
+          5.160866,
+          52.1047
+        ],
+        [
+          5.141745,
+          52.112351
+        ],
+        [
+          5.1214,
+          52.1127
+        ],
+        [
+          5.101055,
+          52.112351
+        ],
+        [
+          5.081934,
+          52.1047
+        ],
+        [
+          5.080711,
+          52.0907
+        ],
+        [
+          5.090391,
+          52.0797
+        ],
+        [
+          5.101055,
+          52.069049
+        ],
+        [
+          5.1214,
+          52.0627
+        ],
+        [
+          5.141745,
+          52.069049
+        ],
+        [
+          5.152409,
+          52.0797
+        ],
+        [
+          5.162089,
+          52.0907
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Utrecht North Arterial ANPR",
+          "lat": 52.1152,
+          "lng": 5.1214,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Utrecht South Access ANPR",
+          "lat": 52.0662,
+          "lng": 5.1214,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Utrecht West Ring Camera",
+          "lat": 52.0907,
+          "lng": 5.081525,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Utrecht Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.12195,
+          "lng": 5.131572,
+          "note": "Outside Utrecht LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_HAG_LEZ",
+      "country": "NL",
+      "city": "The Hague",
+      "zone_name": "Den Haag Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.346251,
+          52.0705
+        ],
+        [
+          4.344882,
+          52.08618
+        ],
+        [
+          4.323476,
+          52.094749
+        ],
+        [
+          4.3007,
+          52.09514
+        ],
+        [
+          4.277924,
+          52.094749
+        ],
+        [
+          4.256518,
+          52.08618
+        ],
+        [
+          4.255149,
+          52.0705
+        ],
+        [
+          4.265985,
+          52.05818
+        ],
+        [
+          4.277924,
+          52.046251
+        ],
+        [
+          4.3007,
+          52.03914
+        ],
+        [
+          4.323476,
+          52.046251
+        ],
+        [
+          4.335415,
+          52.05818
+        ],
+        [
+          4.346251,
+          52.0705
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "The Hague North Arterial ANPR",
+          "lat": 52.09794,
+          "lng": 4.3007,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "The Hague South Access ANPR",
+          "lat": 52.04306,
+          "lng": 4.3007,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "The Hague West Ring Camera",
+          "lat": 52.0705,
+          "lng": 4.25606,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R The Hague Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.1055,
+          "lng": 4.312088,
+          "note": "Outside The Hague LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_ARN_LEZ",
+      "country": "NL",
+      "city": "Arnhem",
+      "zone_name": "Arnhem Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.931175,
+          51.9851
+        ],
+        [
+          5.930199,
+          51.9963
+        ],
+        [
+          5.914937,
+          52.002421
+        ],
+        [
+          5.8987,
+          52.0027
+        ],
+        [
+          5.882463,
+          52.002421
+        ],
+        [
+          5.867201,
+          51.9963
+        ],
+        [
+          5.866225,
+          51.9851
+        ],
+        [
+          5.873951,
+          51.9763
+        ],
+        [
+          5.882463,
+          51.967779
+        ],
+        [
+          5.8987,
+          51.9627
+        ],
+        [
+          5.914937,
+          51.967779
+        ],
+        [
+          5.923449,
+          51.9763
+        ],
+        [
+          5.931175,
+          51.9851
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Arnhem North Arterial ANPR",
+          "lat": 52.0047,
+          "lng": 5.8987,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Arnhem South Access ANPR",
+          "lat": 51.9655,
+          "lng": 5.8987,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Arnhem West Ring Camera",
+          "lat": 51.9851,
+          "lng": 5.866875,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Arnhem Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.0101,
+          "lng": 5.906819,
+          "note": "Outside Arnhem LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_EIN_LEZ",
+      "country": "NL",
+      "city": "Eindhoven",
+      "zone_name": "Eindhoven Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.504995,
+          51.4416
+        ],
+        [
+          5.503935,
+          51.45392
+        ],
+        [
+          5.487348,
+          51.460653
+        ],
+        [
+          5.4697,
+          51.46096
+        ],
+        [
+          5.452052,
+          51.460653
+        ],
+        [
+          5.435465,
+          51.45392
+        ],
+        [
+          5.434405,
+          51.4416
+        ],
+        [
+          5.442801,
+          51.43192
+        ],
+        [
+          5.452052,
+          51.422547
+        ],
+        [
+          5.4697,
+          51.41696
+        ],
+        [
+          5.487348,
+          51.422547
+        ],
+        [
+          5.496599,
+          51.43192
+        ],
+        [
+          5.504995,
+          51.4416
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Eindhoven North Arterial ANPR",
+          "lat": 51.46316,
+          "lng": 5.4697,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Eindhoven South Access ANPR",
+          "lat": 51.42004,
+          "lng": 5.4697,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Eindhoven West Ring Camera",
+          "lat": 51.4416,
+          "lng": 5.435111,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Eindhoven Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.4691,
+          "lng": 5.478524,
+          "note": "Outside Eindhoven LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_TLB_LEZ",
+      "country": "NL",
+      "city": "Tilburg",
+      "zone_name": "Tilburg Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.123467,
+          51.5555
+        ],
+        [
+          5.1225,
+          51.5667
+        ],
+        [
+          5.107383,
+          51.572821
+        ],
+        [
+          5.0913,
+          51.5731
+        ],
+        [
+          5.075217,
+          51.572821
+        ],
+        [
+          5.0601,
+          51.5667
+        ],
+        [
+          5.059133,
+          51.5555
+        ],
+        [
+          5.066785,
+          51.5467
+        ],
+        [
+          5.075217,
+          51.538179
+        ],
+        [
+          5.0913,
+          51.5331
+        ],
+        [
+          5.107383,
+          51.538179
+        ],
+        [
+          5.115815,
+          51.5467
+        ],
+        [
+          5.123467,
+          51.5555
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Tilburg North Arterial ANPR",
+          "lat": 51.5751,
+          "lng": 5.0913,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Tilburg South Access ANPR",
+          "lat": 51.5359,
+          "lng": 5.0913,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Tilburg West Ring Camera",
+          "lat": 51.5555,
+          "lng": 5.059776,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Tilburg Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.5805,
+          "lng": 5.099342,
+          "note": "Outside Tilburg LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_MST_LEZ",
+      "country": "NL",
+      "city": "Maastricht",
+      "zone_name": "Maastricht Zero-Emission Zone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.719511,
+          50.8514
+        ],
+        [
+          5.718654,
+          50.86148
+        ],
+        [
+          5.705256,
+          50.866988
+        ],
+        [
+          5.691,
+          50.86724
+        ],
+        [
+          5.676744,
+          50.866988
+        ],
+        [
+          5.663346,
+          50.86148
+        ],
+        [
+          5.662489,
+          50.8514
+        ],
+        [
+          5.669272,
+          50.84348
+        ],
+        [
+          5.676744,
+          50.835812
+        ],
+        [
+          5.691,
+          50.83124
+        ],
+        [
+          5.705256,
+          50.835812
+        ],
+        [
+          5.712728,
+          50.84348
+        ],
+        [
+          5.719511,
+          50.8514
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Maastricht North Arterial ANPR",
+          "lat": 50.86904,
+          "lng": 5.691,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Maastricht South Access ANPR",
+          "lat": 50.83376,
+          "lng": 5.691,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Maastricht West Ring Camera",
+          "lat": 50.8514,
+          "lng": 5.663059,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Maastricht Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 50.8739,
+          "lng": 5.698128,
+          "note": "Outside Maastricht LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_LEI_LEZ",
+      "country": "NL",
+      "city": "Leiden",
+      "zone_name": "Leiden Zero-Emission Zone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.523082,
+          52.1601
+        ],
+        [
+          4.522298,
+          52.16906
+        ],
+        [
+          4.510041,
+          52.173956
+        ],
+        [
+          4.497,
+          52.17418
+        ],
+        [
+          4.483959,
+          52.173956
+        ],
+        [
+          4.471702,
+          52.16906
+        ],
+        [
+          4.470918,
+          52.1601
+        ],
+        [
+          4.477123,
+          52.15306
+        ],
+        [
+          4.483959,
+          52.146244
+        ],
+        [
+          4.497,
+          52.14218
+        ],
+        [
+          4.510041,
+          52.146244
+        ],
+        [
+          4.516877,
+          52.15306
+        ],
+        [
+          4.523082,
+          52.1601
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Leiden North Arterial ANPR",
+          "lat": 52.17578,
+          "lng": 4.497,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Leiden South Access ANPR",
+          "lat": 52.14442,
+          "lng": 4.497,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Leiden West Ring Camera",
+          "lat": 52.1601,
+          "lng": 4.47144,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Leiden Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.1801,
+          "lng": 4.50352,
+          "note": "Outside Leiden LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_DLF_LEZ",
+      "country": "NL",
+      "city": "Delft",
+      "zone_name": "Delft Zero-Emission Zone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.38147,
+          52.0116
+        ],
+        [
+          4.380738,
+          52.02
+        ],
+        [
+          4.369285,
+          52.02459
+        ],
+        [
+          4.3571,
+          52.0248
+        ],
+        [
+          4.344915,
+          52.02459
+        ],
+        [
+          4.333462,
+          52.02
+        ],
+        [
+          4.33273,
+          52.0116
+        ],
+        [
+          4.338527,
+          52.005
+        ],
+        [
+          4.344915,
+          51.99861
+        ],
+        [
+          4.3571,
+          51.9948
+        ],
+        [
+          4.369285,
+          51.99861
+        ],
+        [
+          4.375673,
+          52.005
+        ],
+        [
+          4.38147,
+          52.0116
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Delft North Arterial ANPR",
+          "lat": 52.0263,
+          "lng": 4.3571,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Delft South Access ANPR",
+          "lat": 51.9969,
+          "lng": 4.3571,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Delft West Ring Camera",
+          "lat": 52.0116,
+          "lng": 4.333217,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Delft Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.03035,
+          "lng": 4.363193,
+          "note": "Outside Delft LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_HLM_LEZ",
+      "country": "NL",
+      "city": "Haarlem",
+      "zone_name": "Haarlem Milieuzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          4.675693,
+          52.3874
+        ],
+        [
+          4.674806,
+          52.39748
+        ],
+        [
+          4.660946,
+          52.402988
+        ],
+        [
+          4.6462,
+          52.40324
+        ],
+        [
+          4.631454,
+          52.402988
+        ],
+        [
+          4.617594,
+          52.39748
+        ],
+        [
+          4.616707,
+          52.3874
+        ],
+        [
+          4.623724,
+          52.37948
+        ],
+        [
+          4.631454,
+          52.371812
+        ],
+        [
+          4.6462,
+          52.36724
+        ],
+        [
+          4.660946,
+          52.371812
+        ],
+        [
+          4.668676,
+          52.37948
+        ],
+        [
+          4.675693,
+          52.3874
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Haarlem North Arterial ANPR",
+          "lat": 52.40504,
+          "lng": 4.6462,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Haarlem South Access ANPR",
+          "lat": 52.36976,
+          "lng": 4.6462,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Haarlem West Ring Camera",
+          "lat": 52.3874,
+          "lng": 4.617297,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Haarlem Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 52.4099,
+          "lng": 4.653573,
+          "note": "Outside Haarlem LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "NL_NIJ_LEZ",
+      "country": "NL",
+      "city": "Nijmegen",
+      "zone_name": "Nijmegen Zero-Emission Zone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "NL_EURO_5_DIESEL",
+        "NL_PETROL_ALL",
+        "NL_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "110-280",
+      "polygon": [
+        [
+          5.866315,
+          51.8126
+        ],
+        [
+          5.86544,
+          51.82268
+        ],
+        [
+          5.851758,
+          51.828188
+        ],
+        [
+          5.8372,
+          51.82844
+        ],
+        [
+          5.822642,
+          51.828188
+        ],
+        [
+          5.80896,
+          51.82268
+        ],
+        [
+          5.808085,
+          51.8126
+        ],
+        [
+          5.815011,
+          51.80468
+        ],
+        [
+          5.822642,
+          51.797012
+        ],
+        [
+          5.8372,
+          51.79244
+        ],
+        [
+          5.851758,
+          51.797012
+        ],
+        [
+          5.859389,
+          51.80468
+        ],
+        [
+          5.866315,
+          51.8126
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Nijmegen North Arterial ANPR",
+          "lat": 51.83024,
+          "lng": 5.8372,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Nijmegen South Access ANPR",
+          "lat": 51.79496,
+          "lng": 5.8372,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Nijmegen West Ring Camera",
+          "lat": 51.8126,
+          "lng": 5.808667,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Nijmegen Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 51.8351,
+          "lng": 5.844479,
+          "note": "Outside Nijmegen LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

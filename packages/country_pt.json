@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_pt",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "PT"
+  ],
+  "title": "Portugal (ZER)",
+  "description": "Portuguese Zona de Emissões Reduzidas (Lisbon)",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "PT_LIS_ZER",
+      "country": "PT",
+      "city": "Lisbon",
+      "zone_name": "Lisbon ZER (Zone 1 & 2)",
+      "schedule": "Mon-Fri 07:00-21:00",
+      "min_allowed_tags": [
+        "PT_EURO_4_PLUS",
+        "PT_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "60-300",
+      "polygon": [
+        [
+          -9.107256,
+          38.7223
+        ],
+        [
+          -9.108219,
+          38.7363
+        ],
+        [
+          -9.123278,
+          38.743951
+        ],
+        [
+          -9.1393,
+          38.7443
+        ],
+        [
+          -9.155322,
+          38.743951
+        ],
+        [
+          -9.170381,
+          38.7363
+        ],
+        [
+          -9.171344,
+          38.7223
+        ],
+        [
+          -9.163721,
+          38.7113
+        ],
+        [
+          -9.155322,
+          38.700649
+        ],
+        [
+          -9.1393,
+          38.6943
+        ],
+        [
+          -9.123278,
+          38.700649
+        ],
+        [
+          -9.114879,
+          38.7113
+        ],
+        [
+          -9.107256,
+          38.7223
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Lisbon North Arterial ANPR",
+          "lat": 38.7468,
+          "lng": -9.1393,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Lisbon South Access ANPR",
+          "lat": 38.6978,
+          "lng": -9.1393,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Lisbon West Ring Camera",
+          "lat": 38.7223,
+          "lng": -9.170703,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Lisbon Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 38.75355,
+          "lng": -9.131289,
+          "note": "Outside Lisbon LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}

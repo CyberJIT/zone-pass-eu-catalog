@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "country_at",
+  "version": "2026.12.2",
+  "group": "country",
+  "country_codes": [
+    "AT"
+  ],
+  "title": "Austria (Umweltzone)",
+  "description": "Austrian Low-Emission & IG-L zones (Vienna, Graz, Linz, Innsbruck)",
+  "updated_at": "2026-12-14",
+  "zones": [
+    {
+      "zone_id": "AT_VIE_LEZ",
+      "country": "AT",
+      "city": "Vienna",
+      "zone_name": "Vienna & Eastern Austria LEZ",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "AT_EURO_6",
+        "AT_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "90-218",
+      "polygon": [
+        [
+          16.448827,
+          48.2082
+        ],
+        [
+          16.446572,
+          48.2362
+        ],
+        [
+          16.411314,
+          48.251501
+        ],
+        [
+          16.3738,
+          48.2522
+        ],
+        [
+          16.336286,
+          48.251501
+        ],
+        [
+          16.301028,
+          48.2362
+        ],
+        [
+          16.298773,
+          48.2082
+        ],
+        [
+          16.316622,
+          48.1862
+        ],
+        [
+          16.336286,
+          48.164899
+        ],
+        [
+          16.3738,
+          48.1522
+        ],
+        [
+          16.411314,
+          48.164899
+        ],
+        [
+          16.430978,
+          48.1862
+        ],
+        [
+          16.448827,
+          48.2082
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Vienna North Arterial ANPR",
+          "lat": 48.2572,
+          "lng": 16.3738,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Vienna South Access ANPR",
+          "lat": 48.1592,
+          "lng": 16.3738,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Vienna West Ring Camera",
+          "lat": 48.2082,
+          "lng": 16.300273,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Vienna Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.2707,
+          "lng": 16.392557,
+          "note": "Outside Vienna LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "AT_GRZ_LEZ",
+      "country": "AT",
+      "city": "Graz",
+      "zone_name": "Graz Umweltzone",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "AT_EURO_6",
+        "AT_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "90-218",
+      "polygon": [
+        [
+          15.476206,
+          47.0707
+        ],
+        [
+          15.475103,
+          47.0847
+        ],
+        [
+          15.457853,
+          47.092351
+        ],
+        [
+          15.4395,
+          47.0927
+        ],
+        [
+          15.421147,
+          47.092351
+        ],
+        [
+          15.403897,
+          47.0847
+        ],
+        [
+          15.402794,
+          47.0707
+        ],
+        [
+          15.411527,
+          47.0597
+        ],
+        [
+          15.421147,
+          47.049049
+        ],
+        [
+          15.4395,
+          47.0427
+        ],
+        [
+          15.457853,
+          47.049049
+        ],
+        [
+          15.467473,
+          47.0597
+        ],
+        [
+          15.476206,
+          47.0707
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Graz North Arterial ANPR",
+          "lat": 47.0952,
+          "lng": 15.4395,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Graz South Access ANPR",
+          "lat": 47.0462,
+          "lng": 15.4395,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Graz West Ring Camera",
+          "lat": 47.0707,
+          "lng": 15.403529,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Graz Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.10195,
+          "lng": 15.448676,
+          "note": "Outside Graz LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "AT_LNZ_LEZ",
+      "country": "AT",
+      "city": "Linz",
+      "zone_name": "Linz LEZ",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "AT_EURO_6",
+        "AT_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "90-218",
+      "polygon": [
+        [
+          14.318876,
+          48.3069
+        ],
+        [
+          14.317882,
+          48.31922
+        ],
+        [
+          14.302338,
+          48.325953
+        ],
+        [
+          14.2858,
+          48.32626
+        ],
+        [
+          14.269262,
+          48.325953
+        ],
+        [
+          14.253718,
+          48.31922
+        ],
+        [
+          14.252724,
+          48.3069
+        ],
+        [
+          14.260593,
+          48.29722
+        ],
+        [
+          14.269262,
+          48.287847
+        ],
+        [
+          14.2858,
+          48.28226
+        ],
+        [
+          14.302338,
+          48.287847
+        ],
+        [
+          14.311007,
+          48.29722
+        ],
+        [
+          14.318876,
+          48.3069
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Linz North Arterial ANPR",
+          "lat": 48.32846,
+          "lng": 14.2858,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Linz South Access ANPR",
+          "lat": 48.28534,
+          "lng": 14.2858,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Linz West Ring Camera",
+          "lat": 48.3069,
+          "lng": 14.253386,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Linz Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 48.3344,
+          "lng": 14.294069,
+          "note": "Outside Linz LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    },
+    {
+      "zone_id": "AT_INN_LEZ",
+      "country": "AT",
+      "city": "Innsbruck",
+      "zone_name": "Innsbruck IG-L Corridor",
+      "schedule": "24/7",
+      "min_allowed_tags": [
+        "AT_EURO_6",
+        "AT_EV"
+      ],
+      "conditional_tags": {},
+      "fine_eur_range": "90-218",
+      "polygon": [
+        [
+          11.436522,
+          47.2692
+        ],
+        [
+          11.435548,
+          47.28152
+        ],
+        [
+          11.420311,
+          47.288253
+        ],
+        [
+          11.4041,
+          47.28856
+        ],
+        [
+          11.387889,
+          47.288253
+        ],
+        [
+          11.372652,
+          47.28152
+        ],
+        [
+          11.371678,
+          47.2692
+        ],
+        [
+          11.379391,
+          47.25952
+        ],
+        [
+          11.387889,
+          47.250147
+        ],
+        [
+          11.4041,
+          47.24456
+        ],
+        [
+          11.420311,
+          47.250147
+        ],
+        [
+          11.428809,
+          47.25952
+        ],
+        [
+          11.436522,
+          47.2692
+        ]
+      ],
+      "cameras": [
+        {
+          "name": "Innsbruck North Arterial ANPR",
+          "lat": 47.29076,
+          "lng": 11.4041,
+          "direction": "Inbound South"
+        },
+        {
+          "name": "Innsbruck South Access ANPR",
+          "lat": 47.24764,
+          "lng": 11.4041,
+          "direction": "Inbound North"
+        },
+        {
+          "name": "Innsbruck West Ring Camera",
+          "lat": 47.2692,
+          "lng": 11.372327,
+          "direction": "Inbound East"
+        }
+      ],
+      "parkings": [
+        {
+          "name": "P+R Innsbruck Disuasorio Norte",
+          "type": "P+R Disuasorio",
+          "lat": 47.2967,
+          "lng": 11.412205,
+          "note": "Outside Innsbruck LEZ perimeter; public transit connection to center (anti-fine)."
+        }
+      ]
+    }
+  ]
+}
