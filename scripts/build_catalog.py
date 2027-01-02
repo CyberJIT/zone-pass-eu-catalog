@@ -3,15 +3,19 @@
 
 from __future__ import annotations
 
+import base64
 import datetime
 import hashlib
 import json
+import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKAGES_DIR = ROOT / "packages"
 INDEX_PATH = ROOT / "catalog_index.json"
+INDEX_SIG_PATH = ROOT / "catalog_index.json.sig"
+PRIVATE_KEY_PATH = Path.home() / ".config" / "antigravity-crypto" / "zonepass_catalog_ed25519.pem"
 BASE_URL = "https://raw.githubusercontent.com/CyberJIT/zone-pass-eu-catalog/main/"
 
 REQUIRED_PKG_KEYS = {
@@ -71,6 +75,22 @@ def validate_package(path: Path) -> dict:
     return data
 
 
+def sign_bytes_ed25519(payload: bytes) -> str | None:
+    """Sign raw bytes with Ed25519 private key if present, returning base64 signature."""
+    if not PRIVATE_KEY_PATH.exists():
+        return None
+    import tempfile
+    with tempfile.NamedTemporaryFile() as tmp:
+        tmp.write(payload)
+        tmp.flush()
+        proc = subprocess.run(
+            ["openssl", "pkeyutl", "-sign", "-inkey", str(PRIVATE_KEY_PATH), "-rawin", "-in", tmp.name],
+            capture_output=True,
+            check=True,
+        )
+    return base64.b64encode(proc.stdout).decode("ascii")
+
+
 def main() -> int:
     """Build and write catalog_index.json from all validated packages."""
     entries = []
@@ -78,7 +98,8 @@ def main() -> int:
         data = validate_package(pkg_path)
         raw_bytes = pkg_path.read_bytes()
         sha256 = hashlib.sha256(raw_bytes).hexdigest()
-        entries.append({
+        sig = sign_bytes_ed25519(raw_bytes)
+        entry = {
             "package_id": data["package_id"],
             "version": data["version"],
             "group": data["group"],
@@ -90,7 +111,10 @@ def main() -> int:
             "size_bytes": len(raw_bytes),
             "sha256": sha256,
             "updated_at": data["updated_at"],
-        })
+        }
+        if sig:
+            entry["ed25519_sig"] = sig
+        entries.append(entry)
 
     index = {
         "schema_version": "1.0.0",
@@ -98,8 +122,12 @@ def main() -> int:
         "base_url": BASE_URL,
         "packages": entries,
     }
-    INDEX_PATH.write_text(json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Built {INDEX_PATH.name} with {len(entries)} validated packages.")
+    index_bytes = (json.dumps(index, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    INDEX_PATH.write_bytes(index_bytes)
+    index_sig = sign_bytes_ed25519(index_bytes)
+    if index_sig:
+        INDEX_SIG_PATH.write_text(index_sig + "\n", encoding="ascii")
+    print(f"Built {INDEX_PATH.name} with {len(entries)} validated packages (signed={index_sig is not None}).")
     return 0
 
 

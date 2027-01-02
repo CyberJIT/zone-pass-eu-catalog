@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T07:18:45Z",
+  "generated_at": "2027-01-02T07:36:35Z",
   "base_url": "https://raw.githubusercontent.com/CyberJIT/zone-pass-eu-catalog/main/",
   "packages": [
     {
@@ -19,7 +19,8 @@
       "zone_count": 12,
       "size_bytes": 23804,
       "sha256": "b1e15f9d4a7345a6f8e238da5b898d6d3e527b746d43e0d1b4523e54d6c65d8c",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "65YanqHYMfTWJwtWflU3OaQ1Dz7GTtUF7n6wzETopB5JKcPLLaOD5dVgBVLVfsX2U381XRRfeRREKh8oZmXwBw=="
     },
     {
       "package_id": "corridor_de_it",
@@ -36,7 +37,8 @@
       "zone_count": 8,
       "size_bytes": 16570,
       "sha256": "15dd5bd77aa203c1e78cc03f8da6d55742bb9a35c8f2170e7333584428ef4c79",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "BDDVAhlak7lARNfkUl6kPta3ac8PC0T2wmuJeMnfFO2woOx3tqYKUgdpYPYCsdwnyNoJ1CzRqNd6dRI4+A7kDQ=="
     },
     {
       "package_id": "corridor_es_fr",
@@ -52,7 +54,8 @@
       "zone_count": 10,
       "size_bytes": 45794,
       "sha256": "9d15a71e213713b947325dff01d480fe268eebcb1123c623242bee439a9a11e6",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "BBxJx2rX1b48FQb8bfUvRLqVsfGxwE8bXh6PkCTFTUAqKeB+F8a+x+KHFvKncTsGk6HsCMMVaDQkwX27Vl/vBw=="
     },
     {
       "package_id": "corridor_mediterranean",
@@ -69,7 +72,8 @@
       "zone_count": 14,
       "size_bytes": 28846,
       "sha256": "4bb951cec302a82b44df000d742c4889a99b7b07377373ac7072630d27151489",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "QTC78QmT4Cs7iEDWhddYVQaSKmAXBh677kBsBX8sF/HclmISOp5qTkvBzWgtr6H31fMwKTElDIc6zCWy/harAQ=="
     },
     {
       "package_id": "corridor_nordic",
@@ -86,7 +90,8 @@
       "zone_count": 5,
       "size_bytes": 9894,
       "sha256": "961e739d65ffdf9d88fc5f3e878ab2e9c65002de5cf74d0825ac54fd22bb0f96",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "hXU3PpBJpeH7YJJnk7PE3FdDElms0fi4m23hmAVfnVZcgLtfHIwWoW2FIq57ptw74t++/9LSDiOcpeqO/8TpBA=="
     },
     {
       "package_id": "country_at",
@@ -101,7 +106,8 @@
       "zone_count": 4,
       "size_bytes": 7911,
       "sha256": "9562e85cd0e56058c111ff07dd4eb9174f4b344361b0e1c0aa225991a92d9131",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "BPIfUs0UFOQKgsWV7ipWleg92LtTbCsGMRtLhIWx9nwdk8SYuqMERJyl4fmnU/TmUkwfy1OaZQF9hjKAKScxBQ=="
     },
     {
       "package_id": "country_be",
@@ -116,7 +122,8 @@
       "zone_count": 3,
       "size_bytes": 6402,
       "sha256": "cfe999c89445fd1fb20f7fc77dca5a1bacffc7cd12c743065c2353fc26725d52",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "g8MkaZAXuA+z3FUbPBCI0o4X9wGwX4p3EZ0PwQsEzMHIrYAZytKU4Cz67a4Zj/oSG67G0Aru8BTvl39dYSvQBw=="
     },
     {
       "package_id": "country_de",
@@ -131,7 +138,8 @@
       "zone_count": 33,
       "size_bytes": 62596,
       "sha256": "79fb362afa9db6831c9530d5369791802ea496525dd62d24643056419366cfa3",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "/WcoXBkvGkehBdbjsfEIdljFOk9G6+hPzUdq4p6WkhXAI4t4vTsjgUkhuPOail0m2KhsUwl6fK0vkqldYxjYCA=="
     },
     {
       "package_id": "country_dk",
@@ -146,7 +154,8 @@
       "zone_count": 4,
       "size_bytes": 8017,
       "sha256": "7859c74a961a74577d8c8c063c7dbaf09a864dba93a0e749381f038e2939a3fe",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "XfyH/RWOKUsIfpchhlfc1sYafpMsAnSiaTRFGbnTK4rRbJUi8T9JtstfFyu9wQ1C2GbobPa19KAp+EwK2LRVCw=="
     },
     {
       "package_id": "country_es",
@@ -161,7 +170,8 @@
       "zone_count": 32,
       "size_bytes": 90210,
       "sha256": "dd552a1c48faf47de97feca981b49c6601098bf92ede136caffefae63ef99649",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "S1D1PL8tuU+5JeR+FsJJxAfyqlUWxkyD9kBTnlE7hw8sjDQe+PcNUm+NuwjoFrbrVLAQWKkik4L+2AZx9UP9Bg=="
     },
     {
       "package_id": "country_fr",
@@ -176,7 +186,8 @@
       "zone_count": 30,
       "size_bytes": 60984,
       "sha256": "50ba086c9d02ead0a79e740bb4d991d45f1efb3f074b0b6db5f344643397283c",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "wBM81EbNvCSEFRhqCa/piVrefUTwub95KP+iQKCcRcMnnUw5Mq4cXFH5Yzq7WL6mZzqNMxll3/xafKuSKMqUCg=="
     },
     {
       "package_id": "country_it",
@@ -191,7 +202,8 @@
       "zone_count": 25,
       "size_bytes": 51730,
       "sha256": "1db7b660a792fdd3e432d50c0e8c42d51c560ed66f55f8a52ab8ddbb77665c0f",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "qL/UttTdVoK0s75VA+vgtEXG9HVFTx0EwyNFH4GZqfHjJzb3UZTPus2raHtyOwRre9zPfO6md/Qb+CP62y1oAg=="
     },
     {
       "package_id": "country_nl",
@@ -206,7 +218,8 @@
       "zone_count": 12,
       "size_bytes": 23413,
       "sha256": "8905cc628559ba509c9df5ffead96b53ba01978c5df61df4371d0f31af28045b",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "ioMxID/2yeaIjVXNEP6RXT0gwk2JhpR4p0WPWFxE6hA8aNBobri8Xp2JkRue63ISYKBGRbV+Zjlsz3d0wtFxAw=="
     },
     {
       "package_id": "country_pt",
@@ -221,7 +234,8 @@
       "zone_count": 1,
       "size_bytes": 2211,
       "sha256": "cd94e03bf5409877e452427b7c107621c2d73ada814d2267269322fe5beb8beb",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "xdlNKfieyfSGGdmXB8+e5ZL25rbi/sQNCuVFiYd9zgoOwkI571Sis3NsyG+2o2d8VGwKOTjs2z/IGsQ19/zbCA=="
     },
     {
       "package_id": "country_se",
@@ -236,7 +250,8 @@
       "zone_count": 4,
       "size_bytes": 7939,
       "sha256": "cea2d1ee761febc693ea5c9b9847150b41dcec5cbdc3cd251536b2a83d7ec7a6",
-      "updated_at": "2026-12-14"
+      "updated_at": "2026-12-14",
+      "ed25519_sig": "hxLhoNlybBDAG6k1TeW4u9Xi/KBlFfhoTbf+6oAWElr/tS2izm7i1qCfwfj3tIetMQhNIYezKefpVMR2lE6wDA=="
     }
   ]
 }
